@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useHref, useT, type T } from "@/app/components/i18n/I18n";
-import { zonePin } from "@/app/lib/journal-shared";
+import { chainStepLabels, zonePin } from "@/app/lib/journal-shared";
 import type { ChainStepFull, ItemRef, Quest, RepNeed, RewardTuple } from "@/app/lib/journal";
 import ItemLink, { ItemIcon } from "./ItemLink";
 import { FactionCrest } from "./Window";
@@ -326,10 +326,11 @@ export default function QuestPanel({
           <div className="wp-rewards-head">{t("s_quest_chain")}</div>
           <p className="wp-note">{t("s_chain_final", q.name)}</p>
           <ol className="wp-steps">
-            {q.chain.map((s, i) => (
+            {chainStepLabels(q.chain).map((l, i) => { const s = q.chain[i]; return (
               <li key={`${s.id}-${i}`} className="wp-step">
-                <span className="wp-stepno">{i + 1}</span>
+                <span className="wp-stepno">{l.inChoice && !l.opens ? "" : l.n}</span>
                 <div>
+                  {l.opens && <div className="wp-note">{t.or("CHAIN_PICK_ONE", "You just need 1 of the following quests:")}</div>}
                   <div className="wp-step-name">
                     {s.slug ? <Link href={h(`/quest/${s.slug}`)} className="wp-link">{s.name}</Link> : s.name}
                     {s.detail?.level && <span className="wp-note"> · {t("s_level", s.detail.level)}</span>}
@@ -343,9 +344,9 @@ export default function QuestPanel({
                   )}
                 </div>
               </li>
-            ))}
+            ); })}
             <li className="wp-step wp-step-final">
-              <span className="wp-stepno">{q.chain.length + 1}</span>
+              <span className="wp-stepno">{(chainStepLabels(q.chain).at(-1)?.n ?? 0) + 1}</span>
               <div className="wp-step-name">{q.name}</div>
             </li>
           </ol>
@@ -379,11 +380,14 @@ export function PrereqPanel({
   index,
   total,
   onStep,
+  chain,
 }: {
   s: ChainStepFull;
   index: number;
   total: number;
   onStep: (index: number) => void;
+  /** The whole chain: "Step N of M" counts a choice of quests once, as the addon numbers them. */
+  chain?: { choice?: string }[];
 }) {
   const t = useT();
   const d = s.detail ?? {};
@@ -408,7 +412,11 @@ export function PrereqPanel({
       </div>
       <p className="wp-avail">
         {t("REQUIRED_PREREQUISITE")}{d.requires ? <>&nbsp; | &nbsp;{t("AVAILABLE_FROM_LEVEL", d.requires)}</> : null}
-        <span className="wp-note">{t("s_step_of", index + 1, total)}</span>
+        <span className="wp-note">
+          {chain
+            ? t("s_step_of", chainStepLabels(chain)[index]?.n ?? index + 1, chainStepLabels(chain).at(-1)?.n ?? total)
+            : t("s_step_of", index + 1, total)}
+        </span>
       </p>
       <RepNeeds needs={d.repNeeds} />
 

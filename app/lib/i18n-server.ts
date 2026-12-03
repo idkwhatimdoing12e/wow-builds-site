@@ -41,6 +41,7 @@ const doc = (lang: Lang) => DOCS[langInfo(lang).locale];
 
 /** The addon's interface strings the site shows (sent to the browser). */
 const ADDON_KEYS = [
+  "CHAIN_PICK_ONE", "BACK_TO_TIERS", "TIER05_CHAIN", "TIER05_CHAIN_TIP",
   "DUNGEONS", "DUNGEON_JOURNAL", "MAP", "BOSSES", "QUESTS", "QUEST", "QUESTS_LOWER", "COMING_SOON", "RAIDS_TITLE",
   "AVAILABLE_FROM_LEVEL", "REQUIRED_QUESTS", "SHOW_WHOLE_CHAIN", "NO_FACTION_QUESTS", "RECIPES_SECTION",
   "OBJECTIVE", "STARTS_AT", "TURN_IN", "NOTES", "REWARD", "REWARDS", "CHOOSE_ONE_REWARD", "ALSO_RECEIVE",
@@ -101,9 +102,12 @@ function localizeStep(s: ChainStepFull, lang: Lang): ChainStepFull {
   const t = questText(s.id, lang);
   if (s.detail?.repNeeds) s = { ...s, detail: { ...s.detail, repNeeds: localizeReps(s.detail.repNeeds, lang) } };
   if (!t) return s;
+  // Bodley's branches keep their relic's or spirit's name ("... (Kormok)"), as the addon adds it.
+  const branch = / \([^)]+\)$/.exec(s.name)?.[0];
+  const name = t.name && branch && !t.name.endsWith(")") ? t.name + branch : t.name;
   return {
     ...s,
-    name: t.name || s.name,
+    name: name || s.name,
     ...(s.detail
       ? {
           detail: {
@@ -187,7 +191,7 @@ export function getLocalizedChainPage(slug: string, lang: Lang): Dungeon | null 
   const d = getChainPage(slug);
   if (!d) return null;
   const kind = chainPageKind(slug);
-  const key = kind === "onyxia" ? "ATTUNE_ONYXIA" : kind === "sleeping-bag" ? "SLEEPING_BAG_TITLE" : "";
+  const key = kind === "onyxia" ? "ATTUNE_ONYXIA" : kind === "sleeping-bag" ? "SLEEPING_BAG_TITLE" : kind === "tier" ? "TIER05_CHAIN" : "";
   // Alterac Valley's quests: the battleground's name, as the addon titles the page.
   const name = kind === "pvp" ? bgName("AV", lang) : (key && ((lang !== "en" && doc(lang).ui[key]) || DOCS.enUS.ui[key])) || d.name;
   return { ...d, name, quests: d.quests.map((q) => localizeQuest(q, lang)) };

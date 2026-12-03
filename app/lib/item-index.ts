@@ -7,9 +7,13 @@ import tooltipsFile from "@/data/item-tooltips.json";
 import slotsFile from "@/data/item-slots.json";
 import tierTooltipsFile from "@/data/tier-tooltips.json";
 import {
+  getChainPage,
+  getChainPageSlugs,
   getDungeon,
   getDungeonSlugs,
   getTierSets,
+  openableItems,
+  tier05ChainSlug,
   QUALITY_NAMES,
   type ItemRef,
   type LootTuple,
@@ -39,6 +43,8 @@ export interface ItemSource {
   kind: SourceKind;
   /** Absent for a Tier 0.5 piece: its quest belongs to no dungeon. */
   dungeon?: { name: string; slug: string };
+  /** A quest-chain page's quest (the Cozy Sleeping Bag, the Tier 0.5 questline): the page. */
+  page?: { name: string; href: string };
   /** Bosses: the name and its place in the dungeon's boss list (for #boss-N). */
   boss?: { name: string; index: number };
   /** Quests: slug is absent for a chain step the journal has no page for. */
@@ -81,6 +87,14 @@ const TIER_TOOLTIPS = tierTooltipsFile as Record<string, TooltipLine[]>;
 // "One-Hand, Mace" from the client's Item table (scripts/item-dump/item-slots.py),
 // for items the loot lists give no slot.
 const SLOTS = slotsFile as Record<string, string>;
+const OPENS_LINE = "<Right Click to Open>";
+/** The tooltip, with "<Right Click to Open>" for an item that opens (before its sell price, as the game). */
+function withOpens(id: number, lines: TooltipLine[] | undefined): TooltipLine[] | undefined {
+  if (!lines || !openableItems().has(id) || lines.some((l) => l.l === OPENS_LINE)) return lines;
+  const at = lines.findIndex((l) => l.price !== undefined);
+  const line: TooltipLine = { l: OPENS_LINE, lc: "#00ff00" };
+  return at < 0 ? [...lines, line] : [...lines.slice(0, at), line, ...lines.slice(at)];
+}
 
 let index: Map<number, ItemEntry> | null = null;
 
@@ -109,18 +123,21 @@ function buildIndex(): Map<number, ItemEntry> {
         sources: [],
         ...(NOTES[String(id)] ? { extra: NOTES[String(id)] } : {}),
         ...(TOOLTIPS[String(id)]?.length
-          ? { lines: TOOLTIPS[String(id)] }
+          ? { lines: withOpens(id, TOOLTIPS[String(id)]) }
           : TIER_TOOLTIPS[String(id)]?.length
-            ? { lines: TIER_TOOLTIPS[String(id)] }
+            ? { lines: withOpens(id, TIER_TOOLTIPS[String(id)]) }
             : {}),
       };
       out.set(id, e);
     }
+    // A chain page's quest that a dungeon page lists too: the dungeon's line is enough.
+    if (source.page && e.sources.some((x) => x.kind === source.kind && x.quest?.id === source.quest?.id)) return;
     // Loot rows know the slot and the addon's tooltip lines; rewards do not.
     if (extra.slot && !e.slot) e.slot = extra.slot;
     if (extra.tip?.length && !e.tip) e.tip = extra.tip;
     const pvp = source.pvp ? `${source.pvp.href} ${source.pvp.faction} ${source.pvp.note}` : "";
-    const key = [id, source.kind, source.dungeon?.slug ?? "", source.boss?.name ?? "", source.quest?.id ?? "", pvp].join("|");
+    const quest = source.page ? source.quest?.name : source.quest?.id;
+    const key = [id, source.kind, source.dungeon?.slug ?? source.page?.href ?? "", source.boss?.name ?? "", quest ?? "", pvp].join("|");
     if (seen.has(key)) return;
     seen.add(key);
     e.sources.push(source);
@@ -149,8 +166,27 @@ function buildIndex(): Map<number, ItemEntry> {
     });
     d.trash.forEach((t) => loot(t.item, "trash", { dungeon, boss: { name: "Trash", index: d.bosses.length } }));
 
-    const questItems = (q: Quest) => {
-      const base = { dungeon, quest: { id: q.id, name: q.name, slug: q.slug, faction: q.faction } };
+    d.quests.forEach((q) => questItems(q, { dungeon }));
+    d.hiddenQuests.forEach((q) => questItems(q, { dungeon }));
+  }
+
+  // The quest-chain pages' quests (no dungeon page lists most of them). Their
+  // quests have no quest pages: the line links to the chain page instead.
+  const chainPages: [string, string][] = getChainPageSlugs().map((slug) => [slug, `/${slug}`]);
+  const t05 = tier05ChainSlug();
+  if (t05) chainPages.push([t05, "/tier-sets/quest-chain"]);
+  for (const [slug, path] of chainPages) {
+    const d = getChainPage(slug);
+    if (!d) continue;
+    const name = slug === t05 ? "Tier 0.5 Quest Chain" : d.name;
+    d.quests.forEach((q) => questItems(q, { page: { name, href: path } }));
+  }
+
+  function questItems(q: Quest, at: Pick<ItemSource, "dungeon" | "page">) {
+    {
+      // (a chain page's quest: no quest page; one line per quest name, its
+      // versions for each class and side being one quest to the reader)
+      const base = { ...at, quest: at.dungeon ? { id: q.id, name: q.name, slug: q.slug, faction: q.faction } : { id: q.id, name: q.name } };
       q.rewardItems.forEach((it) => reward(it, q.rewardChoice ? "choice" : "reward", base));
       q.additionalRewardItems.forEach((it) => reward(it, "also", base));
       q.noteRewardItems.forEach((it) => reward(it, "later", base));
@@ -160,15 +196,13 @@ function buildIndex(): Map<number, ItemEntry> {
       reward(q.providedItem, "provided", base);
       // Earlier steps of the quest's chain, as the quest page lists them.
       for (const s of q.chain) {
-        const stepBase = { dungeon, quest: { id: s.id, name: s.name, slug: s.slug } };
+        const stepBase = { ...at, quest: { id: s.id, name: s.name, slug: s.slug } };
         s.rewardItems.forEach((it) => reward(it, s.rewardChoice ? "choice" : "reward", stepBase));
         reward(s.detail?.startItem, "starts", stepBase);
         (s.detail?.requiredItems ?? []).forEach((it) => reward(it, "needed", stepBase));
         reward(s.detail?.providedItem, "provided", stepBase);
       }
-    };
-    d.quests.forEach(questItems);
-    d.hiddenQuests.forEach(questItems);
+    }
   }
 
   // Tier 0.5 pieces: rewards of the four Tier 0.5 quests, which no dungeon

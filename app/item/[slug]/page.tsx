@@ -60,6 +60,8 @@ function side(s: ItemSource): string {
 function QuestName({ s }: { s: ItemSource }) {
   return s.quest?.slug ? (
     <Link href={`/quest/${s.quest.slug}`} className="wp-link">{s.quest.name}</Link>
+  ) : s.page ? (
+    <Link href={s.page.href} className="wp-link">{s.quest?.name}</Link>
   ) : (
     <span>{s.quest?.name}</span>
   );
@@ -99,8 +101,10 @@ export default async function ItemPage({ params }: { params: Promise<{ slug: str
   // A Tier 0.5 piece belongs to no dungeon: it goes home to the Tier Sets tab;
   // a PvP reward to its battleground's page or Honor & Ranks.
   const home = item.sources.find((s) => s.dungeon)?.dungeon;
-  const homeHref = home ? `/dungeon/${home.slug}` : pvp[0] ? pvp[0].href : "/tier-sets";
-  const homeName = home ? home.name : pvp[0] ? pvp[0].page : "Tier Sets";
+  // A quest-chain page's item: that page.
+  const page = item.sources.find((s) => s.page)?.page;
+  const homeHref = home ? `/dungeon/${home.slug}` : pvp[0] ? pvp[0].href : page ? page.href : "/tier-sets";
+  const homeName = home ? home.name : pvp[0] ? pvp[0].page : page ? page.name : "Tier Sets";
   const extra = item.extra;
 
   return (
@@ -150,7 +154,7 @@ export default async function ItemPage({ params }: { params: Promise<{ slug: str
                         {side(s)}
                         {REWARD_TAG[s.kind]}
                         {s.note ? ` · ${s.note}` : ""}
-                        {s.dungeon ? ` · ${s.dungeon.name}` : ""}
+                        {s.dungeon ? ` · ${s.dungeon.name}` : s.page ? ` · ${s.page.name}` : ""}
                       </span>
                     </li>
                   ))}
@@ -168,7 +172,7 @@ export default async function ItemPage({ params }: { params: Promise<{ slug: str
                       <span className="it-where">
                         {side(s)}
                         {USE_TAG[s.kind]}
-                        {s.dungeon ? ` · ${s.dungeon.name}` : ""}
+                        {s.dungeon ? ` · ${s.dungeon.name}` : s.page ? ` · ${s.page.name}` : ""}
                       </span>
                     </li>
                   ))}

@@ -203,6 +203,35 @@ return { classes = CLASS_ORDER, tier0 = T0, tier05 = T05, pieceQuest = PIECE_QUE
         lua.eval("function(src) return load(src, '@Systems/PvPQuests.lua') end")(src[: cut.start()] if cut else src)()
         print(f"loaded {fdj['PVP_AV_PAGE']} from Systems/PvPQuests.lua")
 
+    # The Tier 0.5 questline (Systems/Tier05Chain.lua) is a quest-chain page
+    # the addon builds when it loads (FDJ.DB["Tier 0.5"]: Saving the Best for
+    # Last for each class and faction, its chain the 28 steps before it). Run
+    # the file up to the part that needs the game. Bodley's relic and summon
+    # quests carry their relic's or spirit's name in the game
+    # ("Components of Importance (Druidical Remains)"): the same here.
+    t05 = os.path.join(addon_dir, "Systems", "Tier05Chain.lua")
+    if os.path.exists(t05):
+        src = open(t05, encoding="utf-8").read()
+        cut = re.search(r"^-- -+ opening the chain", src, re.M)
+        lua.eval("function(src) return load(src, '@Systems/Tier05Chain.lua') end")(src[: cut.start()] if cut else src)()
+        suffix = {}
+        for m in re.finditer(r'^\s*\[(\d+)\] = \{ \d+, "([^"]+)"', src, re.M):  # RELICS: id, item, name
+            suffix[int(m.group(1))] = m.group(2)
+        for m in re.finditer(r'^\s*\[(\d+)\] = \{ "([^"]+)", "', src, re.M):  # SUMMONS: spirit, room
+            suffix[int(m.group(1))] = m.group(2)
+        for m in re.finditer(r"^(RELICS|SUMMONS)\[(\d+)\], .*= (.+)$", src, re.M):  # the second four: the same
+            lhs = [int(x) for x in re.findall(r"\[(\d+)\]", m.group(0).split("=")[0])]
+            rhs = [int(x) for x in re.findall(r"\[(\d+)\]", m.group(3))]
+            for a, b in zip(lhs, rhs):
+                if b in suffix:
+                    suffix[a] = suffix[b]
+        page = fdj["TIER05_PAGE"]
+        for q in fdj["DB"][page]["quests"].values():
+            for s in fdj["QUEST_PREREQ_CHAINS"][q["id"]].values():
+                if s["id"] in suffix and "(" not in s["name"]:
+                    s["name"] = f"{s['name']} ({suffix[s['id']]})"
+        print(f"loaded {page} from Systems/Tier05Chain.lua ({len(suffix)} named branches)")
+
     # The Cozy Sleeping Bag's chain differs by faction: step 1 is a quest of
     # each side's own and step 2 starts at that side's Nailed Plank. The data
     # files leave it set for the Alliance; switch to the Horde, keep what
@@ -248,7 +277,7 @@ return { classes = CLASS_ORDER, tier0 = T0, tier05 = T05, pieceQuest = PIECE_QUE
     if pvp:
         result["PVP"] = pvp
     result["FACTION_VARIANTS"] = variants
-    for key in ("SLEEPING_BAG_PAGE", "ONYXIA_PAGE", "SLEEPING_BAG_ITEM", "PVP_AV_PAGE"):
+    for key in ("SLEEPING_BAG_PAGE", "ONYXIA_PAGE", "SLEEPING_BAG_ITEM", "PVP_AV_PAGE", "TIER05_PAGE"):
         if fdj[key] is not None:
             result.setdefault("PAGES", {})[key] = fdj[key]
 

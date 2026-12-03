@@ -16,6 +16,8 @@ export interface TierPieceView {
   sources: { boss: string; dungeon: string; href: string }[];
   /** Tier 0.5: the quest that gives it. */
   quest?: string;
+  /** Tier 0.5: the questline's page, the quest's step open. */
+  questHref?: string;
 }
 
 export interface TierClassView {
@@ -34,7 +36,16 @@ const STORE = "dj.tierClasses";
  * under it, one row per version with its spec icon. Show Classes picks the
  * classes shown (all of them at first), remembered between visits.
  */
-export default function TierSetsView({ title, classes }: { title: string; classes: TierClassView[] }) {
+export default function TierSetsView({
+  title,
+  classes,
+  chain,
+}: {
+  title: string;
+  classes: TierClassView[];
+  /** The Tier 0.5 questline's button (Systems/Tier05Chain.lua), left of the class filter. */
+  chain?: { href: string; label: string; tip: string };
+}) {
   const t = useT();
   // null: every class
   const [picked, setPicked] = useState<string[] | null>(null);
@@ -65,6 +76,13 @@ export default function TierSetsView({ title, classes }: { title: string; classe
     <div className="ts">
       <div className="ts-head">
         <h1 className="wf-dname">{title}</h1>
+        <div className="ts-tools">
+        {chain && (
+          <Link href={chain.href} className="wf-btn wf-btn-red wf-btn-sm ts-chain-btn" title={chain.tip}>
+            {chain.label}
+            <img src="/journal/questchain.png" alt="" width={17} height={17} />
+          </Link>
+        )}
         <div className="ts-filter" role="group" aria-label={t.or("TIER_SHOW_CLASSES", "Show Classes")}>
           <button type="button" className={`ts-all ${picked ? "" : "on"}`} aria-pressed={!picked} onClick={() => save(null)}>
             {t.or("TIER_ALL", "All")}
@@ -85,6 +103,7 @@ export default function TierSetsView({ title, classes }: { title: string; classe
               </button>
             );
           })}
+        </div>
         </div>
       </div>
 
@@ -164,7 +183,12 @@ function Piece({ p }: { p: TierPieceView }) {
           <span className="ts-name" style={{ color }}>{p.name}</span>
         </span>
       )}
-      {p.quest ? (
+      {p.quest && p.questHref ? (
+        <Link href={p.questHref} prefetch={false} className="ts-src ts-src-quest">
+          <img src="/journal/ui/quest-available.png" alt="" width={13} height={13} />
+          {p.quest}
+        </Link>
+      ) : p.quest ? (
         <span className="ts-src ts-src-quest">
           <img src="/journal/ui/quest-available.png" alt="" width={13} height={13} />
           {p.quest}

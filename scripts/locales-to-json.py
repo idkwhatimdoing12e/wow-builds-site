@@ -133,15 +133,27 @@ def main():
         loader(src[: cut.start()] if cut else src, "Systems/PvPQuests.lua")()
         print("added Alterac Valley's quests from Systems/PvPQuests.lua")
 
+    # The Tier 0.5 questline (Systems/Tier05Chain.lua): its button's name and
+    # tooltip (TIER05_CHAIN, TIER05_CHAIN_TIP), set when the file loads.
+    t05 = os.path.join(systems, "Tier05Chain.lua")
+    if os.path.exists(t05):
+        lua.execute("""local FDJ = _G.ForeverDungeonJournal_NS
+            FDJ.DB = FDJ.DB or {}; FDJ.QUEST_PREREQ_CHAINS = FDJ.QUEST_PREREQ_CHAINS or {}
+            FDJ.QUEST_PREREQ_DETAILS = FDJ.QUEST_PREREQ_DETAILS or {}""")
+        src = open(t05, encoding="utf-8").read()
+        cut = re.search(r"^-- -+ opening the chain", src, re.M)
+        loader(src[: cut.start()] if cut else src, "Systems/Tier05Chain.lua")()
+        print("added the Tier 0.5 chain's strings from Systems/Tier05Chain.lua")
+
     locales = py(fdj["Locales"]) or {}
     content = py(fdj["ContentLocales"]) or {}
     os.makedirs(OUT_DIR, exist_ok=True)
-    english_ui = {k: v for k, v in (locales.get("enUS") or {}).items() if isinstance(v, str)}
+    english_ui = {k: v for k, v in (locales.get("enUS") or {}).items() if isinstance(v, str) and not str(k).isdigit()}
     with open(os.path.join(OUT_DIR, "enUS.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"ui": english_ui}, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     for loc in LOCALES:
         c = content.get(loc) or {}
-        ui = {k: clean(v) for k, v in (locales.get(loc) or {}).items() if isinstance(v, str)}
+        ui = {k: clean(v) for k, v in (locales.get(loc) or {}).items() if isinstance(v, str) and not str(k).isdigit()}
         dungeons = {}
         for name, d in (c.get("dungeons") or {}).items():
             if isinstance(d, dict):

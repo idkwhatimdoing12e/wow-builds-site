@@ -4,7 +4,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { chainPageKind, getDungeonSummaries, getQuestBySlug, getTierSets } from "@/app/lib/journal";
+import { chainPageKind, getDungeonSummaries, getQuestBySlug, getTierSets, tier05ChainSlug } from "@/app/lib/journal";
 import { itemIconSrc, itemPath } from "@/app/lib/items";
 import { getItemById } from "@/app/lib/item-index";
 import { bandArt, cardArt, cardGradient, themeVars } from "@/app/lib/art";
@@ -210,7 +210,7 @@ export function chainPageMetadata(slug: string, lang: Lang): Metadata {
  * Quests tab only, under the home tabs. Alterac Valley's quests too, under the
  * PvP tab, with "Back to the rewards" to its battleground's page.
  */
-export function ChainPageBody({ slug, lang, back }: { slug: string; lang: Lang; back?: string }) {
+export function ChainPageBody({ slug, lang, back, backLabel }: { slug: string; lang: Lang; back?: string; backLabel?: string }) {
   const d = getLocalizedChainPage(slug, lang);
   const kind = chainPageKind(slug);
   if (!d || !kind) notFound();
@@ -219,7 +219,7 @@ export function ChainPageBody({ slug, lang, back }: { slug: string; lang: Lang; 
     <>
       {back && (
         <Link href={href(lang, back)} className="wf-btn wf-btn-red wf-btn-sm pv-back-rewards">
-          {dict.PVP_BACK_REWARDS ?? "Back to the rewards"}
+          {backLabel ?? dict.PVP_BACK_REWARDS ?? "Back to the rewards"}
         </Link>
       )}
       <HomeEmblems text={emblemText(dict)} active={kind} />
@@ -258,6 +258,7 @@ export function TierSetsBody({ lang }: { lang: Lang }) {
   if (!sets) notFound();
   const dict = dictFor(lang);
   const quests = sets.quests.map((q) => questName(q.id, q.name, lang));
+  const chainHref = tier05ChainSlug() ? href(lang, TIER05_CHAIN_PATH) : undefined;
   const classes: TierClassView[] = sets.classes.map((c) => {
     const piece = (p: (typeof c.tier0.pieces)[number]) => ({
       id: p.id,
@@ -270,7 +271,7 @@ export function TierSetsBody({ lang }: { lang: Lang }) {
         dungeon: dungeonText(s.dungeon, lang).name,
         href: href(lang, `/dungeon/${s.dungeonSlug}#${s.trash ? "trash" : `boss-${s.bossIndex}`}`),
       })),
-      ...(p.quest !== undefined ? { quest: quests[p.quest] } : {}),
+      ...(p.quest !== undefined ? { quest: quests[p.quest], ...(chainHref ? { questHref: chainHref } : {}) } : {}),
     });
     return {
       token: c.token,
@@ -297,13 +298,50 @@ export function TierSetsBody({ lang }: { lang: Lang }) {
             <div className="wf-crumb wf-crumb-tabs">
               <HomeEmblems text={emblemText(dict)} active="tier" />
             </div>
-            <TierSetsView title={dict.TIER_TITLE ?? "Tier Sets"} classes={classes} />
+            <TierSetsView
+              title={dict.TIER_TITLE ?? "Tier Sets"}
+              classes={classes}
+              {...(chainHref ? { chain: { href: chainHref, label: dict.TIER05_CHAIN ?? "Tier 0.5 Quest Chain", tip: dict.TIER05_CHAIN_TIP ?? "" } } : {})}
+            />
           </div>
         </Window>
         <AdSlot />
       </div>
     </I18nProvider>
   );
+}
+
+/* ---------- the Tier 0.5 questline (the addon's Systems/Tier05Chain.lua) ---------- */
+
+/** Where the Tier 0.5 questline lives: under Tier Sets, as the addon opens it from there. */
+export const TIER05_CHAIN_PATH = "/tier-sets/quest-chain";
+
+export function tier05ChainMetadata(lang: Lang): Metadata {
+  const slug = tier05ChainSlug();
+  const d = slug ? getLocalizedChainPage(slug, lang) : null;
+  if (!slug || !d) return {};
+  const meta = chainPageMetadata(slug, lang);
+  const dict = dictFor(lang);
+  const title = lang === "en" ? "Tier 0.5 quest chain: every step for every class (WoW Forever)" : d.name;
+  const description =
+    lang === "en"
+      ? "The whole Dungeon Set 2 (Tier 0.5) questline on WoW Forever, step by step: An Earnest Proposition to Saving the Best for Last, for every class and both factions."
+      : (dict.TIER05_CHAIN_TIP ?? d.name);
+  return {
+    ...meta,
+    title,
+    description,
+    alternates: alternates(lang, TIER05_CHAIN_PATH),
+    openGraph: { title: `${title} - ${SITE_NAME}`, description, url: `${SITE_URL}${href(lang, TIER05_CHAIN_PATH)}` },
+  };
+}
+
+/** The Tier 0.5 questline: its quest-chain page, with Back to Tiers in the Dungeons button's place. */
+export function Tier05ChainBody({ lang }: { lang: Lang }) {
+  const slug = tier05ChainSlug();
+  if (!slug) notFound();
+  const dict = dictFor(lang);
+  return <ChainPageBody slug={slug} lang={lang} back="/tier-sets" backLabel={dict.BACK_TO_TIERS ?? "Back to Tiers"} />;
 }
 
 /* ---------- PvP (the addon's PvP tab) ---------- */

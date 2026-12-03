@@ -1,7 +1,7 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
 import Link from "next/link";
+import { useStoredClass } from "./useStoredClass";
 import { QUALITY_COLORS } from "@/app/lib/journal-shared";
 import { langInfo } from "@/app/lib/i18n";
 import type { Faction } from "@/app/lib/journal";
@@ -237,40 +237,6 @@ export function BattlegroundView({ bg, cards }: { bg: PvpBgView; cards: PvpCardV
 }
 
 /* ---------- Honor & Ranks ---------- */
-
-// The class picked on Honor & Ranks, remembered between visits.
-const CLASS_STORE = "dj.pvpClass";
-const CLASS_EVENT = "dj-pvp-class";
-let classMemory = "";
-
-function readClass(): string {
-  try {
-    return window.localStorage.getItem(CLASS_STORE) ?? classMemory;
-  } catch {
-    return classMemory;
-  }
-}
-
-function useStoredClass(): [string, (token: string) => void] {
-  const value = useSyncExternalStore(
-    (cb) => {
-      window.addEventListener(CLASS_EVENT, cb);
-      return () => window.removeEventListener(CLASS_EVENT, cb);
-    },
-    readClass,
-    () => "",
-  );
-  const set = (token: string) => {
-    classMemory = token;
-    try {
-      window.localStorage.setItem(CLASS_STORE, token);
-    } catch {
-      // the choice lasts this visit
-    }
-    window.dispatchEvent(new Event(CLASS_EVENT));
-  };
-  return [value, set];
-}
 
 function Cost({ honor, mark, marks }: { honor: number; mark?: PvpItemView; marks?: number }) {
   const t = useT();

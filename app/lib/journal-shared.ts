@@ -45,3 +45,24 @@ export function zonePin(m?: MapPoint): ZonePin | undefined {
     targetName: m.targetName,
   };
 }
+
+/**
+ * How the addon labels a chain's steps (FDJ.ChainStepNumber / ChainStepLabel,
+ * choicestep): steps side by side with the same `choice` are one step, any
+ * one of them. Each step: its number, and whether it opens a choice of two or
+ * more (its "N. You just need 1 of the following quests:" line) or is in one
+ * (shown as "- name" under that line).
+ */
+export function chainStepLabels(chain: { choice?: string }[]): { n: number; inChoice: boolean; opens: boolean }[] {
+  const out: { n: number; inChoice: boolean; opens: boolean }[] = [];
+  let n = 0;
+  chain.forEach((s, i) => {
+    const prev = chain[i - 1]?.choice;
+    const next = chain[i + 1]?.choice;
+    const c = s.choice;
+    if (c === undefined || c !== prev) n += 1;
+    const inChoice = c !== undefined && (c === prev || c === next);
+    out.push({ n, inChoice, opens: inChoice && c !== prev });
+  });
+  return out;
+}

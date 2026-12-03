@@ -887,6 +887,13 @@ body {
 }
 .wf-chainstep:hover { background: rgba(255, 209, 64, 0.10); color: #f1e3c8; }
 .wf-chainstep.on { background: rgba(255, 209, 64, 0.18); color: #ffd36b; }
+/* a choice of quests (the addon's pickone): its numbered line, its quests under it */
+.wf-chainchoice { padding: 2px 6px; font-size: 13px; line-height: 18px; color: #e8c169; }
+.wf-chainstep-or { padding-left: 18px; }
+/* a chain page with a quest per class (the Tier 0.5 questline): the class picked */
+.wf-class-pick { padding: 6px 8px 2px; gap: 4px; }
+.wf-class-pick button { height: 32px; min-width: 32px; }
+.wf-class-pick button img { width: 22px; height: 22px; }
 
 .wp-actions { margin: 8px 0 2px; }
 
@@ -2459,6 +2466,10 @@ a.fv-name:hover { text-decoration: underline; text-underline-offset: 2px; }
   border-bottom: 1px solid #000;
 }
 .ts-head .wf-dname { color: #ffe9b0; font-size: 30px; }
+.ts-tools { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ts-chain-btn { display: inline-flex; align-items: center; gap: 6px; }
+a.ts-src-quest { text-decoration: none; }
+a.ts-src-quest:hover { text-decoration: underline; }
 .ts-filter { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
 .ts-filter button {
   height: 36px; min-width: 36px; padding: 0 4px;

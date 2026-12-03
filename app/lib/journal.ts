@@ -107,6 +107,8 @@ export interface ChainStep {
   name: string;
   /** An item to collect rather than a quest (e.g. a punch card). */
   itemStep?: boolean;
+  /** Steps side by side with the same value are one step: any one of them (the addon's choicestep). */
+  choice?: string;
 }
 
 export interface PrereqDetail {
@@ -149,7 +151,7 @@ interface JournalData {
   DUNGEON_SEARCH_ALIASES?: Record<string, string[]>;
   meta: { addonVersion: string; dungeonCount: number };
   /** The addon's pages that are one quest chain, not a dungeon (lua-to-json.py). */
-  PAGES?: { SLEEPING_BAG_PAGE?: string; ONYXIA_PAGE?: string; SLEEPING_BAG_ITEM?: number; PVP_AV_PAGE?: string };
+  PAGES?: { SLEEPING_BAG_PAGE?: string; ONYXIA_PAGE?: string; SLEEPING_BAG_ITEM?: number; PVP_AV_PAGE?: string; TIER05_PAGE?: string };
   /** A chain page's other faction, where its chain differs (the Sleeping Bag's Horde). */
   FACTION_VARIANTS?: Record<string, Partial<Record<Faction, FactionVariant>>>;
   TIER_SETS?: RawTierSets;
@@ -568,11 +570,12 @@ export function getChainPageSlugs(): string[] {
 }
 
 /** Which page a slug is, for the home tabs (pvp: a battleground's quests, under the PvP tab). */
-export function chainPageKind(slug: string): "sleeping-bag" | "onyxia" | "pvp" | null {
+export function chainPageKind(slug: string): "sleeping-bag" | "onyxia" | "pvp" | "tier" | null {
   const p = data.PAGES ?? {};
   if (p.SLEEPING_BAG_PAGE && slugify(p.SLEEPING_BAG_PAGE) === slug) return "sleeping-bag";
   if (p.ONYXIA_PAGE && slugify(p.ONYXIA_PAGE) === slug) return "onyxia";
   if (p.PVP_AV_PAGE && slugify(p.PVP_AV_PAGE) === slug) return "pvp";
+  if (p.TIER05_PAGE && slugify(p.TIER05_PAGE) === slug) return "tier";
   return null;
 }
 
@@ -583,9 +586,10 @@ export function chainPageKind(slug: string): "sleeping-bag" | "onyxia" | "pvp" |
  * of the quest, with its chain.
  */
 export function getChainPage(slug: string): Dungeon | null {
-  // (Alterac Valley's quests: at /pvp/alterac-valley/quests, not among the home's chain pages)
-  const pvp = data.PAGES?.PVP_AV_PAGE;
-  const name = [...chainPageNames(), ...(pvp && data.DB[pvp] ? [pvp] : [])].find((n) => slugify(n) === slug);
+  // (Alterac Valley's quests: at /pvp/alterac-valley/quests; the Tier 0.5
+  // questline: at /tier-sets/quest-chain. Not among the home's chain pages.)
+  const more = [data.PAGES?.PVP_AV_PAGE, data.PAGES?.TIER05_PAGE].filter((n): n is string => !!n && !!data.DB[n]);
+  const name = [...chainPageNames(), ...more].find((n) => slugify(n) === slug);
   if (!name) return null;
   const d = data.DB[name];
   const raws = asList<RawQuest>(d.quests).filter((q) => q && q.id);
@@ -623,6 +627,33 @@ export function getChainPage(slug: string): Dungeon | null {
     bosses: [],
     trash: [],
   };
+}
+
+/** The Tier 0.5 questline's page slug (Systems/Tier05Chain.lua), if the data has it. */
+export function tier05ChainSlug(): string | null {
+  const n = data.PAGES?.TIER05_PAGE;
+  return n && data.DB[n] ? slugify(n) : null;
+}
+
+/**
+ * Items the addon marks as opening (`opens = true` on a reward, 2.1.8): their
+ * tooltip says "<Right Click to Open>", as the game does in the bags.
+ */
+let openable: Set<number> | null = null;
+export function openableItems(): Set<number> {
+  if (openable) return openable;
+  openable = new Set();
+  const found = openable;
+  (function walk(v: unknown) {
+    if (!v || typeof v !== "object") return;
+    const o = v as Record<string, unknown>;
+    if (o.opens === true) {
+      const id = Number(tupleParts(v)?.[0]);
+      if (id > 0) found.add(id);
+    }
+    for (const x of Object.values(o)) walk(x);
+  })(data);
+  return found;
 }
 
 /* ---------- Tier Sets (the addon's Systems/TierSets.lua) ---------- */

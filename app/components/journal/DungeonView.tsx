@@ -1,14 +1,15 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { questIsFor } from "@/app/lib/journal-shared";
+import { chainStepLabels, questIsFor } from "@/app/lib/journal-shared";
 import type { Dungeon } from "@/app/lib/journal";
 import QuestPanel, { PrereqPanel, QuestTick } from "./QuestPanel";
 import { BossPanel, TrashPanel } from "./BossPanel";
 import { BossPortrait } from "./BossPortrait";
 import MapPane from "./MapPane";
 import { setFaction, useFaction } from "./useFaction";
+import { useStoredClass } from "./useStoredClass";
 import { useHref, useT } from "@/app/components/i18n/I18n";
 
 type Tab = "map" | "quests" | "bosses";
@@ -58,6 +59,8 @@ export default function DungeonView({
   // Like the addon, the quest list always shows one faction: the one picked on
   // the home page (or here), remembered between visits; a character's, its own.
   const picked = useFaction();
+  // A chain page with a quest per class (the Tier 0.5 questline): one class's at a time.
+  const [storedClass, setStoredClass] = useStoredClass();
   const faction = character && character.faction !== "Unknown" ? character.faction : picked;
   const done = new Set(character ? character.quests.filter((q) => q.done).map((q) => q.id) : []);
   const [questId, setQuestId] = useState<number | null>(null);
@@ -217,12 +220,16 @@ export default function DungeonView({
   };
 
   const byId = new Map([...d.quests, ...d.hiddenQuests].map((q) => [q.id, q]));
-  const quests = character
+  const factionQuests = character
     ? character.quests
         .filter((c) => !character.lockedQuests?.has(c.id)) // RPG Mode: not found yet
         .map((c) => byId.get(c.id))
         .filter((q): q is NonNullable<typeof q> => !!q)
     : d.quests.filter((q) => questIsFor(q.faction, faction));
+  // The classes the faction's quests are for, on a chain page: the picked one's shown.
+  const classes = character || !d.chainPage ? [] : [...new Set(factionQuests.flatMap((q) => q.classOnly ?? []))];
+  const pickedClass = classes.length > 1 ? (classes.includes(storedClass) ? storedClass : classes[0]) : "";
+  const quests = pickedClass ? factionQuests.filter((q) => !q.classOnly || q.classOnly.includes(pickedClass)) : factionQuests;
   const selectedQuest =
     quests.find((q) => q.id === questId) ?? d.hiddenQuests.find((q) => q.id === questId) ?? quests[0];
   const stepParent = step ? (quests.find((q) => q.id === step.parent) ?? d.quests.find((q) => q.id === step.parent)) : undefined;
@@ -356,6 +363,26 @@ export default function DungeonView({
               </span>
               )}
             </div>
+            {classes.length > 1 && (
+              <div className="ts-filter wf-class-pick" role="group" aria-label={t.or("TIER_SHOW_CLASSES", "Show Classes")}>
+                {classes.map((c) => {
+                  const name = t.or(`CLASS_${c}`, c.charAt(0) + c.slice(1).toLowerCase());
+                  return (
+                    <button
+                      key={c}
+                      type="button"
+                      className={`ts-class-btn ${c === pickedClass ? "on" : ""}`}
+                      aria-pressed={c === pickedClass}
+                      aria-label={name}
+                      title={name}
+                      onClick={() => { setStoredClass(c); setQuestId(null); setStep(null); }}
+                    >
+                      <img src={`/journal/icons/classicon_${c.toLowerCase()}.webp`} alt="" width={24} height={24} />
+                    </button>
+                  );
+                })}
+              </div>
+            )}
             <ul className="wf-rows">
               {quests.map((q) => {
                 const open = q.chain.length > 0 && expanded.includes(q.id);
@@ -400,16 +427,21 @@ export default function DungeonView({
                     </div>
                     {open && (
                       <div className="wf-chainpanel">
-                        {q.chain.map((s, i) => (
-                          <button
-                            key={`${s.id}-${i}`}
-                            type="button"
-                            className={`wf-chainstep ${step?.parent === q.id && step.index === i ? "on" : ""}`}
-                            onClick={() => selectStep(q.id, i)}
-                          >
-                            {i + 1}. {s.name}
-                          </button>
-                        ))}
+                        {chainStepLabels(q.chain).map((l, i) => {
+                          const s = q.chain[i];
+                          return (
+                            <Fragment key={`${s.id}-${i}`}>
+                              {l.opens && <div className="wf-chainchoice">{l.n}. {t.or("CHAIN_PICK_ONE", "You just need 1 of the following quests:")}</div>}
+                              <button
+                                type="button"
+                                className={`wf-chainstep ${l.inChoice ? "wf-chainstep-or" : ""} ${step?.parent === q.id && step.index === i ? "on" : ""}`}
+                                onClick={() => selectStep(q.id, i)}
+                              >
+                                {l.inChoice ? "- " : `${l.n}. `}{s.name}
+                              </button>
+                            </Fragment>
+                          );
+                        })}
                       </div>
                     )}
                   </li>
@@ -423,6 +455,7 @@ export default function DungeonView({
                 s={selectedStep}
                 index={step.index}
                 total={stepParent.chain.length}
+                chain={stepParent.chain}
                 onStep={(i) => selectStep(stepParent.id, i)}
               />
             ) : selectedQuest ? (
