@@ -172,8 +172,11 @@ export default function QuestPanel({
   canSelect,
   onShowChain,
   done = false,
+  lead,
 }: {
   q: Quest;
+  /** The quest page's answer line (Starts / Needs / Dungeon) and note, under the title. */
+  lead?: React.ReactNode;
   /** The character on the character page has handed it in: the addon's green tick by the title. */
   done?: boolean;
   full?: boolean;
@@ -190,9 +193,10 @@ export default function QuestPanel({
   return (
     <div className="wp wq">
       <div className="wp-head">
-        <h2 className="wp-title">{q.name}</h2>
+        {full ? <h1 className="wp-title">{q.name}</h1> : <h2 className="wp-title">{q.name}</h2>}
         {done && <QuestTick className="wp-done" label={t.or("s_done", "Done")} />}
       </div>
+      {lead}
       <p className="wp-avail">
         {t("AVAILABLE_FROM_LEVEL", q.requires)}
         <FactionCrest faction={q.faction} size={18} />

@@ -6,7 +6,6 @@ import { QUALITY_COLORS } from "@/app/lib/journal";
 import { themeVars } from "@/app/lib/art";
 import { SITE_NAME, SITE_URL } from "@/app/lib/site";
 import Window from "@/app/components/journal/Window";
-import AdSlot from "@/app/components/journal/AdSlot";
 import ItemTooltipBody from "@/app/components/journal/ItemTooltipBody";
 import BackLink from "@/app/components/site/BackLink";
 
@@ -28,8 +27,8 @@ const DROP_KINDS = new Set(["drop", "shared", "recipe", "trash"]);
 const REWARD_KINDS = new Set(["reward", "choice", "also", "later"]);
 
 function where(s: ItemSource): string {
-  const slug = s.dungeon?.slug ?? "";
-  return s.boss?.name === "Trash" ? `/dungeon/${slug}#trash` : `/dungeon/${slug}#boss-${s.boss?.index ?? 0}`;
+  const base = `${s.dungeon?.raid ? "/raid" : "/dungeon"}/${s.dungeon?.slug ?? ""}`;
+  return s.boss?.name === "Trash" ? `${base}#trash` : `${base}#boss-${s.boss?.index ?? 0}`;
 }
 
 /** One line of the drop sources, a sentence a reader can follow. */
@@ -103,7 +102,7 @@ export default async function ItemPage({ params }: { params: Promise<{ slug: str
   const home = item.sources.find((s) => s.dungeon)?.dungeon;
   // A quest-chain page's item: that page.
   const page = item.sources.find((s) => s.page)?.page;
-  const homeHref = home ? `/dungeon/${home.slug}` : pvp[0] ? pvp[0].href : page ? page.href : "/tier-sets";
+  const homeHref = home ? `${home.raid ? "/raid" : "/dungeon"}/${home.slug}` : pvp[0] ? pvp[0].href : page ? page.href : "/tier-sets";
   const homeName = home ? home.name : pvp[0] ? pvp[0].page : page ? page.name : "Tier Sets";
   const extra = item.extra;
 
@@ -216,7 +215,6 @@ export default async function ItemPage({ params }: { params: Promise<{ slug: str
           </div>
         </div>
       </Window>
-      <AdSlot />
     </div>
   );
 }

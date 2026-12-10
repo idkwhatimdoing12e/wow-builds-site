@@ -1,4 +1,4 @@
-"""Tooltips for the Tier Sets pieces the in-game dump does not have yet.
+"""Tooltips for the Tier Sets pieces and raid loot the in-game dump does not have yet.
 
     python scripts/item-dump/tier-tooltips.py
 
@@ -156,8 +156,22 @@ def tooltip_lines(markup, version=(), names=None):
 def main():
     tier = json.load(open(os.path.join(ROOT, "data", "tier-items.json"), encoding="utf-8"))
     dumped = (json.load(open(os.path.join(ROOT, "data", "item-tooltips.json"), encoding="utf-8")).get("items") or {})
-    wanted = sorted((int(i) for i in tier if i not in dumped))
     journal = json.load(open(os.path.join(ROOT, "data", "journal.json"), encoding="utf-8"))
+    # The raids' loot (Systems/Raids.lua) is new too: the same service has it.
+    raid = set()
+    for items in ((journal.get("RAIDS") or {}).get("loot") or {}).values():
+        for it in items:
+            first = it[0] if isinstance(it, list) else (it.get("1") if isinstance(it, dict) else None)
+            if isinstance(first, dict):  # {Alliance = id, Horde = id}
+                raid.update(int(v) for v in first.values() if v)
+            elif first:
+                raid.add(int(first))
+            if isinstance(it, dict):  # the other faction's version
+                raid.update(int(v) for v in (it.get("byFaction") or {}).values() if v)
+    with open(os.path.join(ROOT, "data", "notes", "raid-loot.json"), encoding="utf-8") as f:
+        raid.update(int(v[0]) for v in (json.load(f).get("_ids") or {}).values())
+    wanted = sorted(set(int(i) for i in tier) | raid)
+    wanted = [i for i in wanted if str(i) not in dumped]
     version_of = {}
     for s in ((journal.get("TIER_SETS") or {}).get("tier05") or {}).values():
         for v in s.get("versions", []):

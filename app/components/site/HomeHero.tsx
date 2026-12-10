@@ -13,8 +13,29 @@ import { useT } from "@/app/components/i18n/I18n";
  * (The Latest Drama banner it replaced for a while is in git history, commit
  * 0465d2f; its News page is parked in app/_news.)
  */
-export default function HomeHero() {
+export default function HomeHero({ english = false }: { english?: boolean }) {
   const t = useT();
+  if (english) {
+    // The English home's heading and intro (the content pack's section 2).
+    return (
+      <section className="sx-hero sx-hero-intro" aria-label="Dungeon Journal">
+        <div className="sx-slide on">
+          <div className="sx-slide-art" style={{ backgroundImage: "url(/journal/art/shadowfang-keep-card.webp)" }} />
+          <div className="sx-slide-copy">
+            <h1 className="sx-hero-h1">Every WoW Forever dungeon: quests, bosses, drops</h1>
+            <p className="sx-hero-p">
+              Know what to pick up before you zone in. Each page lists the dungeon&apos;s quests, where they start, the bosses
+              and what they drop.
+            </p>
+            <p className="sx-hero-p sx-hero-p2">
+              Already use the addon? Type <code>/dj export</code> in game and paste it into{" "}
+              <Link href="/character" className="sx-hero-link">My Character</Link> to see which dungeon quests you still need.
+            </p>
+          </div>
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="sx-hero" aria-label="Dungeon Journal">
       <div className="sx-slide on">

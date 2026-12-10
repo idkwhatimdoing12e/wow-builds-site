@@ -46,6 +46,12 @@ them in the manifest as long as the file is there.
   A boss with no baked picture falls back to Wowhead's model preview, cropped by
   `data/npc-portraits.json`. Bosses the addon draws with a `customIcon` (Magmatus,
   Lordaeron Captain) use `public/journal/portraits/custom-<boss-slug>.webp`.
+- **Raid boss portraits**: the addon names each raid boss's NPC (`RAID_NPCS` in
+  Systems/Raids.lua) and the game saves its model's display ID once the boss is
+  shown in the journal. Open each raid in the addon's journal in game, `/reload`,
+  then `python scripts/raid-portraits.py`: it writes `data/raid-display-ids.json`
+  and the missing `public/journal/portraits/<displayID>.webp`. A boss without one
+  keeps the addon's skull.
 
 ## Languages
 

@@ -11,6 +11,8 @@ import {
   getChainPageSlugs,
   getDungeon,
   getDungeonSlugs,
+  getRaid,
+  getRaidSlugs,
   getTierSets,
   openableItems,
   tier05ChainSlug,
@@ -42,7 +44,7 @@ export type SourceKind =
 export interface ItemSource {
   kind: SourceKind;
   /** Absent for a Tier 0.5 piece: its quest belongs to no dungeon. */
-  dungeon?: { name: string; slug: string };
+  dungeon?: { name: string; slug: string; raid?: boolean };
   /** A quest-chain page's quest (the Cozy Sleeping Bag, the Tier 0.5 questline): the page. */
   page?: { name: string; href: string };
   /** Bosses: the name and its place in the dungeon's boss list (for #boss-N). */
@@ -168,6 +170,15 @@ function buildIndex(): Map<number, ItemEntry> {
 
     d.quests.forEach((q) => questItems(q, { dungeon }));
     d.hiddenQuests.forEach((q) => questItems(q, { dungeon }));
+  }
+
+  // The raids' loot (data/notes/raid-loot.json): their bosses and trash, linking to the raid's page.
+  for (const slug of getRaidSlugs()) {
+    const d = getRaid(slug);
+    if (!d) continue;
+    const dungeon = { name: d.name, slug: d.slug, raid: true };
+    d.bosses.forEach((b, i) => b.loot.forEach((it) => loot(it, "drop", { dungeon, boss: { name: b.name, index: i } })));
+    d.trash.forEach((t) => loot(t.item, "trash", { dungeon, boss: { name: "Trash", index: d.bosses.length } }));
   }
 
   // The quest-chain pages' quests (no dungeon page lists most of them). Their

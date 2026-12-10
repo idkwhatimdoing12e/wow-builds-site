@@ -12,9 +12,11 @@ import ruRU from "@/data/locales/ruRU.json";
 import koKR from "@/data/locales/koKR.json";
 import zhCN from "@/data/locales/zhCN.json";
 import zhTW from "@/data/locales/zhTW.json";
-import { langInfo, type Lang, type Locale } from "./i18n";
+import { LANGS, langInfo, type Lang, type Locale } from "./i18n";
+
+const LANG_CODES = LANGS.map((l) => l.code);
 import { JOURNAL_STRINGS } from "./journal-strings";
-import { chainPageKind, getChainPage, getDungeon, type ChainStepFull, type Dungeon, type DungeonSummary, type Quest, type RepNeed } from "./journal";
+import { chainPageKind, getChainPage, getDungeon, getRaid, getRaidSummaries, raidText, type ChainStepFull, type Dungeon, type DungeonSummary, type Quest, type RaidSummary, type RepNeed } from "./journal";
 import { bgName, factionName } from "./pvp";
 
 interface LocaleDoc {
@@ -42,7 +44,7 @@ const doc = (lang: Lang) => DOCS[langInfo(lang).locale];
 /** The addon's interface strings the site shows (sent to the browser). */
 const ADDON_KEYS = [
   "CHAIN_PICK_ONE", "BACK_TO_TIERS", "TIER05_CHAIN", "TIER05_CHAIN_TIP",
-  "DUNGEONS", "DUNGEON_JOURNAL", "MAP", "BOSSES", "QUESTS", "QUEST", "QUESTS_LOWER", "COMING_SOON", "RAIDS_TITLE",
+  "DUNGEONS", "DUNGEON_JOURNAL", "MAP", "BOSSES", "QUESTS", "QUEST", "QUESTS_LOWER", "RAIDS_TITLE", "LOOT",
   "AVAILABLE_FROM_LEVEL", "REQUIRED_QUESTS", "SHOW_WHOLE_CHAIN", "NO_FACTION_QUESTS", "RECIPES_SECTION",
   "OBJECTIVE", "STARTS_AT", "TURN_IN", "NOTES", "REWARD", "REWARDS", "CHOOSE_ONE_REWARD", "ALSO_RECEIVE",
   "SHOW_QUEST_CHAIN", "OPEN_REQUIRED_CHAIN", "CHAIN_REQUIRED", "LEADS_TO", "REQUIRED_PREREQUISITE",
@@ -169,6 +171,36 @@ export function getLocalizedDungeon(slug: string, lang: Lang): Dungeon | null {
     bosses: d.bosses.map((b) => ({ ...b, name: bossName(b.name, lang) })),
     ...(d.map ? { map: { ...d.map, bosses: d.map.bosses.map((b) => ({ ...b, name: bossName(b.name, lang) })) } } : {}),
   };
+}
+
+/** A raid's name, boss names and "10 players" in a language (Systems/Raids.lua); English where the addon has none. */
+function localizeRaid<T extends Dungeon | RaidSummary>(d: T, lang: Lang): T {
+  if (!d.raid || lang === "en") return d;
+  const t = raidText(d.raid.key, langInfo(lang).locale);
+  const raid = { ...d.raid, sizeText: t.sizeText ? t.sizeText.replace("%d", String(d.raid.size)) : d.raid.sizeText };
+  if (!("bosses" in d)) return { ...d, name: t.name || d.name, raid };
+  return { ...d, name: t.name || d.name, raid, bosses: d.bosses.map((b, i) => ({ ...b, name: t.bosses?.[i] || b.name })) };
+}
+
+/** The raids' cards in a language. */
+export function getLocalizedRaidSummaries(lang: Lang): RaidSummary[] {
+  return getRaidSummaries().map((r) => localizeRaid(r, lang));
+}
+
+/** A raid's page in a language. */
+export function getLocalizedRaid(slug: string, lang: Lang): Dungeon | null {
+  const d = getRaid(slug);
+  return d && localizeRaid(d, lang);
+}
+
+/** The header's Raids menu: each raid's name and "10 players" per game language. */
+export function raidMenu(): { slug: string; names: Record<string, string>; sizeText: Record<string, string> }[] {
+  const byLang = Object.fromEntries(LANG_CODES.map((l) => [langInfo(l).locale, getLocalizedRaidSummaries(l)]));
+  return getRaidSummaries().map((r, i) => ({
+    slug: r.slug,
+    names: Object.fromEntries(Object.entries(byLang).map(([loc, list]) => [loc, list[i].name])),
+    sizeText: Object.fromEntries(Object.entries(byLang).map(([loc, list]) => [loc, list[i].raid.sizeText])),
+  }));
 }
 
 /** Dungeon names by slug, per language, for the header's menu. */

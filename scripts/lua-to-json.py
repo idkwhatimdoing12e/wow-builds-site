@@ -188,6 +188,37 @@ return { classes = CLASS_ORDER, tier0 = T0, tier05 = T05, pieceQuest = PIECE_QUE
             pvp_bgs = lua.eval("function(src) return load(src, '@Systems/PvP.lua (BGS)') end")(block)()
             print("loaded the battlegrounds from Systems/PvP.lua")
 
+    # Raids (Systems/Raids.lua): the raid cards (key, page name, raid size,
+    # card art, bosses in order), their names and bosses in the game's
+    # languages, and the "%d players" line. Run just those tables: the rest
+    # of the file needs the game. The file's ACROSS table only reorders the
+    # bosses for the addon's two-column grid, so the lists stay in their
+    # written order here.
+    raids = None
+    rf = os.path.join(addon_dir, "Systems", "Raids.lua")
+    if os.path.exists(rf):
+        src = open(rf, encoding="utf-8").read()
+        rl = re.search(r"^local RAIDS = \{.*?^\}", src, re.S | re.M)
+        rn = re.search(r"^local NAMES = \{.*?^\}", src, re.S | re.M)
+        rb = re.search(r"^local BOSSES = \{.*?^\}", src, re.S | re.M)
+        rs = re.search(r"^\s*local strings = \{.*?^\s*\}", src, re.S | re.M)
+        # The bosses' loot, by boss name: { itemID, name, "Slot, Type", quality }.
+        # An item with byFaction (the Head of Onyxia) keeps the Alliance's ID.
+        rlo = re.search(r"^([ \t]*)local LOOT = \{.*?^\1\}", src, re.S | re.M)
+        # The bosses' NPC IDs, for their portraits: { ["Name"] = npcID }.
+        rnp = re.search(r"^([ \t]*)local RAID_NPCS = \{.*?^\1\}", src, re.S | re.M)
+        # The addon then reorders each raid's bosses (and their names in every
+        # language) to the order its boss list shows: the do-block with ACROSS.
+        rro = re.search(r"^do\s*\n\s*local ACROSS = .*?^end", src, re.S | re.M)
+        if rl and rn and rb:
+            size = rs.group(0) if rs else "local strings = {}"
+            loot = rlo.group(0).strip() if rlo else "local LOOT = {}"
+            npcs = rnp.group(0).strip() if rnp else "local RAID_NPCS = {}"
+            reorder = rro.group(0) if rro else ""
+            block = f"{rl.group(0)}\n{rn.group(0)}\n{rb.group(0)}\n{reorder}\n{size}\n{loot}\n{npcs}\nreturn {{ list = RAIDS, names = NAMES, bosses = BOSSES, size = strings, loot = LOOT, npcs = RAID_NPCS }}"
+            raids = lua.eval("function(src) return load(src, '@Systems/Raids.lua (RAIDS)') end")(block)()
+            print("loaded the raids from Systems/Raids.lua")
+
     # Alterac Valley's quests (Systems/PvPQuests.lua) are a quest-chain page
     # the addon builds when it loads (FDJ.DB["Alterac Valley Quests"], with
     # its chains and steps). It writes the objectives from the PvP pages'
@@ -277,6 +308,8 @@ return { classes = CLASS_ORDER, tier0 = T0, tier05 = T05, pieceQuest = PIECE_QUE
     if pvp:
         result["PVP"] = pvp
     result["FACTION_VARIANTS"] = variants
+    if raids is not None:
+        result["RAIDS"] = lua_to_py(raids, lua)
     for key in ("SLEEPING_BAG_PAGE", "ONYXIA_PAGE", "SLEEPING_BAG_ITEM", "PVP_AV_PAGE", "TIER05_PAGE"):
         if fdj[key] is not None:
             result.setdefault("PAGES", {})[key] = fdj[key]

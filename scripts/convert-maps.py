@@ -56,7 +56,8 @@ def addon_file(addon_dir, ref):
     if not m:
         return None
     rel = re.sub(r"\.(tga|png|blp)$", "", m.group(1).replace("\\", "/"), flags=re.I)
-    for ext in (".tga", ".png"):
+    # .blp: the game's own texture format, which Pillow reads (Media/Maps).
+    for ext in (".tga", ".png", ".blp"):
         p = os.path.join(addon_dir, rel + ext)
         if os.path.exists(p):
             return p

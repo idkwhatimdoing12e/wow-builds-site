@@ -5,6 +5,8 @@ import raw from "@/data/journal.json";
 import portraitsFile from "@/data/npc-portraits.json";
 import gameItemsFile from "@/data/item-game.json";
 import tierItemsFile from "@/data/tier-items.json";
+import raidLootFile from "@/data/notes/raid-loot.json";
+import raidDisplayFile from "@/data/raid-display-ids.json";
 import { QUALITY_COLORS, QUALITY_NAMES, questIsFor, zonePin } from "./journal-shared";
 // Re-exported for server code; browser components import journal-shared directly.
 export { QUALITY_COLORS, QUALITY_NAMES, questIsFor, zonePin };
@@ -155,6 +157,20 @@ interface JournalData {
   /** A chain page's other faction, where its chain differs (the Sleeping Bag's Horde). */
   FACTION_VARIANTS?: Record<string, Partial<Record<Faction, FactionVariant>>>;
   TIER_SETS?: RawTierSets;
+  /** The addon's raids (Systems/Raids.lua, by lua-to-json.py). */
+  RAIDS?: RawRaids;
+}
+
+/** Systems/Raids.lua: the raid cards, and their names, bosses and "%d players" per game language. */
+interface RawRaids {
+  list: { key: string; page: string; size: number; art?: string; bosses: string[] }[];
+  names: Record<string, Record<string, string>>;
+  bosses: Record<string, Record<string, string[]>>;
+  size: Record<string, string>;
+  /** The bosses' loot, by boss name (Systems/Raids.lua's LOOT). */
+  loot?: Record<string, unknown>;
+  /** The bosses' NPC IDs, by boss name (Systems/Raids.lua's RAID_NPCS). */
+  npcs?: Record<string, number>;
 }
 
 interface FactionVariant {
@@ -391,6 +407,8 @@ export interface TrashDrop {
 }
 
 export interface Dungeon extends DungeonSummary {
+  /** A raid (the addon's Raids tab), not a dungeon: its key, size and "10 players" line. */
+  raid?: RaidInfo;
   /** One quest chain, not a dungeon (Onyxia Attunement, Cozy Sleeping Bag): its Quests tab only. */
   chainPage?: boolean;
   entrance?: MapPoint;
@@ -841,7 +859,8 @@ function buildQuestIndex() {
 }
 
 function slugForQuestId(id: number): string | undefined {
-  const e = buildQuestIndex().get(id);
+  const e = buildQuestIndex().get(id < 0 && buildQuestIndex().has(-id) ? -id : id);
+  if (e && e.quest.id < 0) return undefined;
   return e ? questSlug(e.quest.id, e.quest.name) : undefined;
 }
 
@@ -894,7 +913,8 @@ function buildQuest(q: RawQuest, dungeonName: string): Quest {
   const xp = q.liveXPFallback ?? data.FOREVER_QUEST_XP_FALLBACK[String(q.id)] ?? data.FOREVER_QUEST_BASE_XP[String(q.id)];
 
   return {
-    slug: questSlug(q.id, q.name),
+    // The repeatable copy (-5122) links to the quest's own page.
+    slug: q.id < 0 && buildQuestIndex().has(-q.id) ? questSlug(-q.id, buildQuestIndex().get(-q.id)!.quest.name) : questSlug(q.id, q.name),
     id: q.id,
     name: q.name,
     level: q.level,
@@ -941,7 +961,10 @@ export interface QuestPage {
 
 export function getQuestSlugs(): string[] {
   const out: string[] = [];
-  for (const [, e] of buildQuestIndex()) out.push(questSlug(e.quest.id, e.quest.name));
+  // A negative ID is the addon's repeatable copy of a quest (-5122, The
+  // Medallion of Faith): no page of its own; public/_redirects sends its old
+  // address to the quest's page.
+  for (const [, e] of buildQuestIndex()) if (e.quest.id > 0) out.push(questSlug(e.quest.id, e.quest.name));
   return out;
 }
 
@@ -963,4 +986,100 @@ export const journalMeta = data.meta;
 /** English UI text from the addon's locale table (tooltips of the home emblems). */
 export function uiLabel(key: string, fallback: string): string {
   return data.MAP_LABELS?.[key] ?? fallback;
+}
+
+/* ---------- raids (the addon's Raids tab, Systems/Raids.lua) ---------- */
+
+export interface RaidInfo {
+  key: string;
+  size: number;
+  /** "10 players", in the page's language. */
+  sizeText: string;
+}
+
+export interface RaidSummary extends DungeonSummary {
+  raid: RaidInfo;
+}
+
+/** The raid's name, bosses and "%d players" line in a game language; English where the addon has none. */
+export function raidText(key: string, locale: string): { name?: string; bosses?: string[]; sizeText?: string } {
+  const r = data.RAIDS;
+  if (!r) return {};
+  const list = r.bosses[locale]?.[key];
+  return { name: r.names[locale]?.[key], bosses: Array.isArray(list) ? list : undefined, sizeText: r.size[locale] };
+}
+
+/** The raids, in the addon's order, as the Raids tab's cards. */
+export function getRaidSummaries(): RaidSummary[] {
+  return (data.RAIDS?.list ?? []).map((r) => ({
+    slug: slugify(r.page),
+    name: r.page,
+    level: "60",
+    minLevel: 60,
+    location: "",
+    description: "",
+    previewOnly: false,
+    fullItemsTBD: false,
+    questCount: 0,
+    forever: false,
+    aliases: [],
+    questsByFaction: { Alliance: 0, Horde: 0 },
+    bossCount: r.bosses.length,
+    raid: { key: r.key, size: r.size, sizeText: (data.RAIDS?.size.enUS ?? "%d players").replace("%d", String(r.size)) },
+  }));
+}
+
+export function getRaidSlugs(): string[] {
+  return getRaidSummaries().map((r) => r.slug);
+}
+
+/** The raids' loot (data/notes/raid-loot.json): raid slug -> boss (English) or _trash -> items. */
+const RAID_LOOT = raidLootFile as Record<string, Record<string, unknown>>;
+
+/** raid-loot.json "_ids": addon item name -> [item ID, its right name], for addon rows still at ID 0. */
+const RAID_LOOT_IDS = ((raidLootFile as Record<string, unknown>)._ids ?? {}) as Record<string, [number, string]>;
+
+/** The addon's loot for a raid boss, then any the site's raid-loot.json adds. */
+function raidBossLoot(slug: string, boss: string): LootTuple[] {
+  const addon = asLoot(data.RAIDS?.loot?.[boss]).map((it) => {
+    const fix = !it[0] ? RAID_LOOT_IDS[it[1]] : undefined;
+    return fix ? ([fix[0], fix[1], ...it.slice(2)] as LootTuple) : it;
+  });
+  const seen = new Set(addon.map((it) => `${it[0]}|${it[1]}`));
+  return [...addon, ...asLoot(RAID_LOOT[slug]?.[boss]).filter((it) => !seen.has(`${it[0]}|${it[1]}`))];
+}
+
+/** raid NPC ID -> its model's display ID (scripts/raid-portraits.py, from the game). */
+const RAID_DISPLAY = raidDisplayFile as Record<string, { displayId: number }>;
+
+/** A raid boss's portrait: its model's stored portrait, else the addon's skull. */
+function raidBossFace(name: string): Pick<Boss, "npcID" | "displayId" | "customPortrait"> {
+  const npcID = data.RAIDS?.npcs?.[name];
+  const displayId = npcID ? (data.STATIC_DISPLAY_IDS[String(npcID)] ?? RAID_DISPLAY[String(npcID)]?.displayId) : undefined;
+  return displayId ? { npcID, displayId } : { npcID, customPortrait: "/journal/ui/skull.png" };
+}
+
+/**
+ * A raid's page: its bosses in the addon's order, with their portraits (the
+ * addon's skull until the game has told us a boss's model), and their loot from the addon (Systems/Raids.lua) plus
+ * data/notes/raid-loot.json.
+ */
+export function getRaid(slug: string): Dungeon | null {
+  const summary = getRaidSummaries().find((r) => r.slug === slug);
+  const raw = data.RAIDS?.list.find((r) => slugify(r.page) === slug);
+  if (!summary || !raw) return null;
+  return {
+    ...summary,
+    quests: [],
+    hiddenQuests: [],
+    trash: asLoot(RAID_LOOT[slug]?._trash).map((item) => ({ item, source: item[4] })),
+    bosses: raw.bosses.map((name) => ({
+      name,
+      ...raidBossFace(name),
+      rare: false,
+      loot: raidBossLoot(slug, name),
+      recipes: [],
+      shared: [],
+    })),
+  };
 }

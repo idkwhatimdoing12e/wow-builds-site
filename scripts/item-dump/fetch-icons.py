@@ -102,9 +102,14 @@ def download_icon(name):
     dest = os.path.join(ICON_DIR, f"{name}.webp")
     if os.path.exists(dest):
         return True
-    for region in ("classic-us", "us"):
+    # Blizzard's render server first; Wowhead's icon CDN for the new icons it lacks.
+    for url in (
+        f"https://render.worldofwarcraft.com/classic-us/icons/56/{name}.jpg",
+        f"https://render.worldofwarcraft.com/us/icons/56/{name}.jpg",
+        f"https://wow.zamimg.com/images/wow/icons/large/{name}.jpg",
+    ):
         try:
-            data = get(f"https://render.worldofwarcraft.com/{region}/icons/56/{name}.jpg", timeout=30)
+            data = get(url, timeout=30)
         except Exception:
             continue
         im = Image.open(io.BytesIO(data)).convert("RGB").resize((56, 56), Image.LANCZOS)

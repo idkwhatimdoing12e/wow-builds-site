@@ -67,6 +67,15 @@ def main():
         im.save(os.path.join(OUT, out), "WEBP", quality=82)
         manifest["cards"][name] = "/journal/" + out
 
+    # The raid cards (Systems/Raids.lua): the whole picture, as the addon draws it.
+    for raid in (data.get("RAIDS") or {}).get("list", []):
+        src = addon_media_path(addon_dir, raid.get("art", ""))
+        if not src:
+            continue
+        out = f"art/{slugify(raid['page'])}-card.webp"
+        Image.open(src).convert("RGB").save(os.path.join(OUT, out), "WEBP", quality=82)
+        manifest["cards"][raid["page"]] = "/journal/" + out
+
     for name, ref in data.get("DUNGEON_PAGE_ART", {}).items():
         src = addon_media_path(addon_dir, ref)
         if not src:

@@ -68,6 +68,13 @@ def main():
     for s in (tier.get("tier05") or {}).values():
         for v in s.get("versions", []):
             ids.update(int(i) for i in v.get("items", []))
+    # Raids: the bosses' loot (Systems/Raids.lua), by boss name.
+    collect((journal.get("RAIDS") or {}).get("loot", {}), ids, True)
+    # ...and the site's own raid loot (data/notes/raid-loot.json): "_ids" fills addon rows at ID 0.
+    with open(os.path.join(ROOT, "data", "notes", "raid-loot.json"), encoding="utf-8") as f:
+        raid_site = json.load(f)
+    ids.update(int(v[0]) for v in (raid_site.get("_ids") or {}).values())
+    collect({k: v for k, v in raid_site.items() if k != "_ids"}, ids, True)
     # PvP: the battlegrounds' rewards, Alterac Valley's quests, Honor & Ranks.
     ids.update(pvp_item_ids(journal))
     ids = sorted(i for i in ids if i > 0)

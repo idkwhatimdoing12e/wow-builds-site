@@ -59,9 +59,7 @@ export default function JournalHome({ dungeons, emblemText }: Props) {
               style={d.art ? { backgroundImage: `url(${d.art})` } : { backgroundImage: d.gradient }}
             >
               <span className="jw-card-name">{d.name}</span>
-              {d.previewOnly ? (
-                <span className="jw-card-quests">{t("COMING_SOON")}</span>
-              ) : (
+              {d.previewOnly ? null : (
                 <span className="jw-card-quests">
                   <img src={crest} alt={faction} width={20} height={20} />
                   {d.questsByFaction[faction]} {d.questsByFaction[faction] === 1 ? t("QUEST") : t("QUESTS_LOWER")}

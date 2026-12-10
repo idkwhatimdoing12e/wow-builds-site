@@ -8,6 +8,8 @@ import { SHOW_COMMENTS } from "@/app/lib/release";
 interface BluePost {
   id: number;
   topicId: number;
+  /** The post's number in its thread: its page shows that post only. */
+  number?: number;
   slug: string;
   comments: number;
   title: string;
@@ -65,7 +67,7 @@ export default function BluePosts() {
       <ul className="bp-list">
         {posts.slice(0, SHOWN).map((p) => (
           <li key={p.id}>
-            <a href={h(`/blue/${p.topicId}${p.slug ? `-${p.slug}` : ""}`)} className="bp-card">
+            <a href={h(`/blue/${p.topicId}${p.slug ? `-${p.slug}` : ""}${p.number ? `?post=${p.number}` : ""}`)} className="bp-card">
               <span className="bp-who">
                 {p.avatar && <img src={p.avatar} alt="" width={28} height={28} loading="lazy" className="bp-avatar" />}
                 <span className="bp-author">{p.author}</span>

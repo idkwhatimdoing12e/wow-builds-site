@@ -78,7 +78,6 @@ interface Comment {
 }
 
 /** The blue posts shown before "Show N more". */
-const FIRST_POSTS = 3;
 const MAX_LEN = 1500;
 /** Characters one account can keep (worker/auth.js). */
 const MAX_CHARACTERS = 10;
@@ -665,7 +664,16 @@ export default function BluePostView() {
   }, [t]);
 
   const posts = useMemo(() => topic?.posts ?? [], [topic]);
-  const shown = showAll ? posts : posts.slice(0, FIRST_POSTS);
+  // One post at a time: the one the card pointed at (?post=<number in the
+  // thread>), else the newest. A hotfix thread gets a new blue post for every
+  // day's patch notes; the rest stay one click away.
+  const [wanted, setWanted] = useState<number | null>(null);
+  useEffect(() => {
+    const n = Number(new URLSearchParams(window.location.search).get("post"));
+    setWanted(Number.isInteger(n) && n > 0 ? n : null);
+  }, []);
+  const focus = posts.find((p) => p.number === wanted) ?? posts[posts.length - 1];
+  const shown = showAll ? posts : focus ? [focus] : [];
 
   return (
     <div className="sx-wrap bpp">
@@ -690,9 +698,9 @@ export default function BluePostView() {
             {shown.map((p) => (
               <ForumPostView key={p.id} p={p} />
             ))}
-            {!showAll && posts.length > FIRST_POSTS && (
+            {!showAll && posts.length > 1 && (
               <button type="button" className="bpp-more" onClick={() => setShowAll(true)}>
-                {t("s_bp_more", posts.length - FIRST_POSTS)}
+                {t("s_bp_more", posts.length - 1)}
               </button>
             )}
             <footer className="bpp-source">

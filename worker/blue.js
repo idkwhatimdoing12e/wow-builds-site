@@ -96,6 +96,8 @@ export async function bluePosts(request, env, ctx, counts) {
     posts.push({
       id: p.id,
       topicId: p.topic_id,
+      // Which post in the thread: the card opens that one post, not the whole thread.
+      number: p.post_number,
       slug: p.topic_slug || "",
       title: decode(p.topic_title ?? ""),
       url: `${FORUM}${p.url}`,

@@ -264,10 +264,11 @@ export default function CharacterPanel({ index }: { index: IndexDungeon[] }) {
     return (
       <div className="wp">
         <h1 className="wp-title">Your character</h1>
-        <p className="wp-text">
-          Bring your progress in from the addon. In game, type <code className="ch-cmd">/dj export</code>, press
-          Ctrl+A then Ctrl+C in the box that opens, and paste it below.
-        </p>
+        <ol className="wp-list wp-steps">
+          <li>In game, type <code className="ch-cmd">/dj export</code>.</li>
+          <li>Copy the text.</li>
+          <li>Paste it below and press &ldquo;Show my progress&rdquo;.</li>
+        </ol>
         <form onSubmit={(e) => void onImport(e)}>
           <textarea
             className="ch-input"
@@ -284,8 +285,8 @@ export default function CharacterPanel({ index }: { index: IndexDungeon[] }) {
           </p>
         </form>
         <p className="wp-note">
-          The code never leaves your browser. It is kept in this browser and in the page address, so nothing is
-          uploaded and no account is needed.
+          Your text is read in this browser tab and is not uploaded. This browser keeps it for your next visit. Only
+          your class, faction and level are counted, anonymously, in the site&apos;s visitor statistics.
         </p>
       </div>
     );

@@ -40,6 +40,7 @@ export default function DungeonView({
   next = null,
   character,
   intro,
+  note,
   tabs,
 }: {
   d: Dungeon;
@@ -48,6 +49,8 @@ export default function DungeonView({
   character?: CharacterView;
   /** The dungeon page's written overview, shown under the name and level. */
   intro?: React.ReactNode;
+  /** Exehn's "Before you go in" note, above the overview and the tabs. */
+  note?: React.ReactNode;
   /** A quest-chain page's row of home tabs, shown where the Dungeons button and arrows are. */
   tabs?: React.ReactNode;
 }) {
@@ -263,20 +266,28 @@ export default function DungeonView({
     }
   };
 
+  // A raid's page steps through the raids, and its middle button goes back to the Raids tab
+  // (the addon swaps "Dungeons" for "Raids" there).
+  const base = d.raid ? "/raid" : "/dungeon";
+
   return (
     <div ref={root} className="wf-dview">
       {!character && d.chainPage && tabs && <div className="wf-crumb wf-crumb-tabs">{tabs}</div>}
       {!character && !d.chainPage && (
         <div className="wf-crumb">
-          {/* The addon's arrows either side of "Dungeons": the previous and next dungeon. */}
+          {/* The addon's arrows either side of "Dungeons": the previous and next dungeon (or raid). */}
           {prev ? (
-            <Link href={h(`/dungeon/${prev.slug}`)} className="wp-page wp-page-prev wf-crumb-arrow" aria-label={prev.name} title={prev.name} />
+            <Link href={h(`${base}/${prev.slug}`)} className="wp-page wp-page-prev wf-crumb-arrow" aria-label={prev.name} title={prev.name} />
           ) : (
             <span className="wp-page wp-page-prev wf-crumb-arrow is-off" aria-hidden="true" />
           )}
-          <Link href={h("/")} className="wf-btn wf-btn-red wf-btn-sm">{t("DUNGEONS")}</Link>
+          {d.raid ? (
+            <Link href={h("/raids")} className="wf-btn wf-btn-red wf-btn-sm">{t("RAIDS_TITLE")}</Link>
+          ) : (
+            <Link href={h("/")} className="wf-btn wf-btn-red wf-btn-sm">{t("DUNGEONS")}</Link>
+          )}
           {next ? (
-            <Link href={h(`/dungeon/${next.slug}`)} className="wp-page wp-page-next wf-crumb-arrow" aria-label={next.name} title={next.name} />
+            <Link href={h(`${base}/${next.slug}`)} className="wp-page wp-page-next wf-crumb-arrow" aria-label={next.name} title={next.name} />
           ) : (
             <span className="wp-page wp-page-next wf-crumb-arrow is-off" aria-hidden="true" />
           )}
@@ -286,7 +297,7 @@ export default function DungeonView({
       <div className="wf-dheader">
         <div>
           <h1 className="wf-dname">{d.name}</h1>
-          <div className="wf-dlevel">LV {d.level}</div>
+          <div className="wf-dlevel">LV {d.level}{d.raid && <span className="wf-dsize"> · {d.raid.sizeText}</span>}</div>
         </div>
         {!d.previewOnly && (
           <div className="wf-dtabs">
@@ -300,12 +311,16 @@ export default function DungeonView({
                 <img className="wf-tab-ico" src="/journal/ui/skull.png" alt="" width={24} height={24} /> {t("BOSSES")}
               </button>
             )}
-            <button type="button" data-tab="quests" className={`wf-btn wf-tab ${tab === "quests" ? "wf-tab-active" : "wf-btn-red"}`} onClick={() => setTab("quests")}>
-              <img className="wf-tab-ico wf-tab-ico-q" src="/journal/ui/quest-available.png" alt="" width={24} height={24} /> {t("QUESTS")}
-            </button>
+            {/* A raid without quests has no Quests tab. */}
+            {!(d.raid && d.quests.length === 0) && (
+              <button type="button" data-tab="quests" className={`wf-btn wf-tab ${tab === "quests" ? "wf-tab-active" : "wf-btn-red"}`} onClick={() => setTab("quests")}>
+                <img className="wf-tab-ico wf-tab-ico-q" src="/journal/ui/quest-available.png" alt="" width={24} height={24} /> {t("QUESTS")}
+              </button>
+            )}
           </div>
         )}
       </div>
+      {note}
       {intro}
 
       {d.previewOnly ? (
@@ -429,6 +444,11 @@ export default function DungeonView({
                       <div className="wf-chainpanel">
                         {chainStepLabels(q.chain).map((l, i) => {
                           const s = q.chain[i];
+                          // Steps sharing a name (Onyxia's six "The True Masters"): who
+                          // gives each one and who takes it, so they don't look the same.
+                          const twin = q.chain.some((o, j) => j !== i && o.name === s.name);
+                          const who = (x?: string) => (x ?? "").split(",")[0].trim();
+                          const route = twin && s.detail?.pickup ? [who(s.detail.pickup), who(s.detail.turnin)].filter(Boolean).join(" → ") : "";
                           return (
                             <Fragment key={`${s.id}-${i}`}>
                               {l.opens && <div className="wf-chainchoice">{l.n}. {t.or("CHAIN_PICK_ONE", "You just need 1 of the following quests:")}</div>}
@@ -438,6 +458,7 @@ export default function DungeonView({
                                 onClick={() => selectStep(q.id, i)}
                               >
                                 {l.inChoice ? "- " : `${l.n}. `}{s.name}
+                                {route && <span className="wf-chainstep-sub">{route}</span>}
                               </button>
                             </Fragment>
                           );
@@ -458,7 +479,7 @@ export default function DungeonView({
                 chain={stepParent.chain}
                 onStep={(i) => selectStep(stepParent.id, i)}
               />
-            ) : selectedQuest ? (
+            ) : !character ? null : selectedQuest ? (
               <QuestPanel
                 q={selectedQuest}
                 done={done.has(selectedQuest.id)}
@@ -468,6 +489,24 @@ export default function DungeonView({
               />
             ) : (
               <p className="wf-note">{t("NO_FACTION_QUESTS", factionName(faction))}</p>
+            )}
+            {/* Every quest's panel is in the page, both factions' (search engines
+                and readers without JavaScript see them all); only the picked one shows. */}
+            {!character && (
+              <>
+                {[...d.quests, ...(selectedQuest && !d.quests.includes(selectedQuest) ? [selectedQuest] : [])].map((q, i) => (
+                  <div key={`${q.id}-${q.faction}-${i}`} className="wf-slot" hidden={!!selectedStep || q !== selectedQuest}>
+                    <QuestPanel
+                      q={q}
+                      done={done.has(q.id)}
+                      onSelectQuest={selectQuest}
+                      canSelect={(id) => inDungeon.has(id)}
+                      onShowChain={() => showChain(q.id)}
+                    />
+                  </div>
+                ))}
+                {!selectedQuest && !selectedStep && <p className="wf-note">{t("NO_FACTION_QUESTS", factionName(faction))}</p>}
+              </>
             )}
           </div>
         </div>
@@ -502,21 +541,35 @@ export default function DungeonView({
             </ul>
           </div>
           <div className="wf-pane wf-pane-detail">
-            {bossIdx < bossItems.length ? <BossPanel boss={bossItems[bossIdx]} /> : <TrashPanel trash={d.trash} />}
+            {/* Every boss's panel is in the page (search engines and readers
+                without JavaScript see all the drops); only the picked one shows.
+                A character card draws just the picked one. */}
+            {character ? (
+              bossIdx < bossItems.length ? <BossPanel boss={bossItems[bossIdx]} /> : <TrashPanel trash={d.trash} />
+            ) : (
+              <>
+                {bossItems.map((b, i) => (
+                  <div key={b.name} className="wf-slot" hidden={bossIdx !== i}>
+                    <BossPanel boss={b} />
+                  </div>
+                ))}
+                {showTrash && (
+                  <div className="wf-slot" hidden={bossIdx !== bossItems.length}>
+                    <TrashPanel trash={d.trash} />
+                  </div>
+                )}
+              </>
+            )}
           </div>
         </div>
         )}
         </>
       )}
 
-      {d.fullItemsTBD && !d.previewOnly && (
-        <p className="wf-tbd">{t("s_items_tbd")}</p>
-      )}
-
       {!character && !d.chainPage && (
         <div className="wf-pager">
-          {prev ? <Link href={h(`/dungeon/${prev.slug}`)} className="wf-btn wf-btn-dark wf-btn-sm">← {prev.name}</Link> : <span />}
-          {next ? <Link href={h(`/dungeon/${next.slug}`)} className="wf-btn wf-btn-dark wf-btn-sm">{next.name} →</Link> : <span />}
+          {prev ? <Link href={h(`${base}/${prev.slug}`)} className="wf-btn wf-btn-dark wf-btn-sm">← {prev.name}</Link> : <span />}
+          {next ? <Link href={h(`${base}/${next.slug}`)} className="wf-btn wf-btn-dark wf-btn-sm">{next.name} →</Link> : <span />}
         </div>
       )}
     </div>

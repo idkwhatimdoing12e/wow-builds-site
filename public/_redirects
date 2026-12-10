@@ -4,4 +4,6 @@
 /vanilla/*           /  301
 /tbc/*               /  301
 /wotlk/*             /  301
-/news                /  302
+# The addon's repeatable copy of The Medallion of Faith had a page of its own.
+/quest/-5122-the-medallion-of-faith  /quest/5122-the-medallion-of-faith  301
+/:lang/quest/-5122-the-medallion-of-faith  /:lang/quest/5122-the-medallion-of-faith  301

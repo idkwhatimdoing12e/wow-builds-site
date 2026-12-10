@@ -31,7 +31,7 @@ function useNumber() {
 
 /* ---------- the PvP page: the cards ---------- */
 
-export function PvpCards({ cards }: { cards: PvpCardView[] }) {
+export function PvpCards({ cards, intro }: { cards: PvpCardView[]; intro?: React.ReactNode }) {
   const t = useT();
   const h = useHref();
   return (
@@ -39,6 +39,7 @@ export function PvpCards({ cards }: { cards: PvpCardView[] }) {
       <div className="pv-head">
         <h1 className="wf-dname">{t.or("PVP_BATTLEGROUNDS", "Battlegrounds")}</h1>
       </div>
+      {intro}
       <ul className="pv-cards">
         {cards.map((c) => (
           <li key={c.key}>

@@ -40,8 +40,11 @@ export default function TierSetsView({
   title,
   classes,
   chain,
+  intro,
 }: {
   title: string;
+  /** A short line under the heading (English pages). */
+  intro?: React.ReactNode;
   classes: TierClassView[];
   /** The Tier 0.5 questline's button (Systems/Tier05Chain.lua), left of the class filter. */
   chain?: { href: string; label: string; tip: string };
@@ -106,6 +109,7 @@ export default function TierSetsView({
         </div>
         </div>
       </div>
+      {intro}
 
       {shown.map((c) => (
         <section key={c.token} className="ts-set" aria-labelledby={`ts-${c.token}`}>
