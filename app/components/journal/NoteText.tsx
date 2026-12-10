@@ -15,6 +15,14 @@ export function NoteText({ text }: { text: string }) {
           <p key={i}>
             <Inline text={b.text} />
           </p>
+        ) : b.kind === "ol" ? (
+          <ol key={i}>
+            {b.items.map((it, j) => (
+              <li key={j}>
+                <Inline text={it} />
+              </li>
+            ))}
+          </ol>
         ) : (
           <ul key={i}>
             {b.items.map((it, j) => (

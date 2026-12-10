@@ -3009,6 +3009,11 @@ a.pv-icon:hover { filter: brightness(1.15); }
 .rd-panel-meta { margin: 6px 0 0; color: var(--g-muted); font-size: 14.5px; }
 .rd-article { margin-top: 18px; color: var(--g-text); font-size: 16.5px; line-height: 1.65; }
 .rd-article p { margin: 0 0 14px; }
+.rd-article ol, .rd-article ul { margin: 0 0 14px; padding-left: 24px; }
+.rd-article ol { list-style: decimal; }
+.rd-article ul { list-style: disc; }
+.rd-article li { margin: 0 0 6px; padding-left: 4px; }
+.rd-article li::marker { color: var(--g-name); font-weight: 600; }
 
 /* The loot: one table per boss, under the introduction. */
 .rd-loot { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--g-line); }

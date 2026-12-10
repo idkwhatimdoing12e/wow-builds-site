@@ -39,7 +39,8 @@ addon has the real ID, the entry does nothing and can go.
 The Raids page (/raids), English only:
 
 - `intro`: the introduction under the page title. `date` (as 2026-12-10)
-  is shown above it; `text` follows the same rules as a dungeon note.
+  is shown above it; `text` follows the same rules as a dungeon note
+  ("1. " at the start of a line makes a numbered list).
 - `articles`: one article per raid slug (barrow-deeps, hyjal-summit,
   onyxias-lair), shown in that raid's tab above its bosses. A raid without
   an article shows its picture, size, bosses and the journal link only.

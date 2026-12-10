@@ -57,7 +57,7 @@ export function getQuestNote(id: number): string | null {
 }
 
 /** A note's text as blocks: paragraphs, and runs of "- " lines as one list. */
-export type NoteBlock = { kind: "p"; text: string } | { kind: "ul"; items: string[] };
+export type NoteBlock = { kind: "p"; text: string } | { kind: "ul" | "ol"; items: string[] };
 
 export function noteBlocks(text: string): NoteBlock[] {
   const blocks: NoteBlock[] = [];
@@ -69,11 +69,15 @@ export function noteBlocks(text: string): NoteBlock[] {
       para = [];
     };
     for (const l of lines) {
-      if (l.startsWith("- ")) {
+      // "- " starts a list item, "1. " a numbered one.
+      const num = /^\d+\.\s+/.exec(l);
+      if (l.startsWith("- ") || num) {
         flush();
+        const kind = num ? "ol" : "ul";
+        const item = num ? l.slice(num[0].length) : l.slice(2);
         const last = blocks[blocks.length - 1];
-        if (last?.kind === "ul") last.items.push(l.slice(2));
-        else blocks.push({ kind: "ul", items: [l.slice(2)] });
+        if (last && last.kind === kind) last.items.push(item);
+        else blocks.push({ kind, items: [item] });
       } else para.push(l);
     }
     flush();
