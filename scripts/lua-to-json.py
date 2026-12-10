@@ -157,7 +157,8 @@ def main():
         sets = re.search(r"^local SETS = \{.*?^local CLASS_ORDER = [^\n]*\n", src, re.S | re.M)
         spec = re.search(r"^local SPEC_ICONS = \{.*?^\}", src, re.S | re.M)
         if sets and spec:
-            block = sets.group(0) + spec.group(0) + r"""
+            # An empty FDJ for the code between the tables (Tier 1's strings): it does nothing here.
+            block = "local FDJ = {}\n" + sets.group(0) + spec.group(0) + r"""
 local unpack = table.unpack or unpack
 local T0, T05 = {}, {}
 for token, set in pairs(SETS) do T0[token] = { name = set.name, items = { unpack(set, 1, 8) } } end
