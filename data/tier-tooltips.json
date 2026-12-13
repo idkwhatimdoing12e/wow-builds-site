@@ -1032,6 +1032,65 @@
    "lc": "#ffffff"
   }
  ],
+ "266151": [
+  {
+   "l": "Twisted Bough of the World Tree",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Two-Hand",
+   "lc": "#ffffff",
+   "r": "Staff",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "104 - 157 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 3.00",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(43.50 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+36 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Classes: Priest, Shaman, Druid",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 169 and damage done by up to 56 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Use: Use: Commune with slumbering druids within the Stormrage Barrow Dens. (5 Sec Cooldown)",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 95294
+  }
+ ],
  "272078": [
   {
    "l": "Darkspear Raider's Cloak",
@@ -5168,7 +5227,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 21.74%",
+   "l": "Drop Chance: 18.75%",
    "lc": "#ffffff"
   }
  ],
@@ -5596,6 +5655,63 @@
    "lc": "#ffffff"
   }
  ],
+ "278314": [
+  {
+   "l": "Chain of the Dark Elder",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "416 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 140 / 140",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 19.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 50381
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.56%",
+   "lc": "#ffffff"
+  }
+ ],
  "278315": [
   {
    "l": "Helm of the Unbreakable",
@@ -5871,6 +5987,63 @@
    "lc": "#ffffff"
   }
  ],
+ "278321": [
+  {
+   "l": "Snowdrift Bindings",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "182 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 26516
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 16.67%",
+   "lc": "#ffffff"
+  }
+ ],
  "278322": [
   {
    "l": "Bearclaw Bracers",
@@ -5918,6 +6091,45 @@
   {
    "l": "Drop Chance: 11.11%",
    "lc": "#ffffff"
+  }
+ ],
+ "278323": [
+  {
+   "l": "Great Bear's Mark",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Neck",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +5.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 32212
   }
  ],
  "278389": [
@@ -6176,6 +6388,100 @@
   },
   {
    "l": "Drop Chance: 50.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278408": [
+  {
+   "l": "Chaps of Faded Reverie",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "173 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Restores +10 mana per 5 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 62 and damage done by up to 21 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 42145
+  }
+ ],
+ "278409": [
+  {
+   "l": "Ashleaf Treads",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "136 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+25 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +7.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.1%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31807
+  },
+  {
+   "l": "Dropped by: Mave Whisperwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 16.67%",
    "lc": "#ffffff"
   }
  ],
@@ -7856,6 +8162,65 @@
    "lc": "#ffffff"
   }
  ],
+ "278447": [
+  {
+   "l": "Sacred Glade Talwar",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "One-Hand",
+   "lc": "#ffffff",
+   "r": "Sword",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "72 - 135 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 2.20",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(47.05 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+9 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+5 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Swords +1.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 86195
+  },
+  {
+   "l": "Dropped by: Mave Whisperwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 16.67%",
+   "lc": "#ffffff"
+  }
+ ],
  "278449": [
   {
    "l": "Tunic of the Restless",
@@ -8017,6 +8382,69 @@
    "lc": "#ffffff"
   }
  ],
+ "278454": [
+  {
+   "l": "Astralthorn Dagger",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Main Hand",
+   "lc": "#ffffff",
+   "r": "Dagger",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "37 - 70 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 1.70",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(31.47 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+6 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 94.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 5 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage done to Elementals by magical spells and effects by up to 14.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 88379
+  },
+  {
+   "l": "Dropped by: Lady Starsong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 20.00%",
+   "lc": "#ffffff"
+  }
+ ],
  "278456": [
   {
    "l": "Rootbinder's Boots",
@@ -8060,6 +8488,59 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 30276
+  }
+ ],
+ "278457": [
+  {
+   "l": "Starsong Circlet",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "160 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+25 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 28.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 5 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 30394
+  },
+  {
+   "l": "Dropped by: Lady Starsong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 20.00%",
+   "lc": "#ffffff"
   }
  ],
  "278463": [
@@ -8476,6 +8957,41 @@
   {
    "l": "Drop Chance: 50.00%",
    "lc": "#ffffff"
+  }
+ ],
+ "278487": [
+  {
+   "l": "Wild God's Favor",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped: Gift of the Wild Gods (1)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Trinket",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Nature Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: +81 Attack Power against Beasts.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 34471
   }
  ],
  "278496": [
@@ -9536,7 +10052,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 7.35%",
+   "l": "Drop Chance: 7.95%",
    "lc": "#ffffff"
   }
  ],
@@ -9651,6 +10167,63 @@
   },
   {
    "l": "Drop Chance: 27.78%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278544": [
+  {
+   "l": "Wildfang Chainmail",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "416 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+22 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +21 Attack Power against Beasts.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 52473
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.56%",
    "lc": "#ffffff"
   }
  ],
@@ -10832,6 +11405,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -10853,7 +11430,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.50%",
+   "l": "Drop Chance: 16.06%",
    "lc": "#ffffff"
   }
  ],
@@ -11131,6 +11708,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -11152,7 +11733,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.00%",
+   "l": "Drop Chance: 4.66%",
    "lc": "#ffffff"
   }
  ],
@@ -11261,6 +11842,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -11278,7 +11863,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.07%",
+   "l": "Drop Chance: 13.86%",
    "lc": "#ffffff"
   }
  ],
@@ -11889,7 +12474,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 7.50%",
+   "l": "Drop Chance: 5.18%",
    "lc": "#ffffff"
   }
  ],
@@ -12755,7 +13340,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 51.28%",
+   "l": "Drop Chance: 51.11%",
    "lc": "#ffffff"
   }
  ],
@@ -12833,7 +13418,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 60.25%",
+   "l": "Drop Chance: 61.29%",
    "lc": "#ffffff"
   }
  ],
@@ -12911,7 +13496,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 42.86%",
+   "l": "Drop Chance: 37.50%",
    "lc": "#ffffff"
   }
  ],
@@ -13084,7 +13669,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.10%",
+   "l": "Drop Chance: 11.11%",
    "lc": "#ffffff"
   }
  ],
@@ -13248,6 +13833,59 @@
   },
   {
    "l": "Drop Chance: 9.38%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279488": [
+  {
+   "l": "Nightsaber Leggings",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "173 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+28 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases your effective stealth level by 1. This effect is doubled at Night.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 43715
+  },
+  {
+   "l": "Dropped by: Lady Starsong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 40.00%",
    "lc": "#ffffff"
   }
  ],
@@ -13556,6 +14194,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -13573,7 +14215,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 2.50%",
+   "l": "Drop Chance: 1.55%",
    "lc": "#ffffff"
   }
  ],
