@@ -1064,22 +1064,26 @@ function raidBossFace(name: string): Pick<Boss, "npcID" | "displayId" | "customP
  * addon's skull until the game has told us a boss's model), and their loot from the addon (Systems/Raids.lua) plus
  * data/notes/raid-loot.json.
  */
-export function getRaid(slug: string): Dungeon | null {
+export function getRaid(slug: string, labels?: Labels): Dungeon | null {
   const summary = getRaidSummaries().find((r) => r.slug === slug);
   const raw = data.RAIDS?.list.find((r) => slugify(r.page) === slug);
   if (!summary || !raw) return null;
+  const bosses: Boss[] = raw.bosses.map((name) => ({
+    name,
+    ...raidBossFace(name),
+    rare: false,
+    loot: raidBossLoot(slug, name),
+    recipes: [],
+    shared: [],
+  }));
+  // The Map tab: the addon's raid map with its boss pins (FDJ.DUNGEON_MAPS, by the raid's page name).
+  const map = buildMap(raw.page, slug, bosses, labels);
   return {
     ...summary,
     quests: [],
     hiddenQuests: [],
     trash: asLoot(RAID_LOOT[slug]?._trash).map((item) => ({ item, source: item[4] })),
-    bosses: raw.bosses.map((name) => ({
-      name,
-      ...raidBossFace(name),
-      rare: false,
-      loot: raidBossLoot(slug, name),
-      recipes: [],
-      shared: [],
-    })),
+    bosses,
+    ...(map ? { map } : {}),
   };
 }

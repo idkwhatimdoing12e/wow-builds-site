@@ -179,7 +179,13 @@ function localizeRaid<T extends Dungeon | RaidSummary>(d: T, lang: Lang): T {
   const t = raidText(d.raid.key, langInfo(lang).locale);
   const raid = { ...d.raid, sizeText: t.sizeText ? t.sizeText.replace("%d", String(d.raid.size)) : d.raid.sizeText };
   if (!("bosses" in d)) return { ...d, name: t.name || d.name, raid };
-  return { ...d, name: t.name || d.name, raid, bosses: d.bosses.map((b, i) => ({ ...b, name: t.bosses?.[i] || b.name })) };
+  const bosses = d.bosses.map((b, i) => ({ ...b, name: t.bosses?.[i] || b.name }));
+  // The map's pins carry the boss names too.
+  const map = d.map && {
+    ...d.map,
+    bosses: d.map.bosses.map((p) => (p.bossIndex !== undefined ? { ...p, name: bosses[p.bossIndex]?.name || p.name } : p)),
+  };
+  return { ...d, name: t.name || d.name, raid, bosses, ...(map ? { map } : {}) };
 }
 
 /** The raids' cards in a language. */
@@ -189,7 +195,7 @@ export function getLocalizedRaidSummaries(lang: Lang): RaidSummary[] {
 
 /** A raid's page in a language. */
 export function getLocalizedRaid(slug: string, lang: Lang): Dungeon | null {
-  const d = getRaid(slug);
+  const d = getRaid(slug, mapLabels(lang));
   return d && localizeRaid(d, lang);
 }
 

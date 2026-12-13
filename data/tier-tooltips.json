@@ -91,7 +91,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 6.38%",
+   "l": "Drop Chance: 7.37%",
    "lc": "#ffffff"
   }
  ],
@@ -142,7 +142,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 13.21%",
+   "l": "Drop Chance: 9.68%",
    "lc": "#ffffff"
   }
  ],
@@ -172,6 +172,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -189,7 +193,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.66%",
+   "l": "Drop Chance: 5.07%",
    "lc": "#ffffff"
   }
  ],
@@ -223,6 +227,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -240,7 +248,66 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 1.89%",
+   "l": "Drop Chance: 1.38%",
+   "lc": "#ffffff"
+  }
+ ],
+ "17078": [
+  {
+   "l": "Sapphiron Drape",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Back",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "50 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+9 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+6 Arcane Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+6 Frost Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 16.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 25393
+  },
+  {
+   "l": "Dropped by: Onyxia",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 6.45%",
    "lc": "#ffffff"
   }
  ],
@@ -267,8 +334,172 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 69.57%",
+   "l": "Drop Chance: 70.51%",
    "lc": "#ffffff"
+  }
+ ],
+ "18202": [
+  {
+   "l": "Eskhandar's Left Claw",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Off Hand",
+   "lc": "#ffffff",
+   "r": "Fist Weapon",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "49 - 92 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 1.50",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(47.00 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+7 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chance on hit: Slows enemy's movement by 60% and causes them to bleed for 105 damage over 5 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": ""
+  },
+  {
+   "l": "Spirit of Eskhandar (0/4)",
+   "lc": "#ffd100"
+  },
+  {
+   "l": "Eskhandar's Right Claw",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Eskhandar's Left Claw",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Eskhandar's Pelt",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Eskhandar's Collar",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "(2) Set: +30 Attack Power against Humanoids.",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "(3) Set: Improves your chance to get a critical strike by 1.0%. This effect is doubled at Night.",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "(4) Set: 1% chance on a melee hit to call forth the spirit of Eskhandar to protect you in battle for 2 min. (Proc chance: 1%, 2m cooldown)",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 84646
+  }
+ ],
+ "18203": [
+  {
+   "l": "Eskhandar's Right Claw",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Main Hand",
+   "lc": "#ffffff",
+   "r": "Fist Weapon",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "49 - 92 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 1.50",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(47.00 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chance on hit: Increases your Attack Speed by 10% for 6 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": ""
+  },
+  {
+   "l": "Spirit of Eskhandar (0/4)",
+   "lc": "#ffd100"
+  },
+  {
+   "l": "Eskhandar's Right Claw",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Eskhandar's Left Claw",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Eskhandar's Pelt",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Eskhandar's Collar",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "(2) Set: +30 Attack Power against Humanoids.",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "(3) Set: Improves your chance to get a critical strike by 1.0%. This effect is doubled at Night.",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "(4) Set: 1% chance on a melee hit to call forth the spirit of Eskhandar to protect you in battle for 2 min. (Proc chance: 1%, 2m cooldown)",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 84646
   }
  ],
  "18204": [
@@ -345,6 +576,84 @@
    "price": 25393
   }
  ],
+ "18205": [
+  {
+   "l": "Eskhandar's Collar",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Neck",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases your chance to Dodge an attack by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": ""
+  },
+  {
+   "l": "Spirit of Eskhandar (0/4)",
+   "lc": "#ffd100"
+  },
+  {
+   "l": "Eskhandar's Right Claw",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Eskhandar's Left Claw",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Eskhandar's Pelt",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Eskhandar's Collar",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "(2) Set: +30 Attack Power against Humanoids.",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "(3) Set: Improves your chance to get a critical strike by 1.0%. This effect is doubled at Night.",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "(4) Set: 1% chance on a melee hit to call forth the spirit of Eskhandar to protect you in battle for 2 min. (Proc chance: 1%, 2m cooldown)",
+   "lc": "#9d9d9d"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33858
+  },
+  {
+   "l": "Dropped by: Onyxia",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.14%",
+   "lc": "#ffffff"
+  }
+ ],
  "18422": [
   {
    "l": "Head of Onyxia",
@@ -375,7 +684,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 37.74%",
+   "l": "Drop Chance: 38.71%",
    "lc": "#ffffff"
   }
  ],
@@ -409,7 +718,124 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 34.04%",
+   "l": "Drop Chance: 38.71%",
+   "lc": "#ffffff"
+  }
+ ],
+ "18705": [
+  {
+   "l": "Mature Black Dragon Sinew",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Classes: Hunter",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Dropped by: Onyxia",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 23.04%",
+   "lc": "#ffffff"
+  }
+ ],
+ "18813": [
+  {
+   "l": "Ring of Binding",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+50 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 to All Resistances",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +4.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33858
+  },
+  {
+   "l": "Dropped by: Onyxia",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.53%",
+   "lc": "#ffffff"
+  }
+ ],
+ "21106": [
+  {
+   "l": "Draconic for Dummies",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "\"Chapter IV\"",
+   "lc": "#ffd100"
+  }
+ ],
+ "21108": [
+  {
+   "l": "Draconic for Dummies",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "\"Chapter VI\"",
+   "lc": "#ffd100"
+  },
+  {
+   "l": "Dropped by: Onyxia",
    "lc": "#ffffff"
   }
  ],
@@ -443,6 +869,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -464,7 +894,141 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 21.74%",
+   "l": "Drop Chance: 11.06%",
+   "lc": "#ffffff"
+  }
+ ],
+ "228165": [
+  {
+   "l": "Dragonslayer's Javelin",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Thrown",
+   "lc": "#ffffff",
+   "r": "Thrown",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "77 - 144 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 2.60",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(42.50 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +12 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +12 Attack Power against Dragonkin.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 63484
+  },
+  {
+   "l": "Dropped by: Onyxia",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.98%",
+   "lc": "#ffffff"
+  }
+ ],
+ "228166": [
+  {
+   "l": "Key to the Kingdom",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Two-Hand",
+   "lc": "#ffffff",
+   "r": "Staff",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "120 - 181 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 3.30",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(45.61 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 94.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 5 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Use: Open a difficult lock. (2 Days Cooldown)",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "\"Lady Prestor made good use of this.\"",
+   "lc": "#ffd100"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 101871
+  },
+  {
+   "l": "Dropped by: Onyxia",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 8.76%",
    "lc": "#ffffff"
   }
  ],
@@ -703,6 +1267,59 @@
    "price": 7324
   }
  ],
+ "272403": [
+  {
+   "l": "Valiant's Waistguard",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "385 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Classes: Warrior",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 50000
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  }
+ ],
  "277172": [
   {
    "l": "Corrupted Chillhowl Shard",
@@ -725,7 +1342,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 85.42%",
+   "l": "Drop Chance: 90.32%",
    "lc": "#ffffff"
   }
  ],
@@ -751,7 +1368,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 87.50%",
+   "l": "Drop Chance: 90.06%",
    "lc": "#ffffff"
   }
  ],
@@ -777,7 +1394,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 100.00%",
+   "l": "Drop Chance: 91.57%",
    "lc": "#ffffff"
   }
  ],
@@ -803,7 +1420,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 100.00%",
+   "l": "Drop Chance: 76.68%",
    "lc": "#ffffff"
   }
  ],
@@ -829,7 +1446,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 100.00%",
+   "l": "Drop Chance: 92.09%",
    "lc": "#ffffff"
   }
  ],
@@ -871,6 +1488,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -888,7 +1509,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.87%",
+   "l": "Drop Chance: 12.02%",
    "lc": "#ffffff"
   }
  ],
@@ -924,6 +1545,10 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -941,7 +1566,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 7.25%",
+   "l": "Drop Chance: 11.25%",
    "lc": "#ffffff"
   }
  ],
@@ -977,6 +1602,10 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -994,7 +1623,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.87%",
+   "l": "Drop Chance: 13.10%",
    "lc": "#ffffff"
   }
  ],
@@ -1026,6 +1655,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1043,7 +1676,121 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.26%",
+   "l": "Drop Chance: 5.70%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278206": [
+  {
+   "l": "Dreamcaller's Visage",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "338 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Restores +8 mana per 5 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Durability 85 / 85",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 39667
+  },
+  {
+   "l": "Dropped by: Bandalar, Summit Guardian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.63%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278207": [
+  {
+   "l": "Ironoak Breastplate",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "738 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+32 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+200 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 165 / 165",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +11.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 61651
+  },
+  {
+   "l": "Dropped by: Bandalar, Summit Guardian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.79%",
    "lc": "#ffffff"
   }
  ],
@@ -1090,7 +1837,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 20.29%",
+   "l": "Drop Chance: 12.79%",
    "lc": "#ffffff"
   }
  ],
@@ -1128,6 +1875,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1149,7 +1900,174 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.42%",
+   "l": "Drop Chance: 9.09%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278210": [
+  {
+   "l": "Moonwake Bands",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "44 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 15.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 16106
+  },
+  {
+   "l": "Dropped by: Bandalar, Summit Guardian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.32%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278211": [
+  {
+   "l": "Grovewalker Treads",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "136 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 60 / 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Movement speed increased by 5% in Forest and Grassland areas.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 30397
+  },
+  {
+   "l": "Dropped by: Bandalar, Summit Guardian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 6.01%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278212": [
+  {
+   "l": "Mantle of the Greatstag",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "148 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +7.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 30515
+  },
+  {
+   "l": "Dropped by: Bandalar, Summit Guardian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.02%",
    "lc": "#ffffff"
   }
  ],
@@ -1185,6 +2103,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1202,7 +2124,68 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 13.04%",
+   "l": "Drop Chance: 11.71%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278214": [
+  {
+   "l": "Rootbreaker Boots",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "507 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Nature Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: +30 Attack Power against Elementals.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 42850
+  },
+  {
+   "l": "Dropped by: Bandalar, Summit Guardian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 13.41%",
    "lc": "#ffffff"
   }
  ],
@@ -1249,7 +2232,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 13.04%",
+   "l": "Drop Chance: 11.86%",
    "lc": "#ffffff"
   }
  ],
@@ -1277,6 +2260,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1292,6 +2279,77 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 52737
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 13.89%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278217": [
+  {
+   "l": "Wyr'raendor, the Rotcleaver",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Two-Hand",
+   "lc": "#ffffff",
+   "r": "Axe",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "167 - 251 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 3.40",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(61.47 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: +30 Attack Power against Elementals.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Chance on hit: Deal 105 to 147 Nature damage to the target and their nearest ally. Deals 3 times as much damage to Plants and Undead.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 103385
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.52%",
+   "lc": "#ffffff"
   }
  ],
  "278218": [
@@ -1320,6 +2378,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1341,7 +2403,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.00%",
+   "l": "Drop Chance: 10.23%",
    "lc": "#ffffff"
   }
  ],
@@ -1385,6 +2447,65 @@
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 6.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278220": [
+  {
+   "l": "Stormwraith's Talon",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "One-Hand",
+   "lc": "#ffffff",
+   "r": "Fist Weapon",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "69 - 129 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 2.10",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(47.14 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+6 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 85890
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 8.00%",
    "lc": "#ffffff"
   }
  ],
@@ -1443,7 +2564,129 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.29%",
+   "l": "Drop Chance: 15.62%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278222": [
+  {
+   "l": "Beastbreaker",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "One-Hand",
+   "lc": "#ffffff",
+   "r": "Mace",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "62 - 117 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 1.90",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(47.11 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+7 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Maces +1.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +18 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +15 Attack Power against Beasts.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 86508
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.56%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278226": [
+  {
+   "l": "Wand of Forgotten Wails",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Ranged",
+   "lc": "#ffffff",
+   "r": "Wand",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "107 - 199 Shadow Damage",
+   "lc": "#ffffff",
+   "r": "Speed 2.00",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(76.50 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+5 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+7 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 13.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 65814
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.25%",
    "lc": "#ffffff"
   }
  ],
@@ -1481,6 +2724,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1498,7 +2745,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.81%",
+   "l": "Drop Chance: 14.00%",
    "lc": "#ffffff"
   }
  ],
@@ -1544,6 +2791,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1558,6 +2809,10 @@
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.26%",
    "lc": "#ffffff"
   }
  ],
@@ -1599,6 +2854,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1620,7 +2879,125 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 36.36%",
+   "l": "Drop Chance: 20.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278236": [
+  {
+   "l": "Robe of Withered Boughs",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "100 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 30.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces the hit chance of Root and Snare effects against you by 15%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33851
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.51%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278237": [
+  {
+   "l": "Mask of Festering Madness",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "160 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+22 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+5 Shadow Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.2%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces the duration of all Disease effects applied to you by 15%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31938
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.71%",
    "lc": "#ffffff"
   }
  ],
@@ -1652,6 +3029,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1673,7 +3054,64 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.34%",
+   "l": "Drop Chance: 9.92%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278239": [
+  {
+   "l": "Grips of Fading Life",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "461 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "-20 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Restores +9 health per 5 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 30120
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 7.54%",
    "lc": "#ffffff"
   }
  ],
@@ -1698,6 +3136,10 @@
   },
   {
    "l": "+21 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
    "lc": "#ffffff"
   },
   {
@@ -1726,7 +3168,166 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.34%",
+   "l": "Drop Chance: 13.89%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278247": [
+  {
+   "l": "Hood of Twisted Renewal",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "81 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 2.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 26414
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.92%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278248": [
+  {
+   "l": "Leggings of Forgotten Duty",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "173 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+37 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 90 / 90",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +14.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 44180
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 6.75%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278250": [
+  {
+   "l": "Sporebloom Bracers",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "86 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Nature Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 26 and damage done by up to 9 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Restores 30 Health per 5 sec in Swamp areas.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 20289
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.52%",
    "lc": "#ffffff"
   }
  ],
@@ -1758,6 +3359,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 140 / 140",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1779,7 +3384,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 16.67%",
+   "l": "Drop Chance: 6.75%",
    "lc": "#ffffff"
   }
  ],
@@ -1811,6 +3416,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1832,7 +3441,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.34%",
+   "l": "Drop Chance: 11.51%",
    "lc": "#ffffff"
   }
  ],
@@ -1864,6 +3473,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -1879,6 +3492,222 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 25200
+  }
+ ],
+ "278255": [
+  {
+   "l": "Echoesworn Brigandine",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "197 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 42153
+  },
+  {
+   "l": "Dropped by: Vaelorian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.09%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278256": [
+  {
+   "l": "Belt of Endless Marches",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "234 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 25386
+  },
+  {
+   "l": "Dropped by: Vaelorian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.09%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278257": [
+  {
+   "l": "Spiritbound Wristguards",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "182 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 25480
+  },
+  {
+   "l": "Dropped by: Vaelorian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.09%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278258": [
+  {
+   "l": "Greathelm of the Colossus",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "599 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+32 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+230 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases melee attack range by 1 yds.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 44669
+  },
+  {
+   "l": "Dropped by: Vaelorian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.50%",
+   "lc": "#ffffff"
   }
  ],
  "278259": [
@@ -1924,7 +3753,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.00%",
+   "l": "Drop Chance: 5.68%",
    "lc": "#ffffff"
   }
  ],
@@ -1983,7 +3812,60 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.00%",
+   "l": "Drop Chance: 12.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278263": [
+  {
+   "l": "Spritewing Mantle",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "75 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+25 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 26038
+  },
+  {
+   "l": "Dropped by: Vaelorian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 6.82%",
    "lc": "#ffffff"
   }
  ],
@@ -2019,6 +3901,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -2040,7 +3926,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 20.00%",
+   "l": "Drop Chance: 18.18%",
    "lc": "#ffffff"
   }
  ],
@@ -2117,6 +4003,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -2142,7 +4032,64 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 20.00%",
+   "l": "Drop Chance: 12.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278268": [
+  {
+   "l": "Girdle of Living Granite",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "415 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases your attack speed and casting speed by 2.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects while in Mountainous areas.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 28907
+  },
+  {
+   "l": "Dropped by: Vaelorian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 2.27%",
    "lc": "#ffffff"
   }
  ],
@@ -2189,7 +4136,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 30.00%",
+   "l": "Drop Chance: 12.50%",
    "lc": "#ffffff"
   }
  ],
@@ -2236,7 +4183,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 20.69%",
+   "l": "Drop Chance: 9.52%",
    "lc": "#ffffff"
   }
  ],
@@ -2279,7 +4226,321 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 6.90%",
+   "l": "Drop Chance: 9.13%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278272": [
+  {
+   "l": "Belt of Restorative Gales",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "56 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 57 and damage done by up to 19 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 16673
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278273": [
+  {
+   "l": "Roostkeeper's Visage",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "160 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+31 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Nature Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +10.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 0.9%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31464
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 8.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278274": [
+  {
+   "l": "Summitrider Footpads",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "136 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+22 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.8%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31578
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 14.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278275": [
+  {
+   "l": "Cuirass of the Broken Oath",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "416 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 50579
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278277": [
+  {
+   "l": "Huntmaster's Gauntlets",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "461 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+22 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 12.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 29893
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 8.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278278": [
+  {
+   "l": "Libram of the Wild Sky",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Relic",
+   "lc": "#ffffff",
+   "r": "Libram",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by 1.0 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 25569
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 14.00%",
    "lc": "#ffffff"
   }
  ],
@@ -2311,6 +4572,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 60 / 60",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -2332,7 +4597,274 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 33.33%",
+   "l": "Drop Chance: 12.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278294": [
+  {
+   "l": "Dusksong Dungarees",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "173 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Shadow Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 41988
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 8.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278295": [
+  {
+   "l": "Girdle of Soothing Winds",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "234 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 15 and damage done by up to 5 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 25287
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 8.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278296": [
+  {
+   "l": "Aerieguard Breastplate",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "738 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+22 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+31 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 165 / 165",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 22 and damage done by up to 7 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 59216
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 14.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278297": [
+  {
+   "l": "Thundercrest Pauldrons",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "553 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +7.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 44492
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 8.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278298": [
+  {
+   "l": "Skywarden Pendant",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Neck",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces ranged damage taken by 12.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 34088
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.00%",
    "lc": "#ffffff"
   }
  ],
@@ -2382,6 +4914,10 @@
   },
   {
    "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.50%",
    "lc": "#ffffff"
   }
  ],
@@ -2434,7 +4970,56 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 28.57%",
+   "l": "Drop Chance: 12.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278301": [
+  {
+   "l": "Phasewalkers",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "286 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 28.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 5 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 39954
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 3.12%",
    "lc": "#ffffff"
   }
  ],
@@ -2487,7 +5072,103 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.29%",
+   "l": "Drop Chance: 9.38%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278303": [
+  {
+   "l": "Shattering Star Girdle",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "415 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 28353
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 18.75%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278304": [
+  {
+   "l": "Prism of Duality",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Trinket",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.2%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Chance on harmful spellcast to deal 123 to 185 Nature or Arcane damage. Deals 3 times as much damage to Elves. (100ms cooldown)",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 32341
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 21.74%",
    "lc": "#ffffff"
   }
  ],
@@ -2521,6 +5202,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -2538,7 +5223,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 28.57%",
+   "l": "Drop Chance: 12.50%",
    "lc": "#ffffff"
   }
  ],
@@ -2570,6 +5255,10 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -2587,7 +5276,213 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.29%",
+   "l": "Drop Chance: 12.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278307": [
+  {
+   "l": "Starshaper Vestments",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "197 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+31 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 40896
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.38%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278309": [
+  {
+   "l": "Starfall Leggings",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "364 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+22 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Arcane Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 49446
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 15.62%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278310": [
+  {
+   "l": "Gauntlets of Lunar Resolve",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "461 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 35 and damage done by up to 12 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 29119
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278311": [
+  {
+   "l": "Ring of Last Light",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33215
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.50%",
    "lc": "#ffffff"
   }
  ],
@@ -2637,6 +5532,10 @@
   },
   {
    "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.11%",
    "lc": "#ffffff"
   }
  ],
@@ -2693,7 +5592,64 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 33.33%",
+   "l": "Drop Chance: 5.56%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278315": [
+  {
+   "l": "Helm of the Unbreakable",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "599 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+28 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Frost Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +8.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 44159
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.56%",
    "lc": "#ffffff"
   }
  ],
@@ -2742,6 +5698,67 @@
   {
    "l": "Dropped by: Elder Minderel",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 22.22%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278318": [
+  {
+   "l": "Headdress of Enduring Faith",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "81 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+22 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+29 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 60 / 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 31 and damage done by up to 10 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 26236
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 16.67%",
+   "lc": "#ffffff"
   }
  ],
  "278319": [
@@ -2776,6 +5793,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 90 / 90",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -2790,6 +5811,169 @@
   },
   {
    "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.11%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278320": [
+  {
+   "l": "Waistband of Ala'ro",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "234 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 20.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 26422
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 16.67%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278322": [
+  {
+   "l": "Bearclaw Bracers",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "323 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31222
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.11%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278389": [
+  {
+   "l": "Wildweave Pants",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "88 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Fire Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 26.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33844
+  },
+  {
+   "l": "Dropped by: Tracker Stillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.50%",
    "lc": "#ffffff"
   }
  ],
@@ -2829,6 +6013,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -2846,7 +6034,56 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 50.00%",
+   "l": "Drop Chance: 25.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278394": [
+  {
+   "l": "Drake Root Pauldrons",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "553 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases your chance to Parry an attack by 0.8%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 45148
+  },
+  {
+   "l": "Dropped by: Nythus the Dreambound",
    "lc": "#ffffff"
   }
  ],
@@ -2886,6 +6123,59 @@
   },
   {
    "l": "Dropped by: Nythus the Dreambound",
+   "lc": "#ffffff"
+  }
+ ],
+ "278407": [
+  {
+   "l": "Gloves of Flourishing Grace",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "63 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 26 and damage done by up to 9 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 16795
+  },
+  {
+   "l": "Dropped by: Mave Whisperwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 50.00%",
    "lc": "#ffffff"
   }
  ],
@@ -2936,6 +6226,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 38378
+  },
+  {
+   "l": "Dropped by: Tracker Stillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.50%",
+   "lc": "#ffffff"
   }
  ],
  "278412": [
@@ -2985,7 +6283,113 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 33.33%",
+   "l": "Drop Chance: 50.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278413": [
+  {
+   "l": "Mirewoven Mitts",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "63 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage done by Shadow spells and effects by up to 26.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 17616
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278414": [
+  {
+   "l": "Miststalker Leggings",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "173 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 36.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 44197
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 4.75%",
    "lc": "#ffffff"
   }
  ],
@@ -3021,6 +6425,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -3038,7 +6446,125 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.81%",
+   "l": "Drop Chance: 8.75%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278417": [
+  {
+   "l": "Helm of the Murkwatch",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "338 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 85 / 85",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 23.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 36545
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.25%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278418": [
+  {
+   "l": "Suffocating Gauntlets",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "461 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +7.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases your chance to Block attacks with a shield by 2.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 28570
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 13.25%",
    "lc": "#ffffff"
   }
  ],
@@ -3085,7 +6611,463 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.86%",
+   "l": "Drop Chance: 14.25%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278420": [
+  {
+   "l": "Robe of Unseen Whispers",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "100 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 32717
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278421": [
+  {
+   "l": "Spaulders of Lost Paths",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "148 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Nature Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases your chance to Dodge an attack by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 30868
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 15.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278422": [
+  {
+   "l": "Gloomhide Chestguard",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "416 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+31 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 140 / 140",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 46 and damage done by up to 15 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 49446
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 6.25%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278424": [
+  {
+   "l": "Girdle of the Drowned",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "415 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 14.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 29226
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.75%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278425": [
+  {
+   "l": "Patient Terror Pauldrons",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "553 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 43671
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 16.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278426": [
+  {
+   "l": "Gloomrunner's Ring",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33462
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.25%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278427": [
+  {
+   "l": "Worldspine Maul",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Two-Hand",
+   "lc": "#ffffff",
+   "r": "Mace",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "172 - 258 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 3.50",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(61.43 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+31 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 17.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 104961
+  },
+  {
+   "l": "Dropped by: Valdrus Blackthorne",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 50.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278428": [
+  {
+   "l": "Cincture of Possession",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "56 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 7.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 5 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 17303
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.26%",
    "lc": "#ffffff"
   }
  ],
@@ -3131,6 +7113,63 @@
   },
   {
    "l": "Dropped by: Nythus the Dreambound",
+   "lc": "#ffffff"
+  }
+ ],
+ "278430": [
+  {
+   "l": "Rothide Handguards",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "123 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Shadow Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 21960
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.11%",
    "lc": "#ffffff"
   }
  ],
@@ -3183,7 +7222,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 28.57%",
+   "l": "Drop Chance: 5.56%",
    "lc": "#ffffff"
   }
  ],
@@ -3223,6 +7262,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 100 / 100",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -3237,6 +7280,57 @@
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.56%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278433": [
+  {
+   "l": "Loop of Lingering Echoes",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +36 Attack Power. In Haunted areas, gain an additional 12 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 35229
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.11%",
    "lc": "#ffffff"
   }
  ],
@@ -3272,6 +7366,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -3289,7 +7387,235 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.29%",
+   "l": "Drop Chance: 9.26%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278435": [
+  {
+   "l": "Bands of the Abyss",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "86 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: +16 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +24 Attack Power against Undead.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 22352
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 22.22%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278436": [
+  {
+   "l": "Leggings of Borrowed Flesh",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "364 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+31 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces the hit chance of Charm effects against you by 5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 48319
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 1.85%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278438": [
+  {
+   "l": "Soulwake Gauntlets",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "260 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 24347
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 14.81%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278439": [
+  {
+   "l": "Monolith Sabatons",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "507 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Shadow Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +10.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 42691
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.11%",
    "lc": "#ffffff"
   }
  ],
@@ -3320,6 +7646,112 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 24532
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.26%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278441": [
+  {
+   "l": "Dreamless Sky Epaulets",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "75 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 20.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 24626
+  }
+ ],
+ "278442": [
+  {
+   "l": "Sunken Spaulders",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "148 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 30983
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 14.81%",
+   "lc": "#ffffff"
   }
  ],
  "278443": [
@@ -3350,6 +7782,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -3365,10 +7801,6 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 49624
-  },
-  {
-   "l": "Dropped by: Elder Sendariel",
-   "lc": "#ffffff"
   }
  ],
  "278445": [
@@ -3414,6 +7846,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 30123
+  },
+  {
+   "l": "Dropped by: Kathris",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 4.44%",
+   "lc": "#ffffff"
   }
  ],
  "278449": [
@@ -3469,7 +7909,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 36.36%",
+   "l": "Drop Chance: 24.44%",
    "lc": "#ffffff"
   }
  ],
@@ -3524,6 +7964,57 @@
   {
    "l": "Dropped by: Kathris",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 8.89%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278453": [
+  {
+   "l": "Whisperchain Amulet",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Neck",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Shadow Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 35226
+  },
+  {
+   "l": "Dropped by: Kathris",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 17.78%",
+   "lc": "#ffffff"
   }
  ],
  "278456": [
@@ -3569,10 +8060,6 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 30276
-  },
-  {
-   "l": "Dropped by: Elder Sendariel",
-   "lc": "#ffffff"
   }
  ],
  "278463": [
@@ -3599,6 +8086,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -3614,6 +8105,59 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 25482
+  }
+ ],
+ "278464": [
+  {
+   "l": "Gloves of Bitter Service",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "123 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +9.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 21484
+  },
+  {
+   "l": "Dropped by: Nythus the Dreambound",
+   "lc": "#ffffff"
   }
  ],
  "278473": [
@@ -3645,6 +8189,10 @@
   },
   {
    "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
    "lc": "#ffffff"
   },
   {
@@ -3697,6 +8245,10 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -3708,6 +8260,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 61853
+  },
+  {
+   "l": "Dropped by: Kathris",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 17.78%",
+   "lc": "#ffffff"
   }
  ],
  "278475": [
@@ -3863,6 +8423,59 @@
   {
    "l": "Dropped by: Elder Minderel",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.11%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278481": [
+  {
+   "l": "Final Bloom Spaulders",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "312 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Restores +4 mana per 5 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 53 and damage done by up to 18 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 38106
+  },
+  {
+   "l": "Dropped by: Valdrus Blackthorne",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 50.00%",
+   "lc": "#ffffff"
   }
  ],
  "278496": [
@@ -3914,7 +8527,64 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 2.80%",
+   "l": "Drop Chance: 2.62%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278497": [
+  {
+   "l": "Cord of Ancient Burden",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "125 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+7 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +12.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 34092
+  },
+  {
+   "l": "Dropped by: Ancient of Decay",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.16%",
    "lc": "#ffffff"
   }
  ],
@@ -3967,6 +8637,116 @@
    "price": 95763
   }
  ],
+ "278501": [
+  {
+   "l": "Blackthorne Boots",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "79 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike or heal by 6.0% against targets below 25% Health.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 41194
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.56%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278503": [
+  {
+   "l": "Boots of Hidden Tracks",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "153 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 60 / 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases your effective stealth level by 2.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 52013
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 4.00%",
+   "lc": "#ffffff"
+  }
+ ],
  "278504": [
   {
    "l": "Gharalis' Nightmare",
@@ -4000,6 +8780,67 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 55532
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 1.85%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278505": [
+  {
+   "l": "Shackles of Lost Sisters",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "50 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 42 and damage done by up to 14 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 27868
+  },
+  {
+   "l": "Dropped by: Kathris",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 2.22%",
+   "lc": "#ffffff"
   }
  ],
  "278508": [
@@ -4034,6 +8875,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4051,7 +8896,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.81%",
+   "l": "Drop Chance: 10.50%",
    "lc": "#ffffff"
   }
  ],
@@ -4087,6 +8932,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4104,7 +8953,60 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.79%",
+   "l": "Drop Chance: 11.86%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278510": [
+  {
+   "l": "Thunderwake Handguards",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "260 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 20.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 24261
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 14.00%",
    "lc": "#ffffff"
   }
  ],
@@ -4144,6 +9046,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4161,7 +9067,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 13.79%",
+   "l": "Drop Chance: 12.70%",
    "lc": "#ffffff"
   }
  ],
@@ -4193,6 +9099,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4214,7 +9124,58 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.19%",
+   "l": "Drop Chance: 10.63%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278514": [
+  {
+   "l": "Shroud of Bygone Thrones",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Back",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "50 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 24634
+  },
+  {
+   "l": "Dropped by: Old Gloomlurker",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.25%",
    "lc": "#ffffff"
   }
  ],
@@ -4265,7 +9226,219 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.87%",
+   "l": "Drop Chance: 10.32%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278520": [
+  {
+   "l": "Moonscribe Trousers",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "88 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+31 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 26.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33590
+  }
+ ],
+ "278524": [
+  {
+   "l": "Moon Guard Warhelm",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "338 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +58 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +21 Attack Power against Demons.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 38520
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 6.25%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278526": [
+  {
+   "l": "Pauldrons of Zin-Azshari",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "553 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 46155
+  },
+  {
+   "l": "Dropped by: Vaelorian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.36%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278537": [
+  {
+   "l": "Great-Horn Gauntlets",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "461 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +21 Attack Power against Beasts.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 29226
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 8.00%",
    "lc": "#ffffff"
   }
  ],
@@ -4306,6 +9479,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 33336
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.38%",
+   "lc": "#ffffff"
   }
  ],
  "278539": [
@@ -4349,6 +9530,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 25096
+  },
+  {
+   "l": "Dropped by: Vaelorian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 7.35%",
+   "lc": "#ffffff"
   }
  ],
  "278541": [
@@ -4404,7 +9593,64 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 33.33%",
+   "l": "Drop Chance: 11.11%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278542": [
+  {
+   "l": "Dreamsap Wristguards",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "86 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+7 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 12.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 21881
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 27.78%",
    "lc": "#ffffff"
   }
  ],
@@ -4436,6 +9682,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4453,7 +9703,113 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.29%",
+   "l": "Drop Chance: 7.41%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278546": [
+  {
+   "l": "Shockseed Amulet",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Neck",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 3 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 35229
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 18.00%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278547": [
+  {
+   "l": "Nighthunt Signet",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+9 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+9 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 6.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 2 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 35354
+  },
+  {
+   "l": "Dropped by: Sylvestris Dusksong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 14.00%",
    "lc": "#ffffff"
   }
  ],
@@ -4506,7 +9862,60 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 6.38%",
+   "l": "Drop Chance: 9.22%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278549": [
+  {
+   "l": "Bracers of Royal Authority",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "323 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+22 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+5 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 28347
+  },
+  {
+   "l": "Dropped by: Onyxia",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.98%",
    "lc": "#ffffff"
   }
  ],
@@ -4557,7 +9966,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.89%",
+   "l": "Drop Chance: 11.06%",
    "lc": "#ffffff"
   }
  ],
@@ -4595,6 +10004,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4616,7 +10029,60 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 4.26%",
+   "l": "Drop Chance: 11.52%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278552": [
+  {
+   "l": "Grips of Influence",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "123 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+5 Shadow Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Your spells pierce 8 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 20528
+  },
+  {
+   "l": "Dropped by: Onyxia",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 7.83%",
    "lc": "#ffffff"
   }
  ],
@@ -4656,6 +10122,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4673,7 +10143,74 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 4.26%",
+   "l": "Drop Chance: 6.91%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278555": [
+  {
+   "l": "Deepscar Knucklebreaker",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "One-Hand",
+   "lc": "#ffffff",
+   "r": "Mace",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "89 - 166 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 2.70",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(47.22 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +18 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +15 Attack Power against Humanoids.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 82403
+  },
+  {
+   "l": "Dropped by: Chillhowl",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.21%",
    "lc": "#ffffff"
   }
  ],
@@ -4701,6 +10238,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4716,6 +10257,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 30878
+  },
+  {
+   "l": "Dropped by: Chillhowl",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.68%",
+   "lc": "#ffffff"
   }
  ],
  "278611": [
@@ -4750,6 +10299,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4767,7 +10320,74 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 16.67%",
+   "l": "Drop Chance: 13.06%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278614": [
+  {
+   "l": "Strataspike",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Two-Hand",
+   "lc": "#ffffff",
+   "r": "Polearm",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "177 - 266 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 3.60",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(61.53 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +21 Attack Power against Giants.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 105374
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 14.56%",
    "lc": "#ffffff"
   }
  ],
@@ -4799,6 +10419,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 60 / 60",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4814,6 +10438,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 25383
+  },
+  {
+   "l": "Dropped by: Chillhowl",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.68%",
+   "lc": "#ffffff"
   }
  ],
  "278616": [
@@ -4852,6 +10484,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4869,7 +10505,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.24%",
+   "l": "Drop Chance: 11.67%",
    "lc": "#ffffff"
   }
  ],
@@ -4901,6 +10537,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4915,6 +10555,10 @@
   },
   {
    "l": "Dropped by: Chillhowl",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.75%",
    "lc": "#ffffff"
   }
  ],
@@ -4950,6 +10594,10 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -4967,7 +10615,64 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 33.33%",
+   "l": "Drop Chance: 11.98%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278658": [
+  {
+   "l": "Crystalline Rampart",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Off Hand",
+   "lc": "#ffffff",
+   "r": "Shield",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "2468 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "44 Block",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 56167
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.39%",
    "lc": "#ffffff"
   }
  ],
@@ -4999,6 +10704,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5014,6 +10723,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 17614
+  },
+  {
+   "l": "Dropped by: Khalith the Dreadspinner",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.84%",
+   "lc": "#ffffff"
   }
  ],
  "278660": [
@@ -5052,6 +10769,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5063,6 +10784,199 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 33233
+  },
+  {
+   "l": "Dropped by: Khalith the Dreadspinner",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.35%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278661": [
+  {
+   "l": "Hexcalibur",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Two-Hand",
+   "lc": "#ffffff",
+   "r": "Sword",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "157 - 236 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 3.20",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(61.41 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chance on hit: Increases damage and healing done by magical spells and effects by up to 50 for 10 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "\"The bearer heard destiny. Others heard madness.\"",
+   "lc": "#ffd100"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 110876
+  },
+  {
+   "l": "Dropped by: Well of Sorrow",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278662": [
+  {
+   "l": "Garb of Endless Gleam",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "100 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Arcane Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 32212
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 13.29%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278663": [
+  {
+   "l": "Cabochon-Stitched Leggings",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "173 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Arcane Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 90 / 90",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 15.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 40422
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.49%",
+   "lc": "#ffffff"
   }
  ],
  "278664": [
@@ -5103,6 +11017,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5120,7 +11038,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 18.75%",
+   "l": "Drop Chance: 9.04%",
    "lc": "#ffffff"
   }
  ],
@@ -5154,6 +11072,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 90 / 90",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5175,7 +11097,62 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 25.00%",
+   "l": "Drop Chance: 13.06%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278667": [
+  {
+   "l": "Sorrow's Reflection",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Ranged",
+   "lc": "#ffffff",
+   "r": "Wand",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "96 - 180 Nature Damage",
+   "lc": "#ffffff",
+   "r": "Speed 1.80",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(76.67 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+4 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 22 and damage done by up to 7 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 61567
+  },
+  {
+   "l": "Dropped by: Well of Sorrow",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.00%",
    "lc": "#ffffff"
   }
  ],
@@ -5213,6 +11190,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5238,7 +11219,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 33.33%",
+   "l": "Drop Chance: 14.46%",
    "lc": "#ffffff"
   }
  ],
@@ -5297,7 +11278,121 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 22.22%",
+   "l": "Drop Chance: 14.07%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278914": [
+  {
+   "l": "Crystalheart Skullcap",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "338 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 85 / 85",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 55 and damage done by up to 18 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 38252
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.70%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278918": [
+  {
+   "l": "Gemcutter's Grips",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "260 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Arcane Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +18 Attack Power against Elementals.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 25762
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 13.61%",
    "lc": "#ffffff"
   }
  ],
@@ -5329,6 +11424,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5344,6 +11443,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 38956
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.03%",
+   "lc": "#ffffff"
   }
  ],
  "278920": [
@@ -5378,6 +11485,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5393,6 +11504,112 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 60549
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.18%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278921": [
+  {
+   "l": "Ring of Violet Diamonds",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 19.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 34721
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 7.91%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278927": [
+  {
+   "l": "Purified Loop",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +6.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage done by Holy spells and effects by up to 21.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 32978
+  },
+  {
+   "l": "Dropped by: Well of Sorrow",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.84%",
+   "lc": "#ffffff"
   }
  ],
  "278928": [
@@ -5427,6 +11644,10 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5438,6 +11659,128 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 16551
+  },
+  {
+   "l": "Dropped by: Well of Sorrow",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.88%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278929": [
+  {
+   "l": "Moonmist Mask",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "160 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Decreases all threat generated by 2%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31231
+  },
+  {
+   "l": "Dropped by: Well of Sorrow",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.95%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278930": [
+  {
+   "l": "Stillwater Striders",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "136 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 60 / 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled while in or on Water.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31349
+  },
+  {
+   "l": "Dropped by: Well of Sorrow",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.44%",
+   "lc": "#ffffff"
   }
  ],
  "278931": [
@@ -5468,6 +11811,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 140 / 140",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5489,7 +11836,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 100.00%",
+   "l": "Drop Chance: 9.33%",
    "lc": "#ffffff"
   }
  ],
@@ -5536,6 +11883,61 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 58801
+  },
+  {
+   "l": "Dropped by: Well of Sorrow",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 7.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278933": [
+  {
+   "l": "Riptide Pendant",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Neck",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Frost Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33722
+  },
+  {
+   "l": "Dropped by: Well of Sorrow",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 15.03%",
+   "lc": "#ffffff"
   }
  ],
  "278934": [
@@ -5591,7 +11993,121 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 40.00%",
+   "l": "Drop Chance: 8.73%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278935": [
+  {
+   "l": "Scarletfang Vest",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "197 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+33 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 2.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 6 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 42466
+  },
+  {
+   "l": "Dropped by: Khalith the Dreadspinner",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 7.23%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278936": [
+  {
+   "l": "Mask of the Dreadmother",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "160 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +10.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces the duration of all poison effects applied to you by 10%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 32052
+  },
+  {
+   "l": "Dropped by: Khalith the Dreadspinner",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.65%",
    "lc": "#ffffff"
   }
  ],
@@ -5616,6 +12132,10 @@
   },
   {
    "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
    "lc": "#ffffff"
   },
   {
@@ -5644,7 +12164,111 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 40.00%",
+   "l": "Drop Chance: 7.53%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278939": [
+  {
+   "l": "The Hanging Thread",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Trinket",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Shadow Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: +30 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Use: Negates the next Knockback effect taken within 10 sec, but prevents jumping while active. (3 Min Cooldown)",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 34471
+  },
+  {
+   "l": "Dropped by: Khalith the Dreadspinner",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.65%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278942": [
+  {
+   "l": "Gravesilk Mantle",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "312 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Restores +4 mana per 5 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Durability 85 / 85",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 33 and damage done by up to 11 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 36557
+  },
+  {
+   "l": "Dropped by: Khalith the Dreadspinner",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 14.16%",
    "lc": "#ffffff"
   }
  ],
@@ -5676,6 +12300,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5693,7 +12321,182 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.11%",
+   "l": "Drop Chance: 6.33%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278958": [
+  {
+   "l": "Greatbear Legguards",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "173 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 90 / 90",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +10.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 42928
+  },
+  {
+   "l": "Dropped by: Elder Tangleclaw",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 12.95%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278959": [
+  {
+   "l": "Skyhowl Spaulder",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "312 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 85 / 85",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 28.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 5 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 39958
+  },
+  {
+   "l": "Dropped by: Elder Tangleclaw",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.12%",
+   "lc": "#ffffff"
+  }
+ ],
+ "278960": [
+  {
+   "l": "Crown of the Blackmaw",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "599 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases your chance to Parry an attack by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +30 Attack Power against Beasts.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 46487
+  },
+  {
+   "l": "Dropped by: Elder Tangleclaw",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 11.45%",
    "lc": "#ffffff"
   }
  ],
@@ -5733,6 +12536,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5750,7 +12557,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.11%",
+   "l": "Drop Chance: 11.45%",
    "lc": "#ffffff"
   }
  ],
@@ -5797,7 +12604,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.11%",
+   "l": "Drop Chance: 9.34%",
    "lc": "#ffffff"
   }
  ],
@@ -5834,7 +12641,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.11%",
+   "l": "Drop Chance: 10.84%",
    "lc": "#ffffff"
   }
  ],
@@ -5853,10 +12660,6 @@
   },
   {
    "l": "Requires Level 60",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "Dropped by: The Wild King",
    "lc": "#ffffff"
   }
  ],
@@ -5926,7 +12729,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 27.27%",
+   "l": "Drop Chance: 46.67%",
    "lc": "#ffffff"
   }
  ],
@@ -5952,7 +12755,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 36.36%",
+   "l": "Drop Chance: 51.28%",
    "lc": "#ffffff"
   }
  ],
@@ -5978,7 +12781,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 81.82%",
+   "l": "Drop Chance: 62.22%",
    "lc": "#ffffff"
   }
  ],
@@ -6004,7 +12807,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 46.81%",
+   "l": "Drop Chance: 54.38%",
    "lc": "#ffffff"
   }
  ],
@@ -6030,7 +12833,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 57.45%",
+   "l": "Drop Chance: 60.25%",
    "lc": "#ffffff"
   }
  ],
@@ -6056,7 +12859,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 59.57%",
+   "l": "Drop Chance: 58.06%",
    "lc": "#ffffff"
   }
  ],
@@ -6082,7 +12885,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 33.33%",
+   "l": "Drop Chance: 37.50%",
    "lc": "#ffffff"
   }
  ],
@@ -6105,6 +12908,10 @@
   },
   {
    "l": "Dropped by: Tracker Stillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 42.86%",
    "lc": "#ffffff"
   }
  ],
@@ -6130,7 +12937,97 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 33.33%",
+   "l": "Drop Chance: 62.50%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279047": [
+  {
+   "l": "Black Court Bindings",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "50 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage done by Fire spells and effects by up to 33.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 27567
+  },
+  {
+   "l": "Dropped by: Onyxia",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 3.69%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279482": [
+  {
+   "l": "Mantle of Malignant Ascension",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "148 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 32173
+  },
+  {
+   "l": "Dropped by: Valdrus Blackthorne",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 50.00%",
    "lc": "#ffffff"
   }
  ],
@@ -6162,6 +13059,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 60 / 60",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -6183,7 +13084,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 33.33%",
+   "l": "Drop Chance: 10.10%",
    "lc": "#ffffff"
   }
  ],
@@ -6215,6 +13116,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -6236,7 +13141,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.34%",
+   "l": "Drop Chance: 9.13%",
    "lc": "#ffffff"
   }
  ],
@@ -6268,6 +13173,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 165 / 165",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -6285,7 +13194,113 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 13.79%",
+   "l": "Drop Chance: 15.08%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279487": [
+  {
+   "l": "Shoulders of the First Priestess",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "75 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 60 / 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 35 and damage done by up to 12 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 26135
+  },
+  {
+   "l": "Dropped by: Anara Chillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 9.38%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279489": [
+  {
+   "l": "Starcaller Cord",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "234 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 3 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 24454
+  },
+  {
+   "l": "Dropped by: Vaelorian",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.23%",
    "lc": "#ffffff"
   }
  ],
@@ -6321,6 +13336,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -6338,7 +13357,223 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.29%",
+   "l": "Drop Chance: 7.41%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279492": [
+  {
+   "l": "Boots of Gentle Rain",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "286 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Restores +6 mana per 5 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Durability 70 / 70",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 33 and damage done by up to 11 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 37265
+  },
+  {
+   "l": "Dropped by: Gharalis the Abyssal",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 22.22%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279493": [
+  {
+   "l": "Chillhowl's Dominion",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "529 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +6.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases all threat generated by 2%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 47451
+  },
+  {
+   "l": "Dropped by: Chillhowl",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 2.30%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279494": [
+  {
+   "l": "Vambraces of Echoing Stone",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "208 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 16.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 40590
+  },
+  {
+   "l": "Dropped by: Amethrax",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 1.90%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279495": [
+  {
+   "l": "Leggings of Overwhelming Power",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "100 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage done by Shadow spells and effects by up to 54.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 54324
+  },
+  {
+   "l": "Dropped by: Well of Sorrow",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 2.50%",
    "lc": "#ffffff"
   }
  ],
@@ -6387,7 +13622,64 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 20.00%",
+   "l": "Drop Chance: 2.71%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279497": [
+  {
+   "l": "Warbelt of the Wildlord",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "268 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 9.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 41049
+  },
+  {
+   "l": "Dropped by: Elder Tangleclaw",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 3.61%",
    "lc": "#ffffff"
   }
  ],
@@ -6425,6 +13717,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -6446,7 +13742,58 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.29%",
+   "l": "Drop Chance: 18.52%",
+   "lc": "#ffffff"
+  }
+ ],
+ "280207": [
+  {
+   "l": "Amalgamation Splitter",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "One-Hand",
+   "lc": "#ffffff",
+   "r": "Axe",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "66 - 123 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 2.00",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(47.25 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 105 / 105",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chance on hit: Split the target in two, inflicting 70 Shadow damage over 5 sec. Deals 3 times as much damage if applied while in front of the target.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 81489
+  },
+  {
+   "l": "Dropped by: Valdrus Blackthorne",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 50.00%",
    "lc": "#ffffff"
   }
  ],
@@ -6494,6 +13841,49 @@
   },
   {
    "l": "Dropped by: The Wild King",
+   "lc": "#ffffff"
+  }
+ ],
+ "291869": [
+  {
+   "l": "Wild God's Blessing",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped: Gift of the Wild Gods (1)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Trinket",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Nature Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage done to Beasts by magical spells and effects by up to 47.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33160
+  },
+  {
+   "l": "Dropped by: Valdrus Blackthorne",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 100.00%",
    "lc": "#ffffff"
   }
  ]
