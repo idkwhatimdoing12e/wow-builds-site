@@ -8994,6 +8994,55 @@
    "price": 34471
   }
  ],
+ "278488": [
+  {
+   "l": "Thaloruun, Crown of the Wild King",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "180 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+28 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 52967
+  }
+ ],
  "278496": [
   {
    "l": "Starbreaker Gauntlets",
@@ -9104,6 +9153,90 @@
    "lc": "#ffffff"
   }
  ],
+ "278498": [
+  {
+   "l": "Astraea's Promise",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 54319
+  }
+ ],
+ "278499": [
+  {
+   "l": "Kindred Bands",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "208 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 40892
+  }
+ ],
  "278500": [
   {
    "l": "Convergence Plate",
@@ -9208,6 +9341,35 @@
   {
    "l": "Drop Chance: 5.56%",
    "lc": "#ffffff"
+  }
+ ],
+ "278502": [
+  {
+   "l": "Stillwind's Bindings",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "97 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 34731
   }
  ],
  "278503": [
@@ -9357,6 +9519,102 @@
   {
    "l": "Drop Chance: 2.22%",
    "lc": "#ffffff"
+  }
+ ],
+ "278506": [
+  {
+   "l": "Ring of Root and Star",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+7 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +4.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: When struck in combat you inflict 3 Nature and 3 Arcane damage to the attacker.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 55940
+  }
+ ],
+ "278507": [
+  {
+   "l": "Dream Prison Shackles",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "370 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +5.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 0.9%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 20.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 49402
   }
  ],
  "278508": [
