@@ -2496,7 +2496,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Chance on hit: Strike your ranged target with a Storm Shot for 85 to 125 Nature damage.",
+   "l": "Chance on hit: Strike your ranged target with a Storm Shot for 90 to 134 Nature damage.",
    "lc": "#1eff00"
   },
   {
@@ -2688,6 +2688,53 @@
   {
    "l": "Drop Chance: 5.56%",
    "lc": "#ffffff"
+  }
+ ],
+ "278224": [
+  {
+   "l": "Yjn'raathma, Sword of the Still Wind",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "One-Hand",
+   "lc": "#ffffff",
+   "r": "Sword",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "86 - 160 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 2.60",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(47.31 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chance on hit: Blasts a target for 84 Frost damage. In Snowy areas, also deals an additional 1 to 167 Fire damage.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 87135
   }
  ],
  "278226": [
@@ -5392,6 +5439,47 @@
    "lc": "#ffffff"
   }
  ],
+ "278308": [
+  {
+   "l": "Moonsplitter Cord",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "111 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 6 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 20688
+  }
+ ],
  "278309": [
   {
    "l": "Starfall Leggings",
@@ -5767,6 +5855,51 @@
   {
    "l": "Drop Chance: 5.56%",
    "lc": "#ffffff"
+  }
+ ],
+ "278316": [
+  {
+   "l": "Froststride Sabatons",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "507 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Movement speed increased by 3% in Snowy areas.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 45498
   }
  ],
  "278317": [
@@ -6299,6 +6432,49 @@
    "lc": "#ffffff"
   }
  ],
+ "278395": [
+  {
+   "l": "Band of the Bound Wyrm",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.2%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 14.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage done to Demons by magical spells and effects by up to 12.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 34589
+  }
+ ],
  "278405": [
   {
    "l": "Despair's End",
@@ -6540,6 +6716,55 @@
   {
    "l": "Drop Chance: 12.50%",
    "lc": "#ffffff"
+  }
+ ],
+ "278411": [
+  {
+   "l": "Legplates of Predatory Instinct",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "646 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.4%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 13.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 59655
   }
  ],
  "278412": [
@@ -7623,7 +7848,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +36 Attack Power. In Haunted areas, gain an additional 12 Attack Power.",
+   "l": "Equip: +38 Attack Power. In Haunted areas, gain an additional 12 Attack Power.",
    "lc": "#1eff00"
   },
   {
@@ -8335,6 +8560,51 @@
    "lc": "#ffffff"
   }
  ],
+ "278451": [
+  {
+   "l": "Crown of Vigilance",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "599 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 35 and damage done by up to 12 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 45818
+  }
+ ],
  "278453": [
   {
    "l": "Whisperchain Amulet",
@@ -8445,6 +8715,51 @@
    "lc": "#ffffff"
   }
  ],
+ "278455": [
+  {
+   "l": "Footwraps of Serenity",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "69 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+17 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 26605
+  }
+ ],
  "278456": [
   {
    "l": "Rootbinder's Boots",
@@ -8541,6 +8856,53 @@
   {
    "l": "Drop Chance: 20.00%",
    "lc": "#ffffff"
+  }
+ ],
+ "278461": [
+  {
+   "l": "Secare'alas, Edge of Shattering Skies",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "One-Hand",
+   "lc": "#ffffff",
+   "r": "Dagger",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "53 - 98 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 1.60",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(47.19 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Chance on hit: Deal 51 to 71 Nature damage to the target. Deals 3 times as much damage to Dragonkin and Winged enemies.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 84324
   }
  ],
  "278463": [
@@ -9363,8 +9725,24 @@
    "lc": "#ffffff"
   },
   {
+   "l": "+13 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increased Swords +1.",
+   "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
@@ -13857,8 +14235,24 @@
    "lc": "#ffffff"
   },
   {
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Intellect",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 25.",
+   "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
@@ -14198,6 +14592,51 @@
   {
    "l": "Drop Chance: 10.23%",
    "lc": "#ffffff"
+  }
+ ],
+ "279490": [
+  {
+   "l": "Vanguard Greathelm",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "599 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+32 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increased Defense +7.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 28.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 42873
   }
  ],
  "279491": [
@@ -14669,6 +15108,14 @@
   },
   {
    "l": "(47.25 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+9 Stamina",
    "lc": "#ffffff"
   },
   {
