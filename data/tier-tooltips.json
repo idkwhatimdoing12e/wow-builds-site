@@ -47,12 +47,16 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Restores +10 mana per 5 sec.",
+   "l": "Restores +8 mana per 5 sec.",
    "lc": "#1eff00"
   },
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage done to Dragonkin by magical spells and effects by up to 33.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Restores 235 Mana when you kill a Dragonkin that gives experience. This effect cannot occur more than once every 10 sec. (10s cooldown)",
@@ -84,14 +88,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33858
+   "price": 39195
   },
   {
    "l": "Dropped by: Onyxia",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 7.37%",
+   "l": "Drop Chance: 11.64%",
    "lc": "#ffffff"
   }
  ],
@@ -125,7 +129,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 20.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 21.",
    "lc": "#1eff00"
   },
   {
@@ -135,7 +139,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33858
+   "price": 43213
   },
   {
    "l": "Dropped by: Onyxia",
@@ -162,13 +166,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "96 - 178 Damage",
+   "l": "104 - 195 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.90",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.24 damage per second)",
+   "l": "(51.55 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -186,14 +190,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 84646
+   "price": 108032
   },
   {
    "l": "Dropped by: Onyxia",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.07%",
+   "l": "Drop Chance: 4.75%",
    "lc": "#ffffff"
   }
  ],
@@ -217,13 +221,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "86 - 160 Damage",
+   "l": "93 - 175 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.60",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.31 damage per second)",
+   "l": "(51.54 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -241,14 +245,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 84646
+   "price": 108032
   },
   {
    "l": "Dropped by: Onyxia",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 1.38%",
+   "l": "Drop Chance: 5.57%",
    "lc": "#ffffff"
   }
  ],
@@ -266,7 +270,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "50 Armor",
+   "l": "52 Armor",
    "lc": "#ffffff"
   },
   {
@@ -294,13 +298,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 16.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25393
+   "price": 29396
   },
   {
    "l": "Dropped by: Onyxia",
@@ -334,7 +338,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 70.51%",
+   "l": "Drop Chance: 73.28%",
    "lc": "#ffffff"
   }
  ],
@@ -354,13 +358,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "49 - 92 Damage",
+   "l": "54 - 101 Damage",
    "lc": "#ffffff",
    "r": "Speed 1.50",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.00 damage per second)",
+   "l": "(51.67 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -368,7 +372,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+8 Agility",
+   "l": "+9 Agility",
    "lc": "#ffffff"
   },
   {
@@ -421,7 +425,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 84646
+   "price": 108032
   }
  ],
  "18203": [
@@ -440,13 +444,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "49 - 92 Damage",
+   "l": "54 - 101 Damage",
    "lc": "#ffffff",
    "r": "Speed 1.50",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.00 damage per second)",
+   "l": "(51.67 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -499,7 +503,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 84646
+   "price": 108032
   }
  ],
  "18204": [
@@ -520,7 +524,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+10 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -533,6 +537,14 @@
   },
   {
    "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +16 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +15 Attack Power against Humanoids.",
    "lc": "#1eff00"
   },
   {
@@ -590,7 +602,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Stamina",
+   "l": "+12 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -598,11 +610,15 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases your chance to Dodge an attack by 1.0%.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "l": "Equip: +22 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +27 Attack Power against Humanoids.",
    "lc": "#1eff00"
   },
   {
@@ -643,14 +659,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33858
+   "price": 39195
   },
   {
    "l": "Dropped by: Onyxia",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.14%",
+   "l": "Drop Chance: 9.18%",
    "lc": "#ffffff"
   }
  ],
@@ -684,7 +700,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 38.71%",
+   "l": "Drop Chance: 41.48%",
    "lc": "#ffffff"
   }
  ],
@@ -718,7 +734,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 38.71%",
+   "l": "Drop Chance: 40.66%",
    "lc": "#ffffff"
   }
  ],
@@ -748,7 +764,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 23.04%",
+   "l": "Drop Chance: 23.44%",
    "lc": "#ffffff"
   }
  ],
@@ -770,7 +786,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+50 Armor",
+   "l": "+40 Armor",
    "lc": "#ffffff"
   },
   {
@@ -782,20 +798,24 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increased Defense +4.",
+   "l": "Equip: Increased Defense +6.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 0.5%.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33858
+   "price": 39195
   },
   {
    "l": "Dropped by: Onyxia",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.53%",
+   "l": "Drop Chance: 7.87%",
    "lc": "#ffffff"
   }
  ],
@@ -855,17 +875,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "53 - 98 Damage",
+   "l": "57 - 107 Damage",
    "lc": "#ffffff",
    "r": "Speed 1.60",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.19 damage per second)",
+   "l": "(51.25 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+7 Stamina",
+   "l": "+9 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -887,14 +907,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 88726
+   "price": 113239
   },
   {
    "l": "Dropped by: Onyxia",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.06%",
+   "l": "Drop Chance: 8.85%",
    "lc": "#ffffff"
   }
  ],
@@ -914,17 +934,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "77 - 144 Damage",
+   "l": "84 - 157 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.60",
    "rc": "#ffffff"
   },
   {
-   "l": "(42.50 damage per second)",
+   "l": "(46.35 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+8 Stamina",
+   "l": "+4 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -940,7 +960,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +12 Attack Power against Dragonkin.",
+   "l": "Equip: +27 Attack Power against Dragonkin.",
    "lc": "#1eff00"
   },
   {
@@ -953,7 +973,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.98%",
+   "l": "Drop Chance: 10.00%",
    "lc": "#ffffff"
   }
  ],
@@ -973,25 +993,25 @@
    "rc": "#ffffff"
   },
   {
-   "l": "120 - 181 Damage",
+   "l": "131 - 198 Damage",
    "lc": "#ffffff",
    "r": "Speed 3.30",
    "rc": "#ffffff"
   },
   {
-   "l": "(45.61 damage per second)",
+   "l": "(49.85 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Stamina",
+   "l": "+22 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Intellect",
+   "l": "+23 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+17 Spirit",
+   "l": "+18 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -1003,7 +1023,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 94.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 98.",
    "lc": "#1eff00"
   },
   {
@@ -1021,14 +1045,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 101871
+   "price": 130017
   },
   {
    "l": "Dropped by: Onyxia",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 8.76%",
+   "l": "Drop Chance: 10.00%",
    "lc": "#ffffff"
   }
  ],
@@ -1401,7 +1425,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 90.32%",
+   "l": "Drop Chance: 89.68%",
    "lc": "#ffffff"
   }
  ],
@@ -1427,7 +1451,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 90.06%",
+   "l": "Drop Chance: 88.88%",
    "lc": "#ffffff"
   }
  ],
@@ -1453,7 +1477,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 91.57%",
+   "l": "Drop Chance: 90.53%",
    "lc": "#ffffff"
   }
  ],
@@ -1479,7 +1503,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 76.68%",
+   "l": "Drop Chance: 79.30%",
    "lc": "#ffffff"
   }
  ],
@@ -1505,7 +1529,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 92.09%",
+   "l": "Drop Chance: 90.35%",
    "lc": "#ffffff"
   }
  ],
@@ -1525,25 +1549,25 @@
    "rc": "#ffffff"
   },
   {
-   "l": "147 - 222 Damage",
+   "l": "171 - 258 Damage",
    "lc": "#ffffff",
-   "r": "Speed 3.00",
+   "r": "Speed 3.20",
    "rc": "#ffffff"
   },
   {
-   "l": "(61.50 damage per second)",
+   "l": "(67.03 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Strength",
+   "l": "+22 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Spirit",
+   "l": "+15 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -1561,14 +1585,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 105342
+   "price": 134446
   },
   {
    "l": "Dropped by: Bandalar, Summit Guardian",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.02%",
+   "l": "Drop Chance: 12.36%",
    "lc": "#ffffff"
   }
  ],
@@ -1625,7 +1649,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.25%",
+   "l": "Drop Chance: 11.63%",
    "lc": "#ffffff"
   }
  ],
@@ -1649,11 +1673,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+13 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Intellect",
+   "l": "+11 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -1670,6 +1694,10 @@
   },
   {
    "l": "Equip: Improves your chance to hit by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 16.",
    "lc": "#1eff00"
   },
   {
@@ -1792,7 +1820,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.63%",
+   "l": "Drop Chance: 12.95%",
    "lc": "#ffffff"
   }
  ],
@@ -1820,11 +1848,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+32 Stamina",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+200 Armor",
+   "l": "+37 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -1916,21 +1940,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "57 - 107 Damage",
+   "l": "62 - 116 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.60",
    "rc": "#ffffff"
   },
   {
-   "l": "(31.54 damage per second)",
+   "l": "(34.23 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+11 Stamina",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+10 Spirit",
+   "l": "+6 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -1942,17 +1962,21 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 94.",
+   "l": "Equip: Improves your chance to hit by 1.1%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage done to Demons by magical spells and effects by up to 18.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 98.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage done to Demons by magical spells and effects by up to 26.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 88700
+   "price": 113207
   },
   {
    "l": "Dropped by: Bandalar, Summit Guardian",
@@ -1987,10 +2011,6 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Intellect",
-   "lc": "#ffffff"
-  },
-  {
    "l": "+12 Spirit",
    "lc": "#ffffff"
   },
@@ -2001,6 +2021,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases damage and healing done by magical spells and effects by up to 15.",
@@ -2040,7 +2064,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Strength",
+   "l": "+10 Strength",
    "lc": "#ffffff"
   },
   {
@@ -2054,6 +2078,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Movement speed increased by 5% in Forest and Grassland areas.",
@@ -2093,15 +2121,15 @@
    "lc": "#ffffff"
   },
   {
+   "l": "+11 Strength",
+   "lc": "#ffffff"
+  },
+  {
    "l": "+11 Agility",
    "lc": "#ffffff"
   },
   {
    "l": "+24 Stamina",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+16 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -2113,7 +2141,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increased Defense +7.",
+   "l": "Equip: Increased Defense +11.",
    "lc": "#1eff00"
   },
   {
@@ -2154,7 +2182,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Spirit",
+   "l": "+7 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+6 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -2183,7 +2215,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.71%",
+   "l": "Drop Chance: 12.66%",
    "lc": "#ffffff"
   }
  ],
@@ -2211,7 +2243,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Agility",
+   "l": "+14 Agility",
    "lc": "#ffffff"
   },
   {
@@ -2219,7 +2251,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+11 Nature Resistance",
+   "l": "+10 Nature Resistance",
    "lc": "#ffffff"
   },
   {
@@ -2244,7 +2276,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 13.41%",
+   "l": "Drop Chance: 13.24%",
    "lc": "#ffffff"
   }
  ],
@@ -2266,7 +2298,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+14 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -2278,7 +2310,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +14 Attack Power.",
+   "l": "Equip: +28 Attack Power.",
    "lc": "#1eff00"
   },
   {
@@ -2311,11 +2343,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "2468 Armor",
+   "l": "2645 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "44 Block",
+   "l": "48 Block",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+13 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -2327,7 +2363,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increased Defense +12.",
+   "l": "Equip: Increased Defense +8.",
    "lc": "#1eff00"
   },
   {
@@ -2337,7 +2373,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 52737
+   "price": 67308
   },
   {
    "l": "Dropped by: Ancient of Decay",
@@ -2364,21 +2400,21 @@
    "rc": "#ffffff"
   },
   {
-   "l": "167 - 251 Damage",
+   "l": "198 - 298 Damage",
    "lc": "#ffffff",
-   "r": "Speed 3.40",
+   "r": "Speed 3.70",
    "rc": "#ffffff"
   },
   {
-   "l": "(61.47 damage per second)",
+   "l": "(67.03 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Strength",
+   "l": "+29 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Stamina",
+   "l": "+24 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -2400,7 +2436,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 103385
+   "price": 131948
   },
   {
    "l": "Dropped by: Ancient of Decay",
@@ -2427,13 +2463,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "82 - 154 Damage",
+   "l": "90 - 168 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.50",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.20 damage per second)",
+   "l": "(51.60 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -2445,7 +2481,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: +20 Attack Power.",
+   "l": "Equip: +24 Attack Power.",
    "lc": "#1eff00"
   },
   {
@@ -2455,14 +2491,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 83021
+   "price": 105958
   },
   {
    "l": "Dropped by: Vaelorian",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.23%",
+   "l": "Drop Chance: 12.86%",
    "lc": "#ffffff"
   }
  ],
@@ -2482,13 +2518,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "74 - 139 Damage",
+   "l": "81 - 152 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.90",
    "rc": "#ffffff"
   },
   {
-   "l": "(36.72 damage per second)",
+   "l": "(40.17 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -2502,7 +2538,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 64183
+   "price": 81915
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
@@ -2529,13 +2565,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "69 - 129 Damage",
+   "l": "75 - 141 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.10",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.14 damage per second)",
+   "l": "(51.43 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -2543,7 +2579,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+11 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -2555,16 +2591,20 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.1%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 85890
+   "price": 109620
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 8.00%",
+   "l": "Drop Chance: 9.60%",
    "lc": "#ffffff"
   }
  ],
@@ -2584,17 +2624,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "48 - 90 Damage",
+   "l": "53 - 98 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.20",
    "rc": "#ffffff"
   },
   {
-   "l": "(31.36 damage per second)",
+   "l": "(34.32 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Stamina",
+   "l": "Durability 105 / 105",
    "lc": "#ffffff"
   },
   {
@@ -2606,17 +2646,17 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 94.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 98.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage done to Undead by magical spells and effects by up to 12.",
+   "l": "Equip: Increases damage done to Undead by magical spells and effects by up to 26.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 86195
+   "price": 110009
   },
   {
    "l": "Dropped by: Anara Chillwind",
@@ -2643,13 +2683,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "62 - 117 Damage",
+   "l": "68 - 128 Damage",
    "lc": "#ffffff",
    "r": "Speed 1.90",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.11 damage per second)",
+   "l": "(51.58 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -2673,20 +2713,20 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +15 Attack Power against Beasts.",
+   "l": "Equip: +24 Attack Power against Beasts.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 86508
+   "price": 110409
   },
   {
    "l": "Dropped by: Elder Minderel",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.56%",
+   "l": "Drop Chance: 10.08%",
    "lc": "#ffffff"
   }
  ],
@@ -2706,26 +2746,30 @@
    "rc": "#ffffff"
   },
   {
-   "l": "86 - 160 Damage",
+   "l": "93 - 175 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.60",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.31 damage per second)",
+   "l": "(51.54 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Agility",
+   "l": "+7 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+8 Stamina",
+   "l": "+6 Stamina",
    "lc": "#ffffff"
   },
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.1%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Chance on hit: Blasts a target for 84 Frost damage. In Snowy areas, also deals an additional 1 to 167 Fire damage.",
@@ -2734,7 +2778,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 87135
+   "price": 111208
   }
  ],
  "278226": [
@@ -2753,13 +2797,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "107 - 199 Shadow Damage",
+   "l": "119 - 223 Shadow Damage",
    "lc": "#ffffff",
    "r": "Speed 2.00",
    "rc": "#ffffff"
   },
   {
-   "l": "(76.50 damage per second)",
+   "l": "(85.50 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -2779,13 +2823,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 13.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 14.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 65814
+   "price": 83998
   },
   {
    "l": "Dropped by: Old Gloomlurker",
@@ -2812,21 +2856,21 @@
    "rc": "#ffffff"
   },
   {
-   "l": "89 - 166 Damage",
+   "l": "97 - 181 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.70",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.22 damage per second)",
+   "l": "(51.48 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+11 Strength",
+   "l": "+12 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Stamina",
+   "l": "+7 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -2838,13 +2882,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: +21 Attack Power against Elementals.",
+   "l": "Equip: +42 Attack Power against Elementals.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 88066
+   "price": 112397
   },
   {
    "l": "Dropped by: Old Gloomlurker",
@@ -2871,17 +2915,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "118 - 177 Damage",
+   "l": "128 - 193 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.40",
    "rc": "#ffffff"
   },
   {
-   "l": "(61.46 damage per second)",
+   "l": "(66.88 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Strength",
+   "l": "+17 Strength",
    "lc": "#ffffff"
   },
   {
@@ -2889,11 +2933,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+30 Stamina",
+   "l": "+31 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Shadow Resistance",
+   "l": "+13 Shadow Resistance",
    "lc": "#ffffff"
   },
   {
@@ -2905,20 +2949,20 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increased Defense +10.",
+   "l": "Equip: Increased Defense +11.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 110474
+   "price": 140996
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.26%",
+   "l": "Drop Chance: 8.13%",
    "lc": "#ffffff"
   }
  ],
@@ -2938,25 +2982,21 @@
    "rc": "#ffffff"
   },
   {
-   "l": "113 - 170 Damage",
+   "l": "123 - 186 Damage",
    "lc": "#ffffff",
    "r": "Speed 3.10",
    "rc": "#ffffff"
   },
   {
-   "l": "(45.65 damage per second)",
+   "l": "(49.84 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Stamina",
+   "l": "+28 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Intellect",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+31 Spirit",
+   "l": "+19 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -2968,7 +3008,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 94.",
+   "l": "Equip: Improves your chance to get a critical strike by 2.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 98.",
    "lc": "#1eff00"
   },
   {
@@ -2978,7 +3022,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 110855
+   "price": 141482
   },
   {
    "l": "Dropped by: Kathris",
@@ -3009,11 +3053,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+11 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+17 Intellect",
+   "l": "+12 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -3023,6 +3067,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 2.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases damage and healing done by magical spells and effects by up to 30.",
@@ -3070,7 +3118,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Stamina",
+   "l": "+17 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -3090,6 +3138,10 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Equip: +22 Attack Power.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Equip: Reduces the duration of all Disease effects applied to you by 15%.",
    "lc": "#1eff00"
   },
@@ -3103,7 +3155,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.71%",
+   "l": "Drop Chance: 13.15%",
    "lc": "#ffffff"
   }
  ],
@@ -3127,11 +3179,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+8 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+80 Armor",
+   "l": "+18 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -3160,7 +3212,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.92%",
+   "l": "Drop Chance: 9.38%",
    "lc": "#ffffff"
   }
  ],
@@ -3298,11 +3350,15 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Intellect",
+   "l": "+22 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Spirit",
+   "l": "+16 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 60 / 60",
    "lc": "#ffffff"
   },
   {
@@ -3311,6 +3367,10 @@
   },
   {
    "l": "Equip: Improves your chance to get a critical strike by 2.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
@@ -3347,7 +3407,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+37 Stamina",
+   "l": "+24 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+24 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -3376,7 +3440,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 6.75%",
+   "l": "Drop Chance: 5.97%",
    "lc": "#ffffff"
   }
  ],
@@ -3400,7 +3464,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Stamina",
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+7 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -3457,11 +3525,15 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Stamina",
+   "l": "+16 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Spirit",
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -3471,6 +3543,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.6%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases damage and healing done by magical spells and effects by up to 27.",
@@ -3514,7 +3590,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Stamina",
+   "l": "+16 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -3547,7 +3627,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.51%",
+   "l": "Drop Chance: 12.06%",
    "lc": "#ffffff"
   }
  ],
@@ -3567,15 +3647,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "69 Armor",
+   "l": "72 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+14 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Spirit",
+   "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -3597,7 +3681,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25200
+   "price": 29173
   }
  ],
  "278255": [
@@ -3616,19 +3700,23 @@
    "rc": "#ffffff"
   },
   {
-   "l": "197 Armor",
+   "l": "205 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+26 Stamina",
+   "l": "+18 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Intellect",
+   "l": "+27 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Spirit",
+   "l": "+20 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 120 / 120",
    "lc": "#ffffff"
   },
   {
@@ -3642,7 +3730,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 42153
+   "price": 48798
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -3669,19 +3757,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "234 Armor",
+   "l": "244 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+26 Agility",
+   "l": "+27 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+8 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+8 Intellect",
+   "l": "+15 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -3695,7 +3783,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25386
+   "price": 29387
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -3722,7 +3810,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "182 Armor",
+   "l": "190 Armor",
    "lc": "#ffffff"
   },
   {
@@ -3730,7 +3818,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Spirit",
+   "l": "+9 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -3748,7 +3840,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25480
+   "price": 29496
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -3775,15 +3867,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "599 Armor",
+   "l": "626 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+32 Strength",
+   "l": "+33 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+230 Armor",
+   "l": "+23 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -3805,7 +3897,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 44669
+   "price": 51710
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -3830,11 +3922,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "50 Armor",
+   "l": "52 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Agility",
+   "l": "+23 Agility",
    "lc": "#ffffff"
   },
   {
@@ -3852,14 +3944,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25665
+   "price": 29711
   },
   {
    "l": "Dropped by: Vaelorian",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.68%",
+   "l": "Drop Chance: 5.25%",
    "lc": "#ffffff"
   }
  ],
@@ -3879,13 +3971,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "53 - 100 Damage",
+   "l": "58 - 109 Damage",
    "lc": "#ffffff",
    "r": "Speed 1.80",
    "rc": "#ffffff"
   },
   {
-   "l": "(42.50 damage per second)",
+   "l": "(46.39 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -3893,11 +3985,15 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 285 / 285",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.1%.",
    "lc": "#1eff00"
   },
   {
@@ -3938,15 +4034,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "75 Armor",
+   "l": "78 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+25 Stamina",
+   "l": "+11 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Intellect",
+   "l": "+26 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 60 / 60",
    "lc": "#ffffff"
   },
   {
@@ -3958,13 +4058,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 31 and damage done by up to 10 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 26038
+   "price": 30143
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -3991,7 +4091,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "123 Armor",
+   "l": "128 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Strength",
    "lc": "#ffffff"
   },
   {
@@ -3999,7 +4103,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Stamina",
+   "l": "+11 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -4025,7 +4129,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 21951
+   "price": 25411
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -4052,15 +4156,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "286 Armor",
+   "l": "298 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Stamina",
+   "l": "+11 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Intellect",
+   "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 70 / 70",
    "lc": "#ffffff"
   },
   {
@@ -4068,17 +4176,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: +32 Attack Power.",
+   "l": "Equip: +50 Attack Power.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +18 Attack Power against Demons.",
+   "l": "Equip: +36 Attack Power against Demons.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 39652
+   "price": 45903
   }
  ],
  "278267": [
@@ -4097,15 +4205,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "646 Armor",
+   "l": "674 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Stamina",
+   "l": "+32 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Intellect",
+   "l": "+12 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -4125,13 +4233,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 14.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 25.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 57267
+   "price": 66294
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -4158,7 +4266,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "415 Armor",
+   "l": "433 Armor",
    "lc": "#ffffff"
   },
   {
@@ -4178,7 +4286,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
@@ -4188,7 +4296,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 28907
+   "price": 33464
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -4217,11 +4325,15 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+9 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Block Value",
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+23 Block Value",
    "lc": "#1eff00"
   },
   {
@@ -4235,7 +4347,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 32974
+   "price": 38172
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -4276,7 +4388,11 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Your spells pierce 7 Magical Resistance.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 16.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 5 Magical Resistance.",
    "lc": "#1eff00"
   },
   {
@@ -4307,7 +4423,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+9 Spirit",
+   "l": "+9 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -4352,15 +4468,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "56 Armor",
+   "l": "60 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Intellect",
+   "l": "+15 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Spirit",
+   "l": "+15 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -4372,13 +4488,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 57 and damage done by up to 19 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 59 and damage done by up to 20 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 16673
+   "price": 21280
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
@@ -4405,15 +4521,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "160 Armor",
+   "l": "171 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Strength",
+   "l": "+22 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Stamina",
+   "l": "+32 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -4425,7 +4541,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increased Defense +10.",
+   "l": "Equip: Increased Defense +11.",
    "lc": "#1eff00"
   },
   {
@@ -4435,7 +4551,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 31464
+   "price": 40157
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
@@ -4462,19 +4578,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "136 Armor",
+   "l": "144 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Stamina",
+   "l": "+18 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Intellect",
+   "l": "+15 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Spirit",
+   "l": "+11 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -4482,20 +4598,24 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.8%.",
+   "l": "Equip: Improves your chance to hit by 1.9%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 14.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 31578
+   "price": 40303
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.00%",
+   "l": "Drop Chance: 10.93%",
    "lc": "#ffffff"
   }
  ],
@@ -4515,19 +4635,23 @@
    "rc": "#ffffff"
   },
   {
-   "l": "416 Armor",
+   "l": "446 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+26 Agility",
+   "l": "+27 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Stamina",
+   "l": "+21 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Intellect",
+   "l": "+18 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 140 / 140",
    "lc": "#ffffff"
   },
   {
@@ -4535,13 +4659,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.5%.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 50579
+   "price": 64554
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
@@ -4568,23 +4692,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "461 Armor",
+   "l": "495 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Strength",
+   "l": "+23 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Agility",
+   "l": "+16 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+11 Intellect",
+   "l": "+12 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -4596,13 +4716,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 12.",
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.1%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 13.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 29893
+   "price": 38153
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
@@ -4639,14 +4763,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25569
+   "price": 32633
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.00%",
+   "l": "Drop Chance: 17.88%",
    "lc": "#ffffff"
   }
  ],
@@ -4666,15 +4790,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "81 Armor",
+   "l": "87 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Intellect",
+   "l": "+28 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+9 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -4690,13 +4818,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 9.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 20.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25756
+   "price": 32873
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
@@ -4723,19 +4851,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "173 Armor",
+   "l": "184 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+26 Agility",
+   "l": "+27 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+21 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+17 Shadow Resistance",
+   "l": "+15 Shadow Resistance",
    "lc": "#ffffff"
   },
   {
@@ -4747,9 +4875,13 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.1%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 41988
+   "price": 53589
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
@@ -4776,15 +4908,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "234 Armor",
+   "l": "251 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+16 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Intellect",
+   "l": "+21 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
    "lc": "#ffffff"
   },
   {
@@ -4796,20 +4932,20 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 15 and damage done by up to 5 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25287
+   "price": 32273
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 8.00%",
+   "l": "Drop Chance: 9.93%",
    "lc": "#ffffff"
   }
  ],
@@ -4829,19 +4965,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "738 Armor",
+   "l": "792 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Stamina",
+   "l": "+18 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Intellect",
+   "l": "+32 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+17 Spirit",
+   "l": "+10 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -4853,20 +4989,20 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 22 and damage done by up to 7 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 51 and damage done by up to 17 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 59216
+   "price": 75577
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.00%",
+   "l": "Drop Chance: 9.93%",
    "lc": "#ffffff"
   }
  ],
@@ -4886,19 +5022,23 @@
    "rc": "#ffffff"
   },
   {
-   "l": "553 Armor",
+   "l": "594 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Strength",
+   "l": "+25 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Agility",
+   "l": "+11 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Stamina",
+   "l": "+17 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
    "lc": "#ffffff"
   },
   {
@@ -4906,17 +5046,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increased Defense +7.",
+   "l": "Equip: Increased Defense +8.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.1%.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 44492
+   "price": 56784
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
@@ -4945,7 +5085,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Stamina",
+   "l": "+6 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -4957,20 +5097,24 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Equip: Reduces ranged damage taken by 12.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 34088
+   "price": 43507
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.00%",
+   "l": "Drop Chance: 8.61%",
    "lc": "#ffffff"
   }
  ],
@@ -5023,7 +5167,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.50%",
+   "l": "Drop Chance: 10.90%",
    "lc": "#ffffff"
   }
  ],
@@ -5047,7 +5191,15 @@
    "lc": "#ffffff"
   },
   {
+   "l": "+10 Strength",
+   "lc": "#ffffff"
+  },
+  {
    "l": "+18 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 40 / 40",
    "lc": "#ffffff"
   },
   {
@@ -5060,10 +5212,6 @@
   },
   {
    "l": "Equip: Reduces chance to be Dodged or Parried by 0.9%.",
-   "lc": "#1eff00"
-  },
-  {
-   "l": "Equip: +20 Attack Power.",
    "lc": "#1eff00"
   },
   {
@@ -5161,12 +5309,12 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Spirit",
+   "l": "Requires Level 60",
    "lc": "#ffffff"
   },
   {
-   "l": "Requires Level 60",
-   "lc": "#ffffff"
+   "l": "Equip: Improves your chance to hit by 1.3%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
@@ -5294,17 +5442,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "91 - 170 Holy Damage",
+   "l": "101 - 189 Holy Damage",
    "lc": "#ffffff",
    "r": "Speed 1.70",
    "rc": "#ffffff"
   },
   {
-   "l": "(76.76 damage per second)",
+   "l": "(85.29 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Stamina",
+   "l": "+11 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -5316,13 +5464,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 22 and damage done by up to 7 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 60875
+   "price": 77694
   },
   {
    "l": "Dropped by: Anara Chillwind",
@@ -5353,7 +5501,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Stamina",
+   "l": "+17 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -5406,11 +5558,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Intellect",
+   "l": "+21 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -5422,7 +5574,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 36.",
    "lc": "#1eff00"
   },
   {
@@ -5463,15 +5615,19 @@
    "lc": "#ffffff"
   },
   {
+   "l": "+13 Intellect",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.0%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Your spells pierce 6 Magical Resistance.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
    "lc": "#1eff00"
   },
   {
@@ -5500,7 +5656,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Stamina",
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -5509,6 +5669,10 @@
   },
   {
    "l": "+18 Arcane Resistance",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 105 / 105",
    "lc": "#ffffff"
   },
   {
@@ -5529,7 +5693,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 15.62%",
+   "l": "Drop Chance: 11.85%",
    "lc": "#ffffff"
   }
  ],
@@ -5565,6 +5729,10 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 55 / 55",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
@@ -5582,7 +5750,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.50%",
+   "l": "Drop Chance: 13.74%",
    "lc": "#ffffff"
   }
  ],
@@ -5604,7 +5772,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Strength",
+   "l": "+12 Strength",
    "lc": "#ffffff"
   },
   {
@@ -5614,6 +5782,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 0.8%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
@@ -5649,7 +5821,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "75 Armor",
+   "l": "78 Armor",
    "lc": "#ffffff"
   },
   {
@@ -5657,11 +5829,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Intellect",
+   "l": "+23 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Frost Resistance",
+   "l": "+10 Frost Resistance",
    "lc": "#ffffff"
   },
   {
@@ -5669,13 +5841,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage done by Frost spells and effects by up to 26.",
+   "l": "Equip: Increases damage done by Frost spells and effects by up to 27.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25002
+   "price": 28943
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -5702,7 +5874,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "160 Armor",
+   "l": "167 Armor",
    "lc": "#ffffff"
   },
   {
@@ -5714,7 +5886,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Frost Resistance",
+   "l": "+10 Frost Resistance",
    "lc": "#ffffff"
   },
   {
@@ -5726,20 +5898,20 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 35 and damage done by up to 12 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 31454
+   "price": 36412
   },
   {
    "l": "Dropped by: Elder Minderel",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.56%",
+   "l": "Drop Chance: 6.72%",
    "lc": "#ffffff"
   }
  ],
@@ -5759,11 +5931,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "416 Armor",
+   "l": "434 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Strength",
+   "l": "+28 Strength",
    "lc": "#ffffff"
   },
   {
@@ -5789,7 +5961,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 50381
+   "price": 58323
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -5816,7 +5988,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "599 Armor",
+   "l": "626 Armor",
    "lc": "#ffffff"
   },
   {
@@ -5824,7 +5996,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+28 Stamina",
+   "l": "+29 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -5846,7 +6018,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 44159
+   "price": 51120
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -5873,15 +6045,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "507 Armor",
+   "l": "530 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Intellect",
+   "l": "+22 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -5899,7 +6071,15 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 45498
+   "price": 52670
+  },
+  {
+   "l": "Dropped by: Elder Minderel",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 10.92%",
+   "lc": "#ffffff"
   }
  ],
  "278317": [
@@ -5916,7 +6096,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "50 Armor",
+   "l": "52 Armor",
    "lc": "#ffffff"
   },
   {
@@ -5928,7 +6108,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Spirit",
+   "l": "+15 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -5936,13 +6116,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 35 and damage done by up to 12 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 26142
+   "price": 30263
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -5969,19 +6149,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "81 Armor",
+   "l": "85 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Intellect",
+   "l": "+22 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+29 Spirit",
+   "l": "+30 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -5999,14 +6179,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 26236
+   "price": 30372
   },
   {
    "l": "Dropped by: Elder Minderel",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 16.67%",
+   "l": "Drop Chance: 14.29%",
    "lc": "#ffffff"
   }
  ],
@@ -6026,7 +6206,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "173 Armor",
+   "l": "179 Armor",
    "lc": "#ffffff"
   },
   {
@@ -6034,11 +6214,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Stamina",
+   "l": "+28 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+17 Frost Resistance",
+   "l": "+10 Frost Resistance",
    "lc": "#ffffff"
   },
   {
@@ -6050,13 +6230,17 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Equip: Improves your chance to hit by 1.3%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 43880
+   "price": 50797
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -6083,15 +6267,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "234 Armor",
+   "l": "244 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
    "l": "+14 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
    "lc": "#ffffff"
   },
   {
@@ -6109,7 +6297,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 26422
+   "price": 30587
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -6136,15 +6324,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "182 Armor",
+   "l": "190 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+12 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Intellect",
+   "l": "+19 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -6166,7 +6354,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 26516
+   "price": 30696
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -6193,15 +6381,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "323 Armor",
+   "l": "337 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Strength",
+   "l": "+14 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Stamina",
+   "l": "+15 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 55 / 55",
    "lc": "#ffffff"
   },
   {
@@ -6215,7 +6407,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 31222
+   "price": 36144
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -6244,7 +6436,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+16 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -6262,7 +6454,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 32212
+   "price": 37290
   }
  ],
  "278389": [
@@ -6281,15 +6473,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "88 Armor",
+   "l": "94 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Intellect",
+   "l": "+21 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -6297,21 +6489,25 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.6%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 26.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 27.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33844
+   "price": 43195
   },
   {
    "l": "Dropped by: Tracker Stillwind",
@@ -6338,23 +6534,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "123 Armor",
+   "l": "131 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+17 Strength",
+   "l": "+18 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Agility",
+   "l": "+19 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+8 Intellect",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -6366,13 +6558,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: +15 Attack Power against Beasts.",
+   "l": "Equip: Improves your chance to hit by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +24 Attack Power against Beasts.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 21401
+   "price": 27314
   },
   {
    "l": "Dropped by: Tracker Stillwind",
@@ -6399,19 +6595,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "553 Armor",
+   "l": "610 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Strength",
+   "l": "+19 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Agility",
+   "l": "+16 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+16 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -6419,13 +6615,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases your chance to Parry an attack by 0.8%.",
+   "l": "Equip: +39 Attack Power against Dragonkin.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 45148
+   "price": 63528
   },
   {
    "l": "Dropped by: Nythus the Dreambound",
@@ -6450,7 +6646,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+8 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -6458,21 +6654,21 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.2%.",
+   "l": "Equip: Improves your chance to hit by 1.3%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 14.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 15.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage done to Demons by magical spells and effects by up to 12.",
+   "l": "Equip: Increases damage done to Demons by magical spells and effects by up to 28.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 34589
+   "price": 48671
   }
  ],
  "278405": [
@@ -6489,7 +6685,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -6507,7 +6703,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33343
+   "price": 42556
   },
   {
    "l": "Dropped by: Nythus the Dreambound",
@@ -6530,15 +6726,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "63 Armor",
+   "l": "67 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Stamina",
+   "l": "+24 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Intellect",
+   "l": "+14 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -6550,13 +6746,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 26 and damage done by up to 9 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 31 and damage done by up to 10 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 16795
+   "price": 21435
   },
   {
    "l": "Dropped by: Mave Whisperwind",
@@ -6583,15 +6779,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "173 Armor",
+   "l": "188 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+19 Intellect",
+   "l": "+27 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "Restores +10 mana per 5 sec.",
+   "l": "Restores +8 mana per 5 sec.",
    "lc": "#1eff00"
   },
   {
@@ -6599,13 +6795,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 62 and damage done by up to 21 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 66 and damage done by up to 22 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 42145
+   "price": 59302
   }
  ],
  "278409": [
@@ -6624,15 +6820,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "136 Armor",
+   "l": "144 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Strength",
+   "l": "+16 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+25 Stamina",
+   "l": "+26 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 60 / 60",
    "lc": "#ffffff"
   },
   {
@@ -6640,17 +6840,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increased Defense +7.",
+   "l": "Equip: Increased Defense +8.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.1%.",
+   "l": "Equip: Improves your chance to hit by 1.2%.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 31807
+   "price": 40596
   },
   {
    "l": "Dropped by: Mave Whisperwind",
@@ -6677,23 +6877,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "312 Armor",
+   "l": "335 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Agility",
+   "l": "+19 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Intellect",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+9 Spirit",
+   "l": "+15 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -6701,13 +6897,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.1%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +30 Attack Power against Beasts.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 38378
+   "price": 48982
   },
   {
    "l": "Dropped by: Tracker Stillwind",
@@ -6734,19 +6934,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "646 Armor",
+   "l": "693 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Strength",
+   "l": "+24 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Stamina",
+   "l": "+22 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Intellect",
+   "l": "+16 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -6754,7 +6954,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.4%.",
+   "l": "Equip: Improves your chance to hit by 1.5%.",
    "lc": "#1eff00"
   },
   {
@@ -6764,7 +6964,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 59655
+   "price": 76137
   }
  ],
  "278412": [
@@ -6781,11 +6981,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "50 Armor",
+   "l": "54 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Strength",
+   "l": "+16 Strength",
    "lc": "#ffffff"
   },
   {
@@ -6807,7 +7007,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 26333
+   "price": 33609
   },
   {
    "l": "Dropped by: Tracker Stillwind",
@@ -6838,7 +7038,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+12 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -6856,6 +7056,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.2%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases damage done by Shadow spells and effects by up to 26.",
@@ -6895,7 +7099,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+26 Intellect",
+   "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 90 / 90",
    "lc": "#ffffff"
   },
   {
@@ -6903,7 +7111,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "l": "Equip: Improves your chance to get a critical strike by 2.0%.",
    "lc": "#1eff00"
   },
   {
@@ -6944,11 +7152,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Strength",
+   "l": "+18 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+14 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -6977,7 +7185,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 8.75%",
+   "l": "Drop Chance: 9.76%",
    "lc": "#ffffff"
   }
  ],
@@ -7009,7 +7217,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Spirit",
+   "l": "+10 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -7021,7 +7229,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.2%.",
    "lc": "#1eff00"
   },
   {
@@ -7142,7 +7350,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.25%",
+   "l": "Drop Chance: 13.30%",
    "lc": "#ffffff"
   }
  ],
@@ -7166,7 +7374,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Stamina",
+   "l": "+18 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -7186,7 +7394,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 51 and damage done by up to 17 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
@@ -7243,11 +7451,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases your chance to Dodge an attack by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.0%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: +36 Attack Power against Elementals.",
    "lc": "#1eff00"
   },
   {
@@ -7284,11 +7492,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Intellect",
+   "l": "+21 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Spirit",
+   "l": "+15 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -7304,7 +7512,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 46 and damage done by up to 15 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 68 and damage done by up to 23 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
@@ -7406,11 +7614,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Intellect",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+16 Spirit",
+   "l": "+16 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -7420,6 +7624,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
@@ -7435,7 +7643,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 16.50%",
+   "l": "Drop Chance: 14.52%",
    "lc": "#ffffff"
   }
  ],
@@ -7482,7 +7690,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.25%",
+   "l": "Drop Chance: 12.75%",
    "lc": "#ffffff"
   }
  ],
@@ -7502,21 +7710,21 @@
    "rc": "#ffffff"
   },
   {
-   "l": "172 - 258 Damage",
+   "l": "187 - 282 Damage",
    "lc": "#ffffff",
    "r": "Speed 3.50",
    "rc": "#ffffff"
   },
   {
-   "l": "(61.43 damage per second)",
+   "l": "(67.00 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Strength",
+   "l": "+22 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Stamina",
+   "l": "+32 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -7528,13 +7736,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 17.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 20.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 104961
+   "price": 133960
   },
   {
    "l": "Dropped by: Valdrus Blackthorne",
@@ -7561,15 +7769,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "56 Armor",
+   "l": "59 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Stamina",
+   "l": "+6 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Intellect",
+   "l": "+16 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -7581,7 +7789,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 7.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 15.",
    "lc": "#1eff00"
   },
   {
@@ -7591,7 +7799,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 17303
+   "price": 20030
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
@@ -7618,15 +7826,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "197 Armor",
+   "l": "215 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Strength",
+   "l": "+33 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+25 Stamina",
+   "l": "+13 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+21 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -7634,13 +7846,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increased Defense +11.",
+   "l": "Equip: Increased Defense +12.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 43414
+   "price": 61089
   },
   {
    "l": "Dropped by: Nythus the Dreambound",
@@ -7663,11 +7875,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "123 Armor",
+   "l": "128 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -7693,14 +7905,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 21960
+   "price": 25421
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.11%",
+   "l": "Drop Chance: 9.76%",
    "lc": "#ffffff"
   }
  ],
@@ -7720,15 +7932,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "312 Armor",
+   "l": "326 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+10 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Intellect",
+   "l": "+22 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 85 / 85",
    "lc": "#ffffff"
   },
   {
@@ -7740,13 +7956,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 12.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 39530
+   "price": 45761
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
@@ -7773,15 +7989,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "599 Armor",
+   "l": "626 Armor",
    "lc": "#ffffff"
   },
   {
    "l": "+20 Strength",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+12 Agility",
    "lc": "#ffffff"
   },
   {
@@ -7801,20 +8013,24 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.2%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Equip: Increases damage and healing done by magical spells and effects by up to 14.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 45986
+   "price": 53235
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.56%",
+   "l": "Drop Chance: 10.57%",
    "lc": "#ffffff"
   }
  ],
@@ -7836,7 +8052,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+8 Intellect",
+   "l": "+9 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -7854,7 +8070,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 35229
+   "price": 40783
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
@@ -7881,7 +8097,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "44 Armor",
+   "l": "46 Armor",
    "lc": "#ffffff"
   },
   {
@@ -7889,7 +8105,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Spirit",
+   "l": "+10 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+6 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -7911,7 +8131,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 17677
+   "price": 20464
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
@@ -7938,15 +8158,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "86 Armor",
+   "l": "90 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Agility",
+   "l": "+17 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Stamina",
+   "l": "+8 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -7962,13 +8182,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +24 Attack Power against Undead.",
+   "l": "Equip: +39 Attack Power against Undead.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 22352
+   "price": 25876
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
@@ -7995,11 +8215,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "364 Armor",
+   "l": "380 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Agility",
+   "l": "+32 Agility",
    "lc": "#ffffff"
   },
   {
@@ -8007,7 +8227,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Spirit",
+   "l": "+24 Ranged Attack Power",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Durability 105 / 105",
    "lc": "#ffffff"
   },
   {
@@ -8025,7 +8249,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 48319
+   "price": 55936
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
@@ -8052,15 +8276,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "260 Armor",
+   "l": "271 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Spirit",
+   "l": "+9 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -8082,14 +8310,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 24347
+   "price": 28185
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.81%",
+   "l": "Drop Chance: 14.63%",
    "lc": "#ffffff"
   }
  ],
@@ -8109,11 +8337,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "507 Armor",
+   "l": "530 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Strength",
+   "l": "+17 Strength",
    "lc": "#ffffff"
   },
   {
@@ -8137,9 +8365,13 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 42691
+   "price": 49420
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
@@ -8176,14 +8408,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 24532
+   "price": 28400
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.26%",
+   "l": "Drop Chance: 9.76%",
    "lc": "#ffffff"
   }
  ],
@@ -8203,15 +8435,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "75 Armor",
+   "l": "83 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Stamina",
+   "l": "+11 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Intellect",
+   "l": "+19 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -8219,17 +8451,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.4%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 20.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 21.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 24626
+   "price": 34652
   }
  ],
  "278442": [
@@ -8248,7 +8480,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "148 Armor",
+   "l": "154 Armor",
    "lc": "#ffffff"
   },
   {
@@ -8256,7 +8488,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Spirit",
+   "l": "+22 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 70 / 70",
    "lc": "#ffffff"
   },
   {
@@ -8274,14 +8510,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 30983
+   "price": 35867
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.81%",
+   "l": "Drop Chance: 14.63%",
    "lc": "#ffffff"
   }
  ],
@@ -8301,15 +8537,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "364 Armor",
+   "l": "390 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Intellect",
+   "l": "+15 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -8325,13 +8561,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 23.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 30.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 49624
+   "price": 63335
   }
  ],
  "278445": [
@@ -8350,7 +8586,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "323 Armor",
+   "l": "346 Armor",
    "lc": "#ffffff"
   },
   {
@@ -8358,7 +8594,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -8376,14 +8612,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 30123
+   "price": 38445
   },
   {
    "l": "Dropped by: Kathris",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 4.44%",
+   "l": "Drop Chance: 16.67%",
    "lc": "#ffffff"
   }
  ],
@@ -8403,17 +8639,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "72 - 135 Damage",
+   "l": "79 - 148 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.20",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.05 damage per second)",
+   "l": "(51.59 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+8 Strength",
+   "l": "+10 Strength",
    "lc": "#ffffff"
   },
   {
@@ -8435,7 +8671,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 86195
+   "price": 110009
   },
   {
    "l": "Dropped by: Mave Whisperwind",
@@ -8462,19 +8698,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "197 Armor",
+   "l": "210 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+30 Agility",
+   "l": "+31 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Stamina",
+   "l": "+20 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Shadow Resistance",
+   "l": "+10 Shadow Resistance",
    "lc": "#ffffff"
   },
   {
@@ -8482,17 +8718,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.3%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +21 Attack Power against Undead.",
+   "l": "Equip: +39 Attack Power against Undead.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 43410
+   "price": 55404
   },
   {
    "l": "Dropped by: Kathris",
@@ -8519,19 +8755,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "338 Armor",
+   "l": "362 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Intellect",
+   "l": "+24 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Spirit",
+   "l": "+15 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -8539,7 +8775,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 31 and damage done by up to 10 for all magical spells and effects.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 35 and damage done by up to 12 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
@@ -8549,7 +8789,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 39384
+   "price": 50266
   },
   {
    "l": "Dropped by: Kathris",
@@ -8576,19 +8816,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "599 Armor",
+   "l": "643 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+19 Stamina",
+   "l": "+20 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Intellect",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+17 Spirit",
+   "l": "+30 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -8596,13 +8832,25 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 35 and damage done by up to 12 for all magical spells and effects.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 45818
+   "price": 58477
+  },
+  {
+   "l": "Dropped by: Tracker Stillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 1.92%",
+   "lc": "#ffffff"
   }
  ],
  "278453": [
@@ -8619,11 +8867,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Stamina",
+   "l": "+13 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Shadow Resistance",
+   "l": "+10 Shadow Resistance",
    "lc": "#ffffff"
   },
   {
@@ -8635,13 +8883,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 35226
+   "price": 44959
   },
   {
    "l": "Dropped by: Kathris",
@@ -8668,13 +8916,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "37 - 70 Damage",
+   "l": "40 - 76 Damage",
    "lc": "#ffffff",
    "r": "Speed 1.70",
    "rc": "#ffffff"
   },
   {
-   "l": "(31.47 damage per second)",
+   "l": "(34.12 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -8690,28 +8938,28 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 94.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 98.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Your spells pierce 5 Magical Resistance.",
+   "l": "Equip: Your spells pierce 3 Magical Resistance.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage done to Elementals by magical spells and effects by up to 14.",
+   "l": "Equip: Increases damage done to Elementals by magical spells and effects by up to 28.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 88379
+   "price": 112797
   },
   {
    "l": "Dropped by: Lady Starsong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 20.00%",
+   "l": "Drop Chance: 38.89%",
    "lc": "#ffffff"
   }
  ],
@@ -8731,15 +8979,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "69 Armor",
+   "l": "74 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Stamina",
+   "l": "+18 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+17 Spirit",
+   "l": "+11 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -8751,13 +9003,21 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 26605
+   "price": 33955
+  },
+  {
+   "l": "Dropped by: Lady Starsong",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 5.56%",
+   "lc": "#ffffff"
   }
  ],
  "278456": [
@@ -8776,24 +9036,24 @@
    "rc": "#ffffff"
   },
   {
-   "l": "136 Armor",
+   "l": "144 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+21 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Intellect",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+10 Spirit",
+   "l": "+11 Intellect",
    "lc": "#ffffff"
   },
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
+   "lc": "#1eff00"
   },
   {
    "l": "Use: Call upon nature's protection for 10 sec. The first enemy to strike you with a melee attack becomes Rooted for 10 sec. (6 Min Cooldown)",
@@ -8802,7 +9062,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 30276
+   "price": 38642
   }
  ],
  "278457": [
@@ -8821,15 +9081,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "160 Armor",
+   "l": "171 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+25 Stamina",
+   "l": "+21 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Intellect",
+   "l": "+13 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -8837,7 +9097,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 28.",
+   "l": "Equip: Improves your chance to hit by 1.8%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 29.",
    "lc": "#1eff00"
   },
   {
@@ -8847,14 +9111,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 30394
+   "price": 38792
   },
   {
    "l": "Dropped by: Lady Starsong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 20.00%",
+   "l": "Drop Chance: 11.11%",
    "lc": "#ffffff"
   }
  ],
@@ -8874,13 +9138,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "53 - 98 Damage",
+   "l": "57 - 107 Damage",
    "lc": "#ffffff",
    "r": "Speed 1.60",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.19 damage per second)",
+   "l": "(51.25 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -8892,7 +9156,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.3%.",
    "lc": "#1eff00"
   },
   {
@@ -8902,7 +9166,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 84324
+   "price": 107622
   }
  ],
  "278463": [
@@ -8921,11 +9185,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "69 Armor",
+   "l": "74 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Spirit",
+   "l": "+19 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -8937,17 +9201,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.2%.",
+   "l": "Equip: Improves your chance to hit by 1.3%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage done by Shadow spells and effects by up to 34.",
+   "l": "Equip: Increases damage done by Shadow spells and effects by up to 36.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25482
+   "price": 32523
   }
  ],
  "278464": [
@@ -8966,19 +9230,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "123 Armor",
+   "l": "134 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Strength",
+   "l": "+19 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Stamina",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+8 Spirit",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -8986,17 +9246,21 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increased Defense +9.",
+   "l": "Equip: Increased Defense +10.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.1%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 0.8%.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 21484
+   "price": 30230
   },
   {
    "l": "Dropped by: Nythus the Dreambound",
@@ -9019,19 +9283,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "182 Armor",
+   "l": "201 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Agility",
+   "l": "+15 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Stamina",
+   "l": "+5 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Intellect",
+   "l": "+13 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -9043,13 +9307,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: +15 Attack Power against Dragonkin.",
+   "l": "Equip: +39 Attack Power against Dragonkin.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 26414
+   "price": 37168
   },
   {
    "l": "Dropped by: Nythus the Dreambound",
@@ -9072,15 +9336,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "646 Armor",
+   "l": "693 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+19 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+25 Intellect",
+   "l": "+26 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -9096,20 +9360,20 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 31 and damage done by up to 10 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 61853
+   "price": 78942
   },
   {
    "l": "Dropped by: Kathris",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 17.78%",
+   "l": "Drop Chance: 15.62%",
    "lc": "#ffffff"
   }
  ],
@@ -9127,15 +9391,15 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Strength",
+   "l": "+17 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Stamina",
+   "l": "+14 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+5 Spirit",
+   "l": "-5 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -9147,13 +9411,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Reduces chance to be Dodged or Parried by 0.5%.",
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.1%.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 35470
+   "price": 49910
   },
   {
    "l": "Dropped by: Nythus the Dreambound",
@@ -9176,29 +9440,29 @@
    "rc": "#ffffff"
   },
   {
-   "l": "132 - 199 Damage",
+   "l": "145 - 218 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.70",
    "rc": "#ffffff"
   },
   {
-   "l": "(61.30 damage per second)",
+   "l": "(67.22 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Strength",
+   "l": "+17 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Agility",
+   "l": "+25 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Intellect",
+   "l": "+16 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -9212,7 +9476,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 103829
+   "price": 132515
   },
   {
    "l": "Dropped by: The Wild King",
@@ -9235,15 +9499,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "136 Armor",
+   "l": "141 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Agility",
+   "l": "+21 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -9261,14 +9525,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 31585
+   "price": 36563
   },
   {
    "l": "Dropped by: Elder Minderel",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.11%",
+   "l": "Drop Chance: 10.08%",
    "lc": "#ffffff"
   }
  ],
@@ -9288,11 +9552,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "312 Armor",
+   "l": "344 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+19 Stamina",
+   "l": "+20 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -9304,20 +9568,20 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 53 and damage done by up to 18 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 55 and damage done by up to 18 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 38106
+   "price": 53620
   },
   {
    "l": "Dropped by: Valdrus Blackthorne",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 50.00%",
+   "l": "Drop Chance: 25.00%",
    "lc": "#ffffff"
   }
  ],
@@ -9347,13 +9611,21 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: +81 Attack Power against Beasts.",
+   "l": "Equip: +90 Attack Power against Beasts.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 34471
+   "price": 48504
+  },
+  {
+   "l": "Dropped by: Valdrus Blackthorne",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 66.67%",
+   "lc": "#ffffff"
   }
  ],
  "278488": [
@@ -9380,11 +9652,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Agility",
+   "l": "+20 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -9429,7 +9701,15 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+19 Stamina",
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
    "lc": "#ffffff"
   },
   {
@@ -9482,11 +9762,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Agility",
+   "l": "+26 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+26 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -9511,7 +9791,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.16%",
+   "l": "Drop Chance: 2.92%",
    "lc": "#ffffff"
   }
  ],
@@ -9537,7 +9817,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+19 Spirit",
+   "l": "+11 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -9582,7 +9866,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Intellect",
+   "l": "+11 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -9592,6 +9876,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
@@ -9623,10 +9911,6 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Agility",
-   "lc": "#ffffff"
-  },
-  {
    "l": "+23 Stamina",
    "lc": "#ffffff"
   },
@@ -9637,6 +9921,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.2%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases damage done by Holy spells and effects by up to 24.",
@@ -9701,7 +9989,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.56%",
+   "l": "Drop Chance: 5.88%",
    "lc": "#ffffff"
   }
  ],
@@ -9725,11 +10013,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Agility",
+   "l": "+15 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Stamina",
+   "l": "+11 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -9748,6 +10036,14 @@
    "l": "Sell Price:",
    "lc": "#ffffff",
    "price": 34731
+  },
+  {
+   "l": "Dropped by: Tracker Stillwind",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Drop Chance: 3.85%",
+   "lc": "#ffffff"
   }
  ],
  "278503": [
@@ -9770,11 +10066,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Agility",
+   "l": "+30 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+26 Stamina",
+   "l": "+12 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -9799,7 +10095,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 4.00%",
+   "l": "Drop Chance: 3.55%",
    "lc": "#ffffff"
   }
  ],
@@ -9821,11 +10117,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: +42 Attack Power against Undead.",
+   "l": "Equip: +51 Attack Power against Undead.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage done to Undead by magical spells and effects by up to 23.",
+   "l": "Equip: Increases damage done to Undead by magical spells and effects by up to 30.",
    "lc": "#1eff00"
   },
   {
@@ -9842,7 +10138,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 1.85%",
+   "l": "Drop Chance: 4.07%",
    "lc": "#ffffff"
   }
  ],
@@ -9895,7 +10191,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 2.22%",
+   "l": "Drop Chance: 4.17%",
    "lc": "#ffffff"
   }
  ],
@@ -9917,11 +10213,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+11 Strength",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+7 Agility",
+   "l": "+7 Strength",
    "lc": "#ffffff"
   },
   {
@@ -9934,6 +10226,10 @@
   },
   {
    "l": "Equip: Increased Defense +4.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.1%.",
    "lc": "#1eff00"
   },
   {
@@ -10080,7 +10376,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -10092,7 +10388,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.5%.",
    "lc": "#1eff00"
   },
   {
@@ -10133,7 +10433,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Intellect",
+   "l": "+10 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
    "lc": "#ffffff"
   },
   {
@@ -10141,7 +10445,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.4%.",
    "lc": "#1eff00"
   },
   {
@@ -10186,11 +10490,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Agility",
+   "l": "+10 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Stamina",
+   "l": "+22 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -10206,7 +10510,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: +30 Attack Power against Demons.",
+   "l": "Equip: +45 Attack Power against Demons.",
    "lc": "#1eff00"
   },
   {
@@ -10219,7 +10523,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.70%",
+   "l": "Drop Chance: 11.33%",
    "lc": "#ffffff"
   }
  ],
@@ -10327,7 +10631,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.25%",
+   "l": "Drop Chance: 11.20%",
    "lc": "#ffffff"
   }
  ],
@@ -10398,7 +10702,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "88 Armor",
+   "l": "92 Armor",
    "lc": "#ffffff"
   },
   {
@@ -10406,11 +10710,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Intellect",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+10 Spirit",
+   "l": "+32 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -10422,13 +10722,17 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Equip: Increases damage and healing done by magical spells and effects by up to 26.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33590
+   "price": 38885
   }
  ],
  "278524": [
@@ -10455,11 +10759,15 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 85 / 85",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to get a critical strike by 1.5%.",
+   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
    "lc": "#1eff00"
   },
   {
@@ -10467,7 +10775,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +21 Attack Power against Demons.",
+   "l": "Equip: +63 Attack Power against Demons.",
    "lc": "#1eff00"
   },
   {
@@ -10480,7 +10788,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 6.25%",
+   "l": "Drop Chance: 12.80%",
    "lc": "#ffffff"
   }
  ],
@@ -10500,11 +10808,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "553 Armor",
+   "l": "578 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Strength",
+   "l": "+17 Strength",
    "lc": "#ffffff"
   },
   {
@@ -10524,13 +10832,17 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 46155
+   "price": 53430
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -10557,15 +10869,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "461 Armor",
+   "l": "495 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Strength",
+   "l": "+22 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Stamina",
+   "l": "+15 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -10573,17 +10885,21 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.1%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +21 Attack Power against Beasts.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: +27 Attack Power against Beasts.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 29226
+   "price": 37301
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
@@ -10637,7 +10953,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.38%",
+   "l": "Drop Chance: 11.37%",
    "lc": "#ffffff"
   }
  ],
@@ -10655,7 +10971,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "50 Armor",
+   "l": "52 Armor",
    "lc": "#ffffff"
   },
   {
@@ -10675,13 +10991,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 19.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 25096
+   "price": 29052
   },
   {
    "l": "Dropped by: Vaelorian",
@@ -10708,15 +11024,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "100 Armor",
+   "l": "105 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Stamina",
+   "l": "+13 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+25 Intellect",
+   "l": "+23 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 100 / 100",
    "lc": "#ffffff"
   },
   {
@@ -10724,7 +11044,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 30.",
    "lc": "#1eff00"
   },
   {
@@ -10732,13 +11052,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage done to Humanoids by magical spells and effects by up to 11.",
+   "l": "Equip: Increases damage done to Humanoids by magical spells and effects by up to 21.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 34606
+   "price": 40061
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -10765,7 +11085,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "86 Armor",
+   "l": "90 Armor",
    "lc": "#ffffff"
   },
   {
@@ -10795,7 +11115,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 21881
+   "price": 25330
   },
   {
    "l": "Dropped by: Elder Minderel",
@@ -10822,7 +11142,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "416 Armor",
+   "l": "434 Armor",
    "lc": "#ffffff"
   },
   {
@@ -10830,11 +11150,15 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+16 Stamina",
    "lc": "#ffffff"
   },
   {
    "l": "+22 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 140 / 140",
    "lc": "#ffffff"
   },
   {
@@ -10846,20 +11170,20 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +21 Attack Power against Beasts.",
+   "l": "Equip: +45 Attack Power against Beasts.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 52473
+   "price": 60745
   },
   {
    "l": "Dropped by: Elder Minderel",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.56%",
+   "l": "Drop Chance: 7.56%",
    "lc": "#ffffff"
   }
  ],
@@ -10879,7 +11203,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "323 Armor",
+   "l": "337 Armor",
    "lc": "#ffffff"
   },
   {
@@ -10887,7 +11211,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Intellect",
+   "l": "+17 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -10905,14 +11229,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 30891
+   "price": 35761
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 7.41%",
+   "l": "Drop Chance: 11.38%",
    "lc": "#ffffff"
   }
  ],
@@ -10934,15 +11258,15 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Intellect",
-   "lc": "#ffffff"
-  },
-  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
   {
    "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 15.",
    "lc": "#1eff00"
   },
   {
@@ -10952,14 +11276,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 35229
+   "price": 44963
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 18.00%",
+   "l": "Drop Chance: 14.24%",
    "lc": "#ffffff"
   }
  ],
@@ -10993,7 +11317,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Intellect",
+   "l": "+8 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -11001,24 +11325,20 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 6.",
-   "lc": "#1eff00"
-  },
-  {
-   "l": "Equip: Your spells pierce 2 Magical Resistance.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 14.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 35354
+   "price": 45123
   },
   {
    "l": "Dropped by: Sylvestris Dusksong",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.00%",
+   "l": "Drop Chance: 12.91%",
    "lc": "#ffffff"
   }
  ],
@@ -11038,7 +11358,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "56 Armor",
+   "l": "59 Armor",
    "lc": "#ffffff"
   },
   {
@@ -11046,7 +11366,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Spirit",
+   "l": "+10 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -11054,17 +11378,21 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 35 / 35",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 42 and damage done by up to 14 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 17740
+   "price": 20536
   },
   {
    "l": "Dropped by: Onyxia",
@@ -11091,19 +11419,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "323 Armor",
+   "l": "337 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Strength",
+   "l": "+23 Strength",
    "lc": "#ffffff"
   },
   {
    "l": "+10 Stamina",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+5 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -11115,9 +11439,13 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Equip: Improves your chance to hit by 0.5%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 28347
+   "price": 32815
   },
   {
    "l": "Dropped by: Onyxia",
@@ -11142,7 +11470,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "50 Armor",
+   "l": "52 Armor",
    "lc": "#ffffff"
   },
   {
@@ -11150,12 +11478,8 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+21 Stamina",
    "lc": "#ffffff"
-  },
-  {
-   "l": "Restores +15 health per 5 sec.",
-   "lc": "#1eff00"
   },
   {
    "l": "Requires Level 60",
@@ -11166,9 +11490,13 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 24253
+   "price": 28076
   },
   {
    "l": "Dropped by: Onyxia",
@@ -11195,21 +11523,25 @@
    "rc": "#ffffff"
   },
   {
-   "l": "50 - 94 Damage",
+   "l": "55 - 103 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.30",
    "rc": "#ffffff"
   },
   {
-   "l": "(31.30 damage per second)",
+   "l": "(34.35 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+11 Stamina",
+   "l": "+9 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Spirit",
+   "l": "+5 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -11221,7 +11553,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 176 and damage done by up to 58 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 184 and damage done by up to 61 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
@@ -11231,7 +11563,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 81158
+   "price": 103581
   },
   {
    "l": "Dropped by: Onyxia",
@@ -11258,11 +11590,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "123 Armor",
+   "l": "128 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+17 Stamina",
+   "l": "+8 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -11274,8 +11606,16 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 40 / 40",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Your spells pierce 8 Magical Resistance.",
@@ -11284,7 +11624,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 20528
+   "price": 23764
   },
   {
    "l": "Dropped by: Onyxia",
@@ -11311,11 +11651,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "364 Armor",
+   "l": "380 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+25 Agility",
+   "l": "+26 Agility",
    "lc": "#ffffff"
   },
   {
@@ -11327,7 +11667,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Fire Resistance",
+   "l": "+10 Fire Resistance",
    "lc": "#ffffff"
   },
   {
@@ -11339,20 +11679,24 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Equip: +30 Attack Power against Humanoids.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 49065
+   "price": 56800
   },
   {
    "l": "Dropped by: Onyxia",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 6.91%",
+   "l": "Drop Chance: 8.69%",
    "lc": "#ffffff"
   }
  ],
@@ -11376,17 +11720,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "89 - 166 Damage",
+   "l": "97 - 181 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.70",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.22 damage per second)",
+   "l": "(51.48 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Stamina",
+   "l": "+5 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -11406,13 +11750,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +15 Attack Power against Humanoids.",
+   "l": "Equip: +42 Attack Power against Humanoids.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 82403
+   "price": 105169
   },
   {
    "l": "Dropped by: Chillhowl",
@@ -11443,7 +11787,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Intellect",
+   "l": "+10 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -11455,7 +11799,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 2.1%.",
    "lc": "#1eff00"
   },
   {
@@ -11549,25 +11893,25 @@
    "rc": "#ffffff"
   },
   {
-   "l": "177 - 266 Damage",
+   "l": "193 - 290 Damage",
    "lc": "#ffffff",
    "r": "Speed 3.60",
    "rc": "#ffffff"
   },
   {
-   "l": "(61.53 damage per second)",
+   "l": "(67.08 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Agility",
+   "l": "+25 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Stamina",
+   "l": "+14 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Intellect",
+   "l": "+24 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -11583,20 +11927,20 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +21 Attack Power against Giants.",
+   "l": "Equip: +42 Attack Power against Giants.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 105374
+   "price": 134487
   },
   {
    "l": "Dropped by: Amethrax",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.56%",
+   "l": "Drop Chance: 13.37%",
    "lc": "#ffffff"
   }
  ],
@@ -11620,7 +11964,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -11634,6 +11978,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases damage and healing done by magical spells and effects by up to 29.",
@@ -11677,11 +12025,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Strength",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+13 Agility",
+   "l": "+13 Strength",
    "lc": "#ffffff"
   },
   {
@@ -11699,6 +12043,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Reduces chance to be Dodged or Parried by 0.9%.",
@@ -11767,7 +12115,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.75%",
+   "l": "Drop Chance: 10.25%",
    "lc": "#ffffff"
   }
  ],
@@ -11799,16 +12147,16 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Restores +4 mana per 5 sec.",
-   "lc": "#1eff00"
-  },
-  {
    "l": "Durability 55 / 55",
    "lc": "#ffffff"
   },
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases your attack speed and casting speed by 1.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases healing done by up to 26 and damage done by up to 9 for all magical spells and effects.",
@@ -11844,15 +12192,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "2468 Armor",
+   "l": "2645 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "44 Block",
+   "l": "48 Block",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Stamina",
+   "l": "+11 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -11860,21 +12208,25 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 120 / 120",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 0.5%.",
+   "l": "Equip: Improves your chance to hit by 1.0%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 19.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 56167
+   "price": 71685
   },
   {
    "l": "Dropped by: Amethrax",
@@ -11901,7 +12253,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "56 Armor",
+   "l": "59 Armor",
    "lc": "#ffffff"
   },
   {
@@ -11909,7 +12261,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Spirit",
+   "l": "+16 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -11929,9 +12281,13 @@
    "lc": "#1eff00"
   },
   {
+   "l": "Equip: Increases damage done to Beasts by magical spells and effects by up to 28.",
+   "lc": "#1eff00"
+  },
+  {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 17614
+   "price": 20391
   },
   {
    "l": "Dropped by: Khalith the Dreadspinner",
@@ -11958,11 +12314,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "148 Armor",
+   "l": "154 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Strength",
+   "l": "+19 Strength",
    "lc": "#ffffff"
   },
   {
@@ -11970,7 +12326,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+16 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -11992,7 +12348,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33233
+   "price": 38472
   },
   {
    "l": "Dropped by: Khalith the Dreadspinner",
@@ -12019,25 +12375,25 @@
    "rc": "#ffffff"
   },
   {
-   "l": "157 - 236 Damage",
+   "l": "182 - 274 Damage",
    "lc": "#ffffff",
-   "r": "Speed 3.20",
+   "r": "Speed 3.40",
    "rc": "#ffffff"
   },
   {
-   "l": "(61.41 damage per second)",
+   "l": "(67.06 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Strength",
+   "l": "+28 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+19 Stamina",
+   "l": "+20 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+19 Intellect",
+   "l": "+16 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -12047,6 +12403,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage done by Holy spells and effects by up to 13.",
+   "lc": "#1eff00"
   },
   {
    "l": "Chance on hit: Increases damage and healing done by magical spells and effects by up to 50 for 10 sec.",
@@ -12059,14 +12419,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 110876
+   "price": 141509
   },
   {
    "l": "Dropped by: Well of Sorrow",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 16.06%",
+   "l": "Drop Chance: 13.52%",
    "lc": "#ffffff"
   }
  ],
@@ -12094,11 +12454,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Spirit",
+   "l": "+12 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Arcane Resistance",
+   "l": "+18 Arcane Resistance",
    "lc": "#ffffff"
   },
   {
@@ -12127,7 +12487,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 13.29%",
+   "l": "Drop Chance: 12.87%",
    "lc": "#ffffff"
   }
  ],
@@ -12155,7 +12515,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Intellect",
+   "l": "+13 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -12175,7 +12535,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 15.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 28.",
    "lc": "#1eff00"
   },
   {
@@ -12188,7 +12548,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.49%",
+   "l": "Drop Chance: 9.90%",
    "lc": "#ffffff"
   }
  ],
@@ -12208,25 +12568,21 @@
    "rc": "#ffffff"
   },
   {
-   "l": "120 - 181 Damage",
+   "l": "131 - 198 Damage",
    "lc": "#ffffff",
    "r": "Speed 3.30",
    "rc": "#ffffff"
   },
   {
-   "l": "(45.61 damage per second)",
+   "l": "(49.85 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Stamina",
+   "l": "+24 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Intellect",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+21 Spirit",
+   "l": "+32 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -12238,13 +12594,17 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 176 and damage done by up to 58 for all magical spells and effects.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 184 and damage done by up to 61 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 101448
+   "price": 129477
   },
   {
    "l": "Dropped by: Khalith the Dreadspinner",
@@ -12271,13 +12631,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "69 - 130 Damage",
+   "l": "76 - 141 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.70",
    "rc": "#ffffff"
   },
   {
-   "l": "(36.85 damage per second)",
+   "l": "(40.19 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -12293,7 +12653,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "l": "Equip: Improves your chance to hit by 1.1%.",
    "lc": "#1eff00"
   },
   {
@@ -12303,7 +12663,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 61332
+   "price": 78277
   },
   {
    "l": "Dropped by: Chillhowl",
@@ -12330,13 +12690,13 @@
    "rc": "#ffffff"
   },
   {
-   "l": "96 - 180 Nature Damage",
+   "l": "107 - 201 Nature Damage",
    "lc": "#ffffff",
    "r": "Speed 1.80",
    "rc": "#ffffff"
   },
   {
-   "l": "(76.67 damage per second)",
+   "l": "(85.56 damage per second)",
    "lc": "#ffffff"
   },
   {
@@ -12356,13 +12716,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 22 and damage done by up to 7 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 61567
+   "price": 78577
   },
   {
    "l": "Dropped by: Well of Sorrow",
@@ -12389,17 +12749,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "53 - 98 Damage",
+   "l": "57 - 107 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.40",
    "rc": "#ffffff"
   },
   {
-   "l": "(31.46 damage per second)",
+   "l": "(34.17 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Stamina",
+   "l": "+8 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -12415,7 +12775,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 94.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 98.",
    "lc": "#1eff00"
   },
   {
@@ -12423,20 +12783,20 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage done to Beasts by magical spells and effects by up to 14.",
+   "l": "Equip: Increases damage done to Beasts by magical spells and effects by up to 19.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 82403
+   "price": 105169
   },
   {
    "l": "Dropped by: Elder Tangleclaw",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.46%",
+   "l": "Drop Chance: 14.05%",
    "lc": "#ffffff"
   }
  ],
@@ -12456,25 +12816,25 @@
    "rc": "#ffffff"
   },
   {
-   "l": "157 - 236 Damage",
+   "l": "177 - 266 Damage",
    "lc": "#ffffff",
-   "r": "Speed 3.20",
+   "r": "Speed 3.30",
    "rc": "#ffffff"
   },
   {
-   "l": "(61.41 damage per second)",
+   "l": "(67.12 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+31 Agility",
+   "l": "+32 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+22 Stamina",
+   "l": "+23 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Intellect",
+   "l": "+15 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -12486,13 +12846,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 1.4%.",
+   "l": "Equip: Improves your chance to hit by 1.5%.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 106188
+   "price": 135527
   },
   {
    "l": "Dropped by: Elder Tangleclaw",
@@ -12501,6 +12861,147 @@
   {
    "l": "Drop Chance: 13.86%",
    "lc": "#ffffff"
+  }
+ ],
+ "278670": [
+  {
+   "l": "Edge of Obsession",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "One-Hand",
+   "lc": "#ffffff",
+   "r": "Dagger",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "65 - 121 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 1.80",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(51.67 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+6 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: +33 Attack Power against Demons.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 108821
+  }
+ ],
+ "278671": [
+  {
+   "l": "Parallax",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Two-Hand",
+   "lc": "#ffffff",
+   "r": "Staff",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "127 - 192 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 3.20",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(49.84 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+25 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Restores +4 mana per 5 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases your attack speed and casting speed by 2.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 98.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 136526
+  }
+ ],
+ "278913": [
+  {
+   "l": "Umbrinoth's Heart",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Neck",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 47461
   }
  ],
  "278914": [
@@ -12552,8 +13053,53 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 5.70%",
+   "l": "Drop Chance: 5.82%",
    "lc": "#ffffff"
+  }
+ ],
+ "278916": [
+  {
+   "l": "Waistguard of Hidden Splendor",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Waist",
+   "lc": "#ffffff",
+   "r": "Plate",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "445 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+7 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+9 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 2.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 38301
   }
  ],
  "278918": [
@@ -12580,7 +13126,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Stamina",
+   "l": "+12 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -12600,7 +13146,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +18 Attack Power against Elementals.",
+   "l": "Equip: +33 Attack Power against Elementals.",
    "lc": "#1eff00"
   },
   {
@@ -12641,7 +13187,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Stamina",
+   "l": "+12 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -12657,7 +13203,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +18 Attack Power against Elementals.",
+   "l": "Equip: +39 Attack Power against Elementals.",
    "lc": "#1eff00"
   },
   {
@@ -12698,12 +13244,12 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Stamina",
+   "l": "+20 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+80 Armor",
-   "lc": "#ffffff"
+   "l": "+30 Block Value",
+   "lc": "#1eff00"
   },
   {
    "l": "Durability 120 / 120",
@@ -12753,7 +13299,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Strength",
+   "l": "+11 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -12816,13 +13366,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage done by Holy spells and effects by up to 21.",
+   "l": "Equip: Increases damage done by Holy spells and effects by up to 23.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 32978
+   "price": 38176
   },
   {
    "l": "Dropped by: Well of Sorrow",
@@ -12849,11 +13399,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "44 Armor",
+   "l": "46 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+11 Stamina",
+   "l": "+8 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -12861,7 +13411,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Restores +5 mana per 5 sec.",
+   "l": "Restores +4 mana per 5 sec.",
    "lc": "#1eff00"
   },
   {
@@ -12873,13 +13423,13 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage done by Frost spells and effects by up to 17.",
+   "l": "Equip: Increases damage done by Frost spells and effects by up to 21.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 16551
+   "price": 19160
   },
   {
    "l": "Dropped by: Well of Sorrow",
@@ -12906,7 +13456,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "160 Armor",
+   "l": "167 Armor",
    "lc": "#ffffff"
   },
   {
@@ -12914,11 +13464,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+19 Intellect",
+   "l": "+28 Intellect",
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Spirit",
+   "l": "+19 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -12940,14 +13490,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 31231
+   "price": 36154
   },
   {
    "l": "Dropped by: Well of Sorrow",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 12.95%",
+   "l": "Drop Chance: 13.52%",
    "lc": "#ffffff"
   }
  ],
@@ -12967,11 +13517,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "136 Armor",
+   "l": "141 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Agility",
+   "l": "+26 Agility",
    "lc": "#ffffff"
   },
   {
@@ -12993,7 +13543,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 31349
+   "price": 36291
   },
   {
    "l": "Dropped by: Well of Sorrow",
@@ -13020,11 +13570,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "416 Armor",
+   "l": "434 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+23 Stamina",
+   "l": "+12 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -13040,7 +13590,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.5%.",
    "lc": "#1eff00"
   },
   {
@@ -13050,14 +13600,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 50213
+   "price": 58129
   },
   {
    "l": "Dropped by: Well of Sorrow",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.33%",
+   "l": "Drop Chance: 11.52%",
    "lc": "#ffffff"
   }
  ],
@@ -13077,15 +13627,19 @@
    "rc": "#ffffff"
   },
   {
-   "l": "646 Armor",
+   "l": "674 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Strength",
+   "l": "+28 Strength",
    "lc": "#ffffff"
   },
   {
    "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 120 / 120",
    "lc": "#ffffff"
   },
   {
@@ -13103,7 +13657,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 58801
+   "price": 68071
   },
   {
    "l": "Dropped by: Well of Sorrow",
@@ -13128,7 +13682,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Strength",
+   "l": "+17 Strength",
    "lc": "#ffffff"
   },
   {
@@ -13136,7 +13690,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+10 Frost Resistance",
+   "l": "+7 Frost Resistance",
    "lc": "#ffffff"
   },
   {
@@ -13150,7 +13704,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33722
+   "price": 39038
   },
   {
    "l": "Dropped by: Well of Sorrow",
@@ -13177,7 +13731,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "88 Armor",
+   "l": "92 Armor",
    "lc": "#ffffff"
   },
   {
@@ -13185,7 +13739,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Spirit",
+   "l": "+10 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -13193,8 +13747,16 @@
    "lc": "#ffffff"
   },
   {
+   "l": "Durability 75 / 75",
+   "lc": "#ffffff"
+  },
+  {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.5%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
@@ -13207,7 +13769,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33848
+   "price": 39183
   },
   {
    "l": "Dropped by: Khalith the Dreadspinner",
@@ -13234,11 +13796,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "197 Armor",
+   "l": "205 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+33 Agility",
+   "l": "+38 Agility",
    "lc": "#ffffff"
   },
   {
@@ -13254,13 +13816,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Your spells pierce 6 Magical Resistance.",
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.1%.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 42466
+   "price": 49161
   },
   {
    "l": "Dropped by: Khalith the Dreadspinner",
@@ -13287,7 +13849,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "160 Armor",
+   "l": "167 Armor",
    "lc": "#ffffff"
   },
   {
@@ -13299,7 +13861,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Stamina",
+   "l": "+28 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -13321,7 +13883,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 32052
+   "price": 37105
   },
   {
    "l": "Dropped by: Khalith the Dreadspinner",
@@ -13330,6 +13892,51 @@
   {
    "l": "Drop Chance: 12.65%",
    "lc": "#ffffff"
+  }
+ ],
+ "278937": [
+  {
+   "l": "Flickerstep Treads",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Feet",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "307 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+22 Strength",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+14 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+18 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: +33 Attack Power against Elementals.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 49353
   }
  ],
  "278938": [
@@ -13348,11 +13955,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "461 Armor",
+   "l": "482 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+18 Stamina",
+   "l": "+19 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -13368,7 +13975,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases healing done by up to 31 and damage done by up to 10 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 33 and damage done by up to 11 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
@@ -13378,14 +13985,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 30224
+   "price": 34988
   },
   {
    "l": "Dropped by: Khalith the Dreadspinner",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 7.53%",
+   "l": "Drop Chance: 11.23%",
    "lc": "#ffffff"
   }
  ],
@@ -13407,7 +14014,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Shadow Resistance",
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+15 Shadow Resistance",
    "lc": "#ffffff"
   },
   {
@@ -13425,7 +14036,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 34471
+   "price": 39905
   },
   {
    "l": "Dropped by: Khalith the Dreadspinner",
@@ -13434,6 +14045,92 @@
   {
    "l": "Drop Chance: 12.65%",
    "lc": "#ffffff"
+  }
+ ],
+ "278940": [
+  {
+   "l": "Circlet of Preserved Moments",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Head",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "87 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+26 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 86 and damage done by up to 29 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 33113
+  }
+ ],
+ "278941": [
+  {
+   "l": "Songwood Grasps",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "131 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.9%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases your attack speed and casting speed by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 19.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 27915
   }
  ],
  "278942": [
@@ -13452,11 +14149,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "312 Armor",
+   "l": "326 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Stamina",
+   "l": "+21 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -13482,15 +14179,144 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 36557
+   "price": 42320
   },
   {
    "l": "Dropped by: Khalith the Dreadspinner",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 14.16%",
+   "l": "Drop Chance: 11.96%",
    "lc": "#ffffff"
+  }
+ ],
+ "278943": [
+  {
+   "l": "Bracers of Elsewhere",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "195 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 15.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 5 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31087
+  }
+ ],
+ "278945": [
+  {
+   "l": "The Uncertain Circle",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Finger",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+20 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Reduces chance to be Dodged or Parried by 0.9%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 41765
+  }
+ ],
+ "278946": [
+  {
+   "l": "Deepburn Mantle",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Shoulder",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "83 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+11 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 26.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 34666
   }
  ],
  "278947": [
@@ -13544,6 +14370,49 @@
   {
    "l": "Drop Chance: 6.33%",
    "lc": "#ffffff"
+  }
+ ],
+ "278957": [
+  {
+   "l": "Buriza-Do Kyanon",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Ranged",
+   "lc": "#ffffff",
+   "r": "Crossbow",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "99 - 150 Damage",
+   "lc": "#ffffff",
+   "r": "Speed 3.10",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "(40.16 damage per second)",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+8 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chance on hit: Deal 48 to 60 Frost damage and slow movement speed by 40% for 5 sec. Strikes up to 2 additional nearby enemies, may strike the original target multiple times.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 81883
   }
  ],
  "278958": [
@@ -13627,7 +14496,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Intellect",
+   "l": "+11 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -13637,6 +14506,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases damage and healing done by magical spells and effects by up to 28.",
@@ -13696,15 +14569,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases your chance to Parry an attack by 1.0%.",
-   "lc": "#1eff00"
-  },
-  {
    "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: +30 Attack Power against Beasts.",
+   "l": "Equip: +60 Attack Power against Beasts.",
    "lc": "#1eff00"
   },
   {
@@ -13717,7 +14586,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 11.45%",
+   "l": "Drop Chance: 11.00%",
    "lc": "#ffffff"
   }
  ],
@@ -13749,11 +14618,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+8 Fire Resistance",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "+9 Nature Resistance",
+   "l": "+10 Nature Resistance",
    "lc": "#ffffff"
   },
   {
@@ -13765,7 +14630,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Reduces chance to be Dodged or Parried by 1.0%.",
+   "l": "Equip: Reduces chance to be Dodged or Parried by 1.3%.",
    "lc": "#1eff00"
   },
   {
@@ -13804,7 +14669,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Stamina",
+   "l": "+10 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -13812,7 +14677,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to hit by 0.5%.",
+   "l": "Equip: Improves your chance to hit by 1.3%.",
    "lc": "#1eff00"
   },
   {
@@ -13862,8 +14727,260 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.84%",
+   "l": "Drop Chance: 11.20%",
    "lc": "#ffffff"
+  }
+ ],
+ "278964": [
+  {
+   "l": "Darlissa's Embrace",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Chest",
+   "lc": "#ffffff",
+   "r": "Cloth",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "107 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 30.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 6 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage done to Demons by magical spells and effects by up to 35.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 41601
+  }
+ ],
+ "278967": [
+  {
+   "l": "Kilt of Eternal Devotion",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Legs",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "390 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+16 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+27 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Spirit",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 63115
+  }
+ ],
+ "278969": [
+  {
+   "l": "Idol of Primal Attraction",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Relic",
+   "lc": "#ffffff",
+   "r": "Idol",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Shred damage extends the duration of your Rake on the target by 1 sec. Against Demons, this duration is extended by an additional 2 sec.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31797
+  }
+ ],
+ "278975": [
+  {
+   "l": "Inverted Stopwatch",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Unique-Equipped",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Trinket",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Increases your attack speed and casting speed by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Use: Increases movement speed while walking backwards by 200% for 12 sec. (5 Min Cooldown)",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "\"Best kept in your back pocket.\"",
+   "lc": "#ffd100"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 44492
+  }
+ ],
+ "278977": [
+  {
+   "l": "Nightwarden Bindings",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Wrist",
+   "lc": "#ffffff",
+   "r": "Leather",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "94 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+19 Agility",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.5%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 31125
+  }
+ ],
+ "278988": [
+  {
+   "l": "Legionmaster's Handgrips",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Hands",
+   "lc": "#ffffff",
+   "r": "Mail",
+   "rc": "#ffffff"
+  },
+  {
+   "l": "286 Armor",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+12 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.2%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 23.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Equip: Your spells pierce 4 Magical Resistance.",
+   "lc": "#1eff00"
+  },
+  {
+   "l": "Sell Price:",
+   "lc": "#ffffff",
+   "price": 34920
   }
  ],
  "279024": [
@@ -13900,10 +15017,6 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
-  },
-  {
-   "l": "Dropped by: The Wild King",
-   "lc": "#ffffff"
   }
  ],
  "279026": [
@@ -13921,10 +15034,6 @@
   },
   {
    "l": "Requires Level 60",
-   "lc": "#ffffff"
-  },
-  {
-   "l": "Dropped by: The Wild King",
    "lc": "#ffffff"
   }
  ],
@@ -13950,7 +15059,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 46.67%",
+   "l": "Drop Chance: 52.60%",
    "lc": "#ffffff"
   }
  ],
@@ -13976,7 +15085,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 51.11%",
+   "l": "Drop Chance: 56.25%",
    "lc": "#ffffff"
   }
  ],
@@ -14002,7 +15111,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 62.22%",
+   "l": "Drop Chance: 54.17%",
    "lc": "#ffffff"
   }
  ],
@@ -14028,7 +15137,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 54.38%",
+   "l": "Drop Chance: 58.85%",
    "lc": "#ffffff"
   }
  ],
@@ -14054,7 +15163,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 61.29%",
+   "l": "Drop Chance: 63.93%",
    "lc": "#ffffff"
   }
  ],
@@ -14080,7 +15189,115 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 58.06%",
+   "l": "Drop Chance: 58.20%",
+   "lc": "#ffffff"
+  }
+ ],
+ "279034": [
+  {
+   "l": "Corrupted Gloves of the Warden",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Classes: Hunter, Mage, Druid",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  }
+ ],
+ "279035": [
+  {
+   "l": "Corrupted Gloves of the Sentinel",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Classes: Paladin, Rogue, Priest",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  }
+ ],
+ "279036": [
+  {
+   "l": "Corrupted Gloves of the Harbinger",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Classes: Warrior, Shaman, Warlock",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  }
+ ],
+ "279037": [
+  {
+   "l": "Corrupted Leggings of the Warden",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Classes: Hunter, Mage, Druid",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  }
+ ],
+ "279038": [
+  {
+   "l": "Corrupted Leggings of the Sentinel",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Classes: Paladin, Rogue, Priest",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
+   "lc": "#ffffff"
+  }
+ ],
+ "279039": [
+  {
+   "l": "Corrupted Leggings of the Harbinger",
+   "lc": "#a335ee"
+  },
+  {
+   "l": "Binds when picked up",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Classes: Warrior, Shaman, Warlock",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Requires Level 60",
    "lc": "#ffffff"
   }
  ],
@@ -14106,7 +15323,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 37.50%",
+   "l": "Drop Chance: 51.92%",
    "lc": "#ffffff"
   }
  ],
@@ -14132,7 +15349,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 37.50%",
+   "l": "Drop Chance: 46.15%",
    "lc": "#ffffff"
   }
  ],
@@ -14158,7 +15375,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 62.50%",
+   "l": "Drop Chance: 46.15%",
    "lc": "#ffffff"
   }
  ],
@@ -14211,7 +15428,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 3.69%",
+   "l": "Drop Chance: 2.95%",
    "lc": "#ffffff"
   }
  ],
@@ -14231,15 +15448,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "148 Armor",
+   "l": "161 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+12 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+11 Intellect",
+   "l": "+16 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -14251,20 +15468,20 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 25.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 27.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 32173
+   "price": 45272
   },
   {
    "l": "Dropped by: Valdrus Blackthorne",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 50.00%",
+   "l": "Drop Chance: 8.33%",
    "lc": "#ffffff"
   }
  ],
@@ -14345,11 +15562,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+14 Stamina",
+   "l": "+13 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+26 Intellect",
+   "l": "+20 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -14361,11 +15578,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Improves your chance to get a critical strike by 0.5%.",
+   "l": "Equip: Improves your chance to get a critical strike by 1.0%.",
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 12.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
    "lc": "#1eff00"
   },
   {
@@ -14406,7 +15623,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Stamina",
+   "l": "+21 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -14416,6 +15633,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.3%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Improves your chance to get a critical strike by 1.5%.",
@@ -14455,7 +15676,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+16 Stamina",
+   "l": "+11 Stamina",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "+10 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -14484,7 +15709,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 9.38%",
+   "l": "Drop Chance: 10.90%",
    "lc": "#ffffff"
   }
  ],
@@ -14504,15 +15729,15 @@
    "rc": "#ffffff"
   },
   {
-   "l": "173 Armor",
+   "l": "184 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+27 Agility",
+   "l": "+28 Agility",
    "lc": "#ffffff"
   },
   {
-   "l": "+28 Stamina",
+   "l": "+29 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -14530,7 +15755,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 43715
+   "price": 55793
   },
   {
    "l": "Dropped by: Lady Starsong",
@@ -14557,7 +15782,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "234 Armor",
+   "l": "244 Armor",
    "lc": "#ffffff"
   },
   {
@@ -14565,7 +15790,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+20 Intellect",
+   "l": "+15 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
    "lc": "#ffffff"
   },
   {
@@ -14573,7 +15802,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 18.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 25.",
    "lc": "#1eff00"
   },
   {
@@ -14583,14 +15812,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 24454
+   "price": 28309
   },
   {
    "l": "Dropped by: Vaelorian",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 10.23%",
+   "l": "Drop Chance: 9.71%",
    "lc": "#ffffff"
   }
  ],
@@ -14610,11 +15839,11 @@
    "rc": "#ffffff"
   },
   {
-   "l": "599 Armor",
+   "l": "643 Armor",
    "lc": "#ffffff"
   },
   {
-   "l": "+32 Stamina",
+   "l": "+33 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -14630,13 +15859,13 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 28.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 30.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 42873
+   "price": 54718
   }
  ],
  "279491": [
@@ -14655,7 +15884,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "56 Armor",
+   "l": "59 Armor",
    "lc": "#ffffff"
   },
   {
@@ -14667,7 +15896,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+21 Spirit",
+   "l": "+22 Spirit",
    "lc": "#ffffff"
   },
   {
@@ -14685,7 +15914,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 16426
+   "price": 19015
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
@@ -14712,7 +15941,7 @@
    "rc": "#ffffff"
   },
   {
-   "l": "286 Armor",
+   "l": "298 Armor",
    "lc": "#ffffff"
   },
   {
@@ -14742,14 +15971,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 37265
+   "price": 43139
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 22.22%",
+   "l": "Drop Chance: 16.26%",
    "lc": "#ffffff"
   }
  ],
@@ -14806,7 +16035,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 2.30%",
+   "l": "Drop Chance: 3.15%",
    "lc": "#ffffff"
   }
  ],
@@ -14830,11 +16059,15 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+11 Stamina",
+   "l": "+8 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Intellect",
+   "l": "+7 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
    "lc": "#ffffff"
   },
   {
@@ -14846,7 +16079,7 @@
    "lc": "#1eff00"
   },
   {
-   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 16.",
+   "l": "Equip: Increases damage and healing done by magical spells and effects by up to 23.",
    "lc": "#1eff00"
   },
   {
@@ -14883,7 +16116,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+15 Stamina",
+   "l": "+10 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -14897,6 +16130,10 @@
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 1.0%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases damage done by Shadow spells and effects by up to 54.",
@@ -14989,20 +16226,24 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+12 Agility",
-   "lc": "#ffffff"
-  },
-  {
    "l": "+18 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+8 Intellect",
+   "l": "+12 Intellect",
+   "lc": "#ffffff"
+  },
+  {
+   "l": "Durability 50 / 50",
    "lc": "#ffffff"
   },
   {
    "l": "Requires Level 60",
    "lc": "#ffffff"
+  },
+  {
+   "l": "Equip: Improves your chance to hit by 0.8%.",
+   "lc": "#1eff00"
   },
   {
    "l": "Equip: Increases damage and healing done by magical spells and effects by up to 9.",
@@ -15038,21 +16279,21 @@
    "rc": "#ffffff"
   },
   {
-   "l": "177 - 266 Damage",
+   "l": "193 - 290 Damage",
    "lc": "#ffffff",
    "r": "Speed 3.60",
    "rc": "#ffffff"
   },
   {
-   "l": "(61.53 damage per second)",
+   "l": "(67.08 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+26 Strength",
+   "l": "+27 Strength",
    "lc": "#ffffff"
   },
   {
-   "l": "+24 Stamina",
+   "l": "+25 Stamina",
    "lc": "#ffffff"
   },
   {
@@ -15064,7 +16305,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: +33 Attack Power against Undead.",
+   "l": "Equip: +36 Attack Power against Undead.",
    "lc": "#1eff00"
   },
   {
@@ -15074,7 +16315,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 101469
+   "price": 129504
   },
   {
    "l": "Dropped by: Gharalis the Abyssal",
@@ -15101,17 +16342,17 @@
    "rc": "#ffffff"
   },
   {
-   "l": "66 - 123 Damage",
+   "l": "72 - 134 Damage",
    "lc": "#ffffff",
    "r": "Speed 2.00",
    "rc": "#ffffff"
   },
   {
-   "l": "(47.25 damage per second)",
+   "l": "(51.50 damage per second)",
    "lc": "#ffffff"
   },
   {
-   "l": "+13 Agility",
+   "l": "+14 Agility",
    "lc": "#ffffff"
   },
   {
@@ -15133,14 +16374,14 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 81489
+   "price": 104003
   },
   {
    "l": "Dropped by: Valdrus Blackthorne",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 50.00%",
+   "l": "Drop Chance: 16.67%",
    "lc": "#ffffff"
   }
  ],
@@ -15162,11 +16403,11 @@
    "lc": "#ffffff"
   },
   {
-   "l": "+9 Stamina",
+   "l": "+10 Stamina",
    "lc": "#ffffff"
   },
   {
-   "l": "+8 Intellect",
+   "l": "+9 Intellect",
    "lc": "#ffffff"
   },
   {
@@ -15174,7 +16415,7 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.",
+   "l": "Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.",
    "lc": "#1eff00"
   },
   {
@@ -15184,7 +16425,7 @@
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 34237
+   "price": 48175
   },
   {
    "l": "Dropped by: The Wild King",
@@ -15217,20 +16458,20 @@
    "lc": "#ffffff"
   },
   {
-   "l": "Equip: Increases damage done to Beasts by magical spells and effects by up to 47.",
+   "l": "Equip: Increases damage done to Beasts by magical spells and effects by up to 53.",
    "lc": "#1eff00"
   },
   {
    "l": "Sell Price:",
    "lc": "#ffffff",
-   "price": 33160
+   "price": 46660
   },
   {
    "l": "Dropped by: Valdrus Blackthorne",
    "lc": "#ffffff"
   },
   {
-   "l": "Drop Chance: 100.00%",
+   "l": "Drop Chance: 33.33%",
    "lc": "#ffffff"
   }
  ]
