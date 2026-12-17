@@ -198,7 +198,8 @@ export default function MapPane({
                   className="wm-ladder"
                   data-floor={t.to}
                   data-tip={t.tip}
-                  aria-label={t.tip}
+                  {...(t.tip2 ? { "data-tip2": t.tip2 } : {})}
+                  aria-label={t.tip2 ? `${t.tip}. ${t.tip2}` : t.tip}
                   style={{ left: `${t.x * 100}%`, top: `${t.y * 100}%` }}
                   onClick={() => t.to && pickFloor(t.to)}
                 >

@@ -202,7 +202,7 @@ interface RawDungeonMap {
   floors: unknown[];
   entrance?: RawEntrance;
   entrances?: RawEntrance[];
-  transitions?: (RawMapPoint & { to?: number; note?: boolean; labelKey?: string })[];
+  transitions?: (RawMapPoint & { to?: number; note?: boolean; labelKey?: string; tipLineKey?: string })[];
   bosses?: (RawMapPoint & { name: string; npcID?: number; quest?: number | number[] })[];
 }
 
@@ -224,6 +224,8 @@ export interface MapTransition {
   label: string;
   /** Hover text. */
   tip: string;
+  /** A second hover line (the addon's tipLineKey, e.g. "Requires the Brooch of the Wardens"). */
+  tip2?: string;
 }
 export interface MapBossPin {
   floor: number;
@@ -454,6 +456,7 @@ function buildMap(name: string, slug: string, bosses: Boss[], labels?: Labels): 
       to: t.note ? undefined : t.to,
       label: t.note ? "" : mapLabel(t.labelKey, "MAP_FLOOR", t.to, labels),
       tip: t.note ? mapLabel(t.labelKey, "", undefined, labels) : mapLabel(undefined, "MAP_FLOOR", t.to, labels),
+      ...(t.tipLineKey ? { tip2: mapLabel(t.tipLineKey, "", undefined, labels) } : {}),
     }));
   const pins = (m.bosses ?? []).map((b) => {
     const bossIndex = bosses.findIndex((x) => x.name === b.name);
